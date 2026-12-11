@@ -233,7 +233,7 @@
       font-weight: 700;
     }
 
-    /* STAGE 2: PUNCHLINE HERO WITH BREATHING ROOM */
+    /* STAGE 2: PUNCHLINE HERO + PLEDGE BOX */
     .reveal-stage {
       display: none;
       flex-direction: column;
@@ -253,12 +253,9 @@
 
     .punchline-hero {
       width: 100%;
-      max-width: 460px;
-      padding: 20px 18px 22px;
-      margin: 4px auto 8px;
-      background: linear-gradient(180deg, #FAF7FD 0%, #FFFDF8 100%);
-      border: 2px solid #DDD5EC;
-      border-radius: 14px;
+      max-width: 480px;
+      padding: 18px 14px 6px;
+      margin: 2px auto 16px;
     }
 
     .reveal-kicker {
@@ -292,7 +289,7 @@
       letter-spacing: -0.025em;
       line-height: 1.12;
       color: var(--ink);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .subhead {
@@ -300,27 +297,12 @@
       font-weight: 600;
       line-height: 1.55;
       color: var(--muted);
-      max-width: 410px;
-      margin: 0 auto 18px;
+      max-width: 420px;
+      margin: 0 auto;
     }
 
-    /* Quiet secondary/exploratory button for jokes ("Why?") */
-    .secondary-why-btn {
-      background-color: #FFFFFF;
-      color: var(--purple);
-      border: 1.5px solid var(--purple);
-      border-radius: 999px;
-      padding: 9px 18px;
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 700;
-      line-height: 1.25;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .secondary-why-btn:hover {
-      background-color: var(--purple-tint);
+    #wrappedView .subhead {
+      margin-bottom: 22px;
     }
 
     .primary-btn {
@@ -348,49 +330,7 @@
       box-shadow: 1px 1px 0 var(--border);
     }
 
-    /* Reason Quote Box */
-    .why-box {
-      width: 100%;
-      max-width: 460px;
-      margin-top: 14px;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .why-box.active {
-      display: flex;
-      animation: fadeSlide 0.25s ease forwards;
-    }
-
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .why-text {
-      width: 100%;
-      font-size: 15px;
-      font-weight: 600;
-      line-height: 1.48;
-      color: var(--ink);
-      background-color: #FFFFFF;
-      border: 1.5px solid #D4C8EA;
-      border-left: 4px solid var(--gold);
-      padding: 12px 14px;
-      border-radius: 8px;
-      text-align: left;
-    }
-
-    .section-divider {
-      width: 100%;
-      border: 0;
-      border-top: 2px dashed #D8D2C7;
-      margin: 30px 0 26px;
-    }
-
-    /* PRIMARY CTA: PLEDGE FORM & THERMOMETER */
+    /* PRIMARY CTA: PLEDGE FORM & THERMOMETER IN ITS OWN BOX */
     .pledge-section {
       width: 100%;
       text-align: left;
@@ -399,6 +339,7 @@
       border-radius: 16px;
       padding: 24px 20px;
       box-shadow: 6px 6px 0 var(--purple);
+      margin-top: 6px;
     }
 
     .big-pledge-cta {
@@ -897,7 +838,7 @@
         <button type="button" class="primary-btn" id="openGiftBtn">Open the Present NOW</button>
       </div>
 
-      <!-- STAGE 2: UNWRAPPED OPEN BOX & COPY REVEAL -->
+      <!-- STAGE 2: UNWRAPPED OPEN BOX & PLEDGE REVEAL -->
       <div class="reveal-stage" id="revealView">
         <button type="button" class="zip-pill pride-pill" id="resetGiftBtn" title="Back to wrapped present">
           The Pride of Downers Grove
@@ -942,21 +883,12 @@
 
           <h1>Is a Macho Man Statue at the Main Street Train Station in 2027.</h1>
           <p class="subhead">It is time to celebrate Randy Poffo, Downers Grove North Class of ’71.</p>
-
-          <!-- QUIETER SECONDARY "WHY" TRIGGER -->
-          <button type="button" class="secondary-why-btn" id="whyBtn">Why Does Downers Grove Need The Macho Monument?</button>
-
-          <div class="why-box" id="whyBox" aria-live="polite">
-            <p class="why-text" id="whyText"></p>
-          </div>
         </div>
 
-        <hr class="section-divider" />
-
-        <!-- PRIMARY CTA: PLEDGE FORM & GOOGLE SHEET TRACKER -->
+        <!-- PRIMARY CTA: PLEDGE FORM & GOOGLE SHEET TRACKER IN ITS OWN BOX -->
         <section class="pledge-section" aria-label="Macho Man Statue Pledge Tracker">
           <div class="big-pledge-cta">
-            <span class="big-pledge-cta-eyebrow">Primary Action • Make This a Reality</span>
+            <span class="big-pledge-cta-eyebrow">Help Make This a Reality</span>
             <h2>Pledge to Fund the Macho Monument</h2>
           </div>
           <p class="pledge-disclaimer">This is a pledge only. No donations are collected today.</p>
@@ -1018,7 +950,7 @@
 
           <div class="sms-box">
             <div class="sms-box-header">
-              <span class="sms-box-label">Group Chat Text Message</span>
+              <span class="sms-box-label">Hit Up The Group Chat</span>
               <button type="button" class="shuffle-sms-btn" id="shuffleSmsBtn" title="Shuffle text message">
                 🔀 Shuffle Text
               </button>
@@ -1058,27 +990,12 @@
     const GOAL_AMOUNT = 50000;
     const pageUrl = "https://alldownerswantsforchristmas.com/";
 
-    const reasons = [
-      "Randy Poffo graduated from Downers Grove North in 1971, which legally makes him the greatest Trojan athlete since the invention of the forward pass.",
-      "Forget the Rockefeller Center tree. Nothing says holiday magic like 7 feet of bronze fringe glistening under the Main Street Christmas lights.",
-      "Milwaukee has the Bronze Fonz and Oklahoma has a giant Leg Lamp. Downers Grove deserves a bronze Randy Savage.",
-      "Eggnog is fine, but the cream always rises to the top.",
-      "He sees you when you're sleeping, he knows when you're awake, and he knows you'll get a flying elbow instead of coal if you’re on the naughty list.",
-      "Hinsdale has historic plaques. Downers Grove needs a statue of the guy who body-slammed Ricky 'The Dragon' Steamboat.",
-      "Rudolph has a shiny nose, but Macho Man has bronze wraparound sunglasses that reflect the Tivoli marquee.",
-      "The Ghost of Christmas Past already visited Downers Grove North Class of ’71, and he said 'Why isn't there a Macho Monument yet'.",
-      "Property values within a three-block radius of Main Street go up 12% the second the monument goes up.",
-      "He made a list, he checked it twice, and Naperville still doesn't have a single former Intercontinental Champion."
-    ];
-
     const smsMessages = [
       `See what Downers Grove wants for Christmas. Click to open the present. ${pageUrl} 🎅✨`,
       `Special holiday delivery for 60515 & 60516! Unwrap Downers Grove's Christmas wish right here: ${pageUrl} 🎅✨`,
       `The cream always rises to the top of the Christmas tree. Unwrap Downers Grove's holiday gift: ${pageUrl} 🎅✨`
     ];
 
-    let deck = [];
-    let lastShown = "";
     let smsDeck = [];
     let lastSms = "";
     let currentTotal = 0;
@@ -1090,9 +1007,6 @@
     const openGiftBtn = document.getElementById("openGiftBtn");
     const giftTrigger = document.getElementById("giftTrigger");
     const resetGiftBtn = document.getElementById("resetGiftBtn");
-    const whyBtn = document.getElementById("whyBtn");
-    const whyBox = document.getElementById("whyBox");
-    const whyText = document.getElementById("whyText");
     const smsPreview = document.getElementById("smsPreview");
     const shareBtn = document.getElementById("shareBtn");
     const shuffleSmsBtn = document.getElementById("shuffleSmsBtn");
@@ -1285,22 +1199,8 @@
       openGiftBtn.disabled = false;
       revealView.classList.remove("active");
       wrappedView.classList.remove("hidden");
-      whyBox.classList.remove("active");
-      whyBtn.textContent = "Why Does Downers Grove Need The Macho Monument?";
     }
 
-    function nextReason() {
-      if (deck.length === 0) {
-        deck = buildShuffledList(reasons, lastShown);
-      }
-      const pick = deck.pop();
-      lastShown = pick;
-      whyText.textContent = pick;
-      whyBox.classList.add("active");
-      whyBtn.textContent = "Why else?";
-    }
-
-    deck = buildShuffledList(reasons, "");
     smsDeck = buildShuffledList(smsMessages, smsMessages[0]);
     applySmsMessage(smsMessages[0]);
     loadPledgeTotals();
@@ -1314,7 +1214,6 @@
       }
     });
     resetGiftBtn.addEventListener("click", resetGift);
-    whyBtn.addEventListener("click", nextReason);
     shuffleSmsBtn.addEventListener("click", shuffleSmsMessage);
     shareBtn.addEventListener("click", () => {
       setTimeout(shuffleSmsMessage, 250);
