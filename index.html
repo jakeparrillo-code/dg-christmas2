@@ -246,7 +246,7 @@
       font-weight: 700;
     }
 
-    /* STAGE 2: UNWRAPPED OPEN BOX REVEAL */
+    /* STAGE 2: UNWRAPPED OPEN BOX REVEAL (New Present Opened) */
     .reveal-stage {
       display: none;
       flex-direction: column;
@@ -872,7 +872,7 @@
         <button type="button" class="primary-btn" id="openGiftBtn">Open the Present NOW</button>
       </div>
 
-      <!-- STAGE 2: UNWRAPPED OPEN BOX & COPY REVEAL -->
+      <!-- STAGE 2: UNWRAPPED OPEN BOX & COPY REVEAL (New Present Opened) -->
       <div class="reveal-stage" id="revealView">
         <button type="button" class="zip-pill pride-pill" id="resetGiftBtn" title="Back to wrapped present">
           The Pride of Downers Grove
@@ -880,40 +880,45 @@
 
         <p class="reveal-kicker">All Downers Grove wants for Christmas...</p>
 
-        <!-- Opened Gift Box Illustration (Lid & Gold Bow Popped Off, No Statue Image) -->
+        <!-- Opened Gift Box matching presentto-use.png (Lid & Red Bow Popped Off, No Statue Image) -->
         <div class="open-box-wrap" aria-hidden="true">
           <svg viewBox="0 0 240 220" width="230" height="215" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible;">
+            <defs>
+              <pattern id="presentStripesOpened" width="18" height="18" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                <rect width="18" height="18" fill="#E6AE87" />
+                <line x1="0" y1="0" x2="0" y2="18" stroke="#1F4E3D" stroke-width="2.2" />
+              </pattern>
+            </defs>
+
             <!-- Ground Shadow -->
-            <ellipse cx="112" cy="204" rx="76" ry="9" fill="#111111" fill-opacity="0.12" />
+            <ellipse cx="116" cy="204" rx="74" ry="9" fill="#111111" fill-opacity="0.12" />
 
             <!-- Open Box Interior -->
-            <polygon points="36,96 188,96 174,80 50,80" fill="#2A174D" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-            <line x1="50" y1="80" x2="50" y2="96" stroke="#111111" stroke-width="3.5" />
-            <line x1="174" y1="80" x2="174" y2="96" stroke="#111111" stroke-width="3.5" />
+            <polygon points="44,98 188,98 175,82 57,82" fill="#8E5C3E" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" />
+            <line x1="57" y1="82" x2="57" y2="98" stroke="#111111" stroke-width="2.8" />
+            <line x1="175" y1="82" x2="175" y2="98" stroke="#111111" stroke-width="2.8" />
 
             <!-- Box Base -->
-            <rect x="36" y="96" width="152" height="102" rx="10" fill="#4B2E83" stroke="#111111" stroke-width="4" />
+            <rect x="44" y="98" width="144" height="100" rx="12" fill="url(#presentStripesOpened)" stroke="#111111" stroke-width="3.2" />
 
-            <!-- Subtle Knit Pattern Dots on Box -->
-            <circle cx="58" cy="120" r="2.5" fill="#7E57C2" />
-            <circle cx="58" cy="176" r="2.5" fill="#7E57C2" />
-            <circle cx="166" cy="120" r="2.5" fill="#7E57C2" />
+            <!-- Vertical Red Ribbon -->
+            <rect x="103" y="98" width="26" height="100" fill="#D43F34" stroke="#111111" stroke-width="2.8" />
+            <!-- Horizontal Red Ribbon -->
+            <rect x="44" y="138" width="144" height="22" fill="#D43F34" stroke="#111111" stroke-width="2.8" />
 
-            <!-- Vertical Gold Ribbon -->
-            <rect x="98" y="96" width="28" height="102" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-            <!-- Horizontal Gold Ribbon -->
-            <rect x="36" y="136" width="152" height="24" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-
-            <!-- Popped-Off Lid & Gold Bow -->
+            <!-- Popped-Off Lid & Red Bow -->
             <g class="open-box-lid">
               <!-- Ribbon Bow Loops -->
-              <path d="M112 42 C90 12, 56 14, 64 36 C69 46, 94 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-              <path d="M112 42 C134 12, 168 14, 160 36 C155 46, 130 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+              <path d="M116 42 C90 12, 54 14, 62 37 C67 48, 95 45, 116 42 Z" fill="#D43F34" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" />
+              <path d="M116 42 C142 12, 178 14, 170 37 C165 48, 137 45, 116 42 Z" fill="#D43F34" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" />
+              <!-- Bow Tails -->
+              <path d="M108 48 L82 78 L93 74 L98 84 L115 52 Z" fill="#D43F34" stroke="#111111" stroke-width="3" stroke-linejoin="round" />
+              <path d="M124 48 L150 78 L139 74 L134 84 L117 52 Z" fill="#D43F34" stroke="#111111" stroke-width="3" stroke-linejoin="round" />
               <!-- Box Lid -->
-              <rect x="28" y="42" width="168" height="28" rx="7" fill="#5D3A9B" stroke="#111111" stroke-width="4" />
-              <rect x="98" y="42" width="28" height="28" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+              <rect x="36" y="42" width="160" height="26" rx="8" fill="url(#presentStripesOpened)" stroke="#111111" stroke-width="3.2" />
+              <rect x="103" y="42" width="26" height="26" fill="#D43F34" stroke="#111111" stroke-width="2.8" />
               <!-- Bow Center Knot -->
-              <rect x="101" y="32" width="22" height="18" rx="6" fill="#FFD54F" stroke="#111111" stroke-width="3.5" />
+              <rect x="105" y="33" width="22" height="19" rx="7" fill="#D43F34" stroke="#111111" stroke-width="3" />
             </g>
           </svg>
           <div class="gift-tag" style="right: -8px; bottom: 20px;">
