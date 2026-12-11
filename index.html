@@ -899,13 +899,13 @@
 
           <div class="thermo-wrap">
             <div class="thermo-headline" id="thermoHeadline">$0.00 pledged from 0 pledgers</div>
-            <div class="thermo-call">Help us reach our $50,000.00 fundraising pledge goal</div>
-            <div class="thermo-track" role="progressbar" aria-valuemin="0" aria-valuemax="50000" aria-valuenow="0" id="thermoProgress">
+            <div class="thermo-call">Help us reach our $30,000.00 fundraising pledge goal</div>
+            <div class="thermo-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="0" id="thermoProgress">
               <div class="thermo-fill" id="thermoFill"></div>
             </div>
             <div class="thermo-sub">
-              <span id="thermoPercent">0.0% of $50,000.00 goal</span>
-              <span>Goal: $50,000.00</span>
+              <span id="thermoPercent">0.0% of $30,000.00 goal</span>
+              <span>Goal: $30,000.00</span>
             </div>
           </div>
 
@@ -1075,7 +1075,7 @@
 
       thermoHeadline.textContent = `${formatCurrency(currentTotal)} pledged from ${currentCount} ${pledgerLabel}`;
       thermoFill.style.width = `${pct.toFixed(2)}%`;
-      thermoPercent.textContent = `${pct.toFixed(1)}% of $50,000.00 goal`;
+      thermoPercent.textContent = `${pct.toFixed(1)}% of $30,000.00 goal`;
       thermoProgress.setAttribute("aria-valuenow", currentTotal.toFixed(2));
     }
 
