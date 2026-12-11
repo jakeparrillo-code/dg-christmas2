@@ -20,8 +20,8 @@
   <meta name="twitter:image" content="https://alldownerswantsforchristmas.com/og-gift.jpg" />
   <link rel="canonical" href="https://alldownerswantsforchristmas.com/" />
 
-  <!-- Favicon: Mid-Century Starburst & Gift Accent -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234F7A5A'/%3E%3Cpolygon points='50,12 56,42 88,50 56,58 50,88 44,58 12,50 44,42' fill='%23E5A11D'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23D93829'/%3E%3C/svg%3E" />
+  <!-- Favicon: Purple Gift Box with Gold Ribbon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234B2E83'/%3E%3Crect x='43' y='0' width='14' height='100' fill='%23E5A900'/%3E%3Crect x='0' y='43' width='100' height='14' fill='%23E5A900'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23FFF9E6' stroke='%23E5A900' stroke-width='4'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,21 +29,17 @@
 
   <style>
     :root {
-      --bg: #F3ECE0;
-      --card: #FFFDF8;
-      --mcm-red: #D93829;
-      --mcm-red-dark: #B2281C;
-      --mcm-pine: #4F7A5A;
-      --mcm-pine-dark: #385B42;
-      --mcm-gold: #E5A11D;
-      --mcm-gold-soft: #FBF1D5;
-      --mcm-ice: #E9F1F4;
+      --bg: #F7F4ED;
+      --card: #FFFFFF;
       --purple: #4B2E83;
       --purple-dark: #331D5E;
-      --purple-tint: #F3EFFA;
-      --ink: #1D1B18;
-      --muted: #5C564D;
-      --rule: #1D1B18;
+      --purple-light: #EDE7F6;
+      --purple-tint: #F5F1FB;
+      --gold: #E5A900;
+      --gold-light: #FFF8E1;
+      --ink: #111111;
+      --muted: #5A5650;
+      --border: #111111;
     }
 
     * {
@@ -54,12 +50,8 @@
 
     body {
       background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 18% 12%, rgba(229, 161, 29, 0.14) 0, transparent 36%),
-        radial-gradient(circle at 85% 22%, rgba(79, 122, 90, 0.12) 0, transparent 38%),
-        linear-gradient(to right, rgba(29, 27, 24, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(29, 27, 24, 0.03) 1px, transparent 1px);
-      background-size: auto, auto, 28px 28px, 28px 28px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><g fill="%234B2E83" fill-opacity="0.045"><rect x="30" y="10" width="4" height="4"/><rect x="30" y="22" width="4" height="4"/><rect x="30" y="38" width="4" height="4"/><rect x="30" y="50" width="4" height="4"/><rect x="10" y="30" width="4" height="4"/><rect x="22" y="30" width="4" height="4"/><rect x="38" y="30" width="4" height="4"/><rect x="50" y="30" width="4" height="4"/><rect x="18" y="18" width="4" height="4"/><rect x="42" y="18" width="4" height="4"/><rect x="18" y="42" width="4" height="4"/><rect x="42" y="42" width="4" height="4"/></g></svg>');
+      background-size: 64px 64px;
       color: var(--ink);
       font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       min-height: 100dvh;
@@ -67,7 +59,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: 22px 16px 30px;
+      padding: 24px 16px 32px;
       text-align: center;
       position: relative;
       overflow-x: hidden;
@@ -117,125 +109,71 @@
       z-index: 10;
     }
 
-    /* Mid-Century Modern Holiday Card Frame */
     .stage-card {
       width: 100%;
       background: var(--card);
-      border: 2.5px solid var(--rule);
-      border-radius: 18px;
-      padding: 24px 20px 28px;
-      box-shadow: 6px 6px 0 var(--mcm-pine);
+      border: 2.5px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px 34px;
+      box-shadow: 5px 5px 0 var(--border);
       position: relative;
       overflow: hidden;
     }
 
-    .mcm-top-band {
-      height: 10px;
+    /* Purple Knit Sweater Top Trim */
+    .sweater-trim {
+      height: 12px;
       width: 100%;
       position: absolute;
       top: 0;
       left: 0;
-      background: repeating-linear-gradient(
-        90deg,
-        var(--mcm-red) 0 24px,
-        var(--mcm-gold) 24px 48px,
-        var(--mcm-pine) 48px 72px,
-        var(--purple) 72px 96px
-      );
-      border-bottom: 2px solid var(--rule);
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="30" height="12" viewBox="0 0 30 12"><path d="M0 6 L5 1 L10 6 L15 1 L20 6 L25 1 L30 6" fill="none" stroke="%234B2E83" stroke-width="2"/><circle cx="5" cy="8" r="1.5" fill="%23E5A900"/><circle cx="15" cy="8" r="1.5" fill="%23E5A900"/><circle cx="25" cy="8" r="1.5" fill="%23E5A900"/><rect x="0" y="0" width="30" height="2" fill="%234B2E83"/></svg>');
+      background-size: 30px 12px;
     }
 
-    .mcm-badge {
+    .zip-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       font-family: inherit;
       font-size: 11px;
       font-weight: 800;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--mcm-pine-dark);
-      background: var(--mcm-gold-soft);
-      border: 1.5px solid var(--rule);
+      color: var(--purple);
+      background: var(--purple-tint);
+      border: 1.5px dashed var(--purple);
       border-radius: 999px;
       padding: 5px 13px;
-      margin-top: 8px;
-      margin-bottom: 14px;
+      margin-top: 4px;
+      margin-bottom: 18px;
     }
 
-    button.mcm-badge.pride-pill {
-      font-size: clamp(12.5px, 3.5vw, 14.5px);
-      padding: 7px 18px;
-      background: var(--purple-tint);
-      color: var(--purple);
+    button.zip-pill.pride-pill {
+      font-size: clamp(12.5px, 3.4vw, 14.5px);
+      padding: 6px 16px;
+      border-width: 2px;
+      margin-bottom: 14px;
       cursor: pointer;
       transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
     }
 
-    button.mcm-badge.pride-pill:hover {
+    button.zip-pill.pride-pill:hover {
       background: var(--purple);
       color: #FFFFFF;
+      border-style: solid;
     }
 
-    button.mcm-badge.pride-pill:active {
+    button.zip-pill.pride-pill:active {
       transform: scale(0.97);
     }
 
-    /* Mid-Century Feature Artwork Panel */
-    .mcm-art-showcase {
-      width: 100%;
-      max-width: 340px;
-      margin: 0 auto 18px;
-      background: var(--mcm-ice);
-      border: 2px solid var(--rule);
-      border-radius: 12px;
-      padding: 10px;
-      box-shadow: 4px 4px 0 var(--mcm-gold);
-    }
-
-    .mcm-art-frame {
-      position: relative;
-      border-radius: 8px;
-      overflow: hidden;
-      border: 1.5px solid var(--rule);
-      background: #DFECEF;
-      aspect-ratio: 3 / 5;
-      max-height: 290px;
-      margin: 0 auto;
-    }
-
-    .mcm-art-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-
-    .mcm-art-caption {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--ink);
-      margin-top: 8px;
-      padding: 0 2px;
-    }
-
-    .mcm-art-caption span:last-child {
-      color: var(--mcm-red);
-    }
-
-    /* STAGE 1: WRAPPED GIFT */
+    /* STAGE 1: WRAPPED GIFT BOX */
     .gift-stage {
       display: flex;
       flex-direction: column;
       align-items: center;
-      margin: 6px 0 18px;
+      margin: 8px 0 22px;
       cursor: pointer;
       user-select: none;
     }
@@ -243,7 +181,7 @@
     .gift-box-wrap {
       position: relative;
       width: 210px;
-      height: 196px;
+      height: 205px;
       transition: transform 0.2s ease;
     }
 
@@ -257,34 +195,34 @@
 
     @keyframes giftWiggle {
       0%, 100% { transform: rotate(0deg) scale(1.02); }
-      25% { transform: rotate(-2.5deg) scale(1.03); }
-      75% { transform: rotate(2.5deg) scale(1.03); }
+      25% { transform: rotate(-3deg) scale(1.03); }
+      75% { transform: rotate(3deg) scale(1.03); }
     }
 
     @keyframes giftPopOpen {
       0% { transform: scale(1); opacity: 1; }
-      45% { transform: scale(1.14) rotate(-2deg); opacity: 1; }
-      100% { transform: scale(0.45) translateY(-28px); opacity: 0; }
+      45% { transform: scale(1.16) rotate(-2deg); opacity: 1; }
+      100% { transform: scale(0.4) translateY(-30px); opacity: 0; }
     }
 
     .gift-tag {
       position: absolute;
-      right: -10px;
-      bottom: 16px;
-      background: #FFFDF8;
-      border: 2px solid var(--rule);
+      right: -12px;
+      bottom: 24px;
+      background: #FFFDF7;
+      border: 2px solid var(--border);
       border-radius: 6px;
       padding: 6px 10px;
       text-align: left;
-      box-shadow: 2px 2px 0 var(--rule);
-      transform: rotate(5deg);
+      box-shadow: 2px 2px 0 var(--border);
+      transform: rotate(6deg);
       font-size: 11px;
       line-height: 1.3;
     }
 
     .gift-tag strong {
       display: block;
-      color: var(--mcm-red);
+      color: var(--purple);
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -295,7 +233,7 @@
       font-weight: 700;
     }
 
-    /* STAGE 2: UNWRAPPED OPEN BOX REVEAL */
+    /* STAGE 2: PUNCHLINE HERO WITH BREATHING ROOM */
     .reveal-stage {
       display: none;
       flex-direction: column;
@@ -305,27 +243,37 @@
 
     .reveal-stage.active {
       display: flex;
-      animation: cardReveal 0.55s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      animation: statueReveal 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
     }
 
-    @keyframes cardReveal {
-      0% { opacity: 0; transform: scale(0.82) translateY(14px); }
+    @keyframes statueReveal {
+      0% { opacity: 0; transform: scale(0.88) translateY(14px); }
       100% { opacity: 1; transform: scale(1) translateY(0); }
     }
 
+    .punchline-hero {
+      width: 100%;
+      max-width: 460px;
+      padding: 20px 18px 22px;
+      margin: 4px auto 8px;
+      background: linear-gradient(180deg, #FAF7FD 0%, #FFFDF8 100%);
+      border: 2px solid #DDD5EC;
+      border-radius: 14px;
+    }
+
     .reveal-kicker {
-      font-size: clamp(1.15rem, 3.8vw, 1.42rem);
-      font-weight: 800;
-      color: var(--mcm-pine-dark);
-      letter-spacing: -0.015em;
-      margin-bottom: 10px;
+      font-size: clamp(1rem, 3.2vw, 1.18rem);
+      font-weight: 700;
+      color: var(--purple);
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
     }
 
     .open-box-wrap {
       position: relative;
-      width: 230px;
-      height: 210px;
-      margin: 2px 0 14px;
+      width: 196px;
+      height: 176px;
+      margin: 0 auto 18px;
     }
 
     .open-box-lid {
@@ -335,60 +283,80 @@
 
     @keyframes lidPopFloat {
       0% { transform: translate(0, 26px) rotate(0deg); }
-      100% { transform: translate(-12px, -8px) rotate(-16deg); }
+      100% { transform: translate(-12px, -8px) rotate(-18deg); }
     }
 
     h1 {
-      font-size: clamp(1.7rem, 5.4vw, 2.3rem);
+      font-size: clamp(1.85rem, 5.8vw, 2.5rem);
       font-weight: 800;
       letter-spacing: -0.025em;
-      line-height: 1.14;
+      line-height: 1.12;
       color: var(--ink);
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .subhead {
-      font-size: 15px;
+      font-size: 15.5px;
       font-weight: 600;
-      line-height: 1.5;
+      line-height: 1.55;
       color: var(--muted);
-      max-width: 430px;
-      margin: 0 auto 20px;
+      max-width: 410px;
+      margin: 0 auto 18px;
+    }
+
+    /* Quiet secondary/exploratory button for jokes ("Why?") */
+    .secondary-why-btn {
+      background-color: #FFFFFF;
+      color: var(--purple);
+      border: 1.5px solid var(--purple);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .secondary-why-btn:hover {
+      background-color: var(--purple-tint);
     }
 
     .primary-btn {
-      background-color: var(--mcm-red);
+      background-color: var(--purple);
       color: #FFFFFF;
-      border: 2px solid var(--rule);
+      border: 2px solid var(--border);
       border-radius: 999px;
       padding: 13px 24px;
       font-family: inherit;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       line-height: 1.3;
       letter-spacing: 0.01em;
       cursor: pointer;
-      box-shadow: 3px 3px 0 var(--rule);
+      box-shadow: 3px 3px 0 var(--border);
       transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.1s ease;
     }
 
     .primary-btn:hover {
-      background-color: var(--mcm-red-dark);
+      background-color: var(--purple-dark);
     }
 
     .primary-btn:active {
       transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--rule);
+      box-shadow: 1px 1px 0 var(--border);
     }
 
     /* Reason Quote Box */
     .why-box {
       width: 100%;
-      margin-top: 18px;
+      max-width: 460px;
+      margin-top: 14px;
       display: none;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .why-box.active {
@@ -403,14 +371,14 @@
 
     .why-text {
       width: 100%;
-      font-size: 16.5px;
-      font-weight: 700;
-      line-height: 1.45;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.48;
       color: var(--ink);
-      background-color: var(--mcm-gold-soft);
-      border: 1.5px solid var(--rule);
-      border-left: 5px solid var(--mcm-pine);
-      padding: 13px 15px;
+      background-color: #FFFFFF;
+      border: 1.5px solid #D4C8EA;
+      border-left: 4px solid var(--gold);
+      padding: 12px 14px;
       border-radius: 8px;
       text-align: left;
     }
@@ -418,24 +386,24 @@
     .section-divider {
       width: 100%;
       border: 0;
-      border-top: 2px dashed #C7BFA9;
-      margin: 22px 0;
+      border-top: 2px dashed #D8D2C7;
+      margin: 30px 0 26px;
     }
 
-    /* BIG PLEDGE CTA & FORM SECTION */
+    /* PRIMARY CTA: PLEDGE FORM & THERMOMETER */
     .pledge-section {
       width: 100%;
       text-align: left;
-      background: #F4F8F5;
-      border: 2.5px solid var(--rule);
-      border-radius: 14px;
-      padding: 20px 16px;
-      box-shadow: 4px 4px 0 var(--mcm-gold);
+      background: var(--purple-tint);
+      border: 3px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 6px 6px 0 var(--purple);
     }
 
     .big-pledge-cta {
       text-align: center;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .big-pledge-cta-eyebrow {
@@ -445,43 +413,43 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--ink);
-      background: var(--mcm-gold);
-      border: 1.5px solid var(--rule);
+      background: var(--gold);
+      border: 1.5px solid var(--border);
       border-radius: 999px;
-      padding: 3px 12px;
-      margin-bottom: 8px;
+      padding: 4px 13px;
+      margin-bottom: 10px;
     }
 
     .big-pledge-cta h2 {
-      font-size: clamp(1.35rem, 4.4vw, 1.65rem);
+      font-size: clamp(1.45rem, 4.8vw, 1.8rem);
       font-weight: 800;
-      line-height: 1.2;
-      color: var(--mcm-pine-dark);
+      line-height: 1.18;
+      color: var(--purple);
       margin-bottom: 6px;
     }
 
     .pledge-disclaimer {
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--muted);
       text-align: center;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     /* Thermometer Bar */
     .thermo-wrap {
-      background: #FFFDF8;
-      border: 2px solid var(--rule);
+      background: #FFFFFF;
+      border: 2px solid var(--border);
       border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 16px;
-      box-shadow: 2px 2px 0 var(--rule);
+      padding: 13px;
+      margin-bottom: 18px;
+      box-shadow: 2px 2px 0 var(--border);
     }
 
     .thermo-headline {
       font-size: 1.05rem;
       font-weight: 800;
-      color: var(--mcm-pine-dark);
+      color: var(--purple);
       line-height: 1.3;
       margin-bottom: 3px;
     }
@@ -496,8 +464,8 @@
     .thermo-track {
       width: 100%;
       height: 22px;
-      background: #E4ECE6;
-      border: 2px solid var(--rule);
+      background: #EAE4F5;
+      border: 2px solid var(--border);
       border-radius: 999px;
       overflow: hidden;
       position: relative;
@@ -506,7 +474,7 @@
     .thermo-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, var(--mcm-pine) 0%, var(--mcm-gold) 65%, var(--mcm-red) 100%);
+      background: linear-gradient(90deg, var(--purple) 0%, #6D44B8 60%, var(--gold) 100%);
       border-radius: 999px;
       transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
       min-width: 0;
@@ -525,7 +493,7 @@
     .pledge-form {
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 12px;
     }
 
     .form-row-2 {
@@ -556,11 +524,11 @@
     .field-group input[type="email"],
     .field-group input[type="number"] {
       width: 100%;
-      padding: 10px 12px;
+      padding: 11px 12px;
       font-family: inherit;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 600;
-      border: 2px solid var(--rule);
+      border: 2px solid var(--border);
       border-radius: 8px;
       background: #FFFFFF;
       color: var(--ink);
@@ -568,8 +536,8 @@
 
     .field-group input:focus {
       outline: none;
-      border-color: var(--mcm-pine);
-      box-shadow: 0 0 0 3px rgba(79, 122, 90, 0.2);
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(75, 46, 131, 0.18);
     }
 
     .amount-input-wrap {
@@ -583,7 +551,7 @@
       left: 12px;
       font-weight: 800;
       font-size: 15px;
-      color: var(--mcm-pine-dark);
+      color: var(--purple);
     }
 
     .amount-input-wrap input {
@@ -595,7 +563,7 @@
       align-items: flex-start;
       gap: 10px;
       background: #FFFFFF;
-      border: 2px solid var(--rule);
+      border: 2px solid var(--border);
       border-radius: 8px;
       padding: 10px 12px;
       cursor: pointer;
@@ -605,7 +573,7 @@
       width: 20px;
       height: 20px;
       margin-top: 1px;
-      accent-color: var(--mcm-pine);
+      accent-color: var(--purple);
       cursor: pointer;
       flex-shrink: 0;
     }
@@ -619,26 +587,27 @@
 
     .pledge-submit-btn {
       width: 100%;
-      background-color: var(--mcm-gold);
+      background-color: var(--gold);
       color: var(--ink);
-      border: 2px solid var(--rule);
+      border: 2.5px solid var(--border);
       border-radius: 999px;
-      padding: 12px 20px;
+      padding: 14px 22px;
       font-family: inherit;
-      font-size: 16px;
+      font-size: 16.5px;
       font-weight: 800;
       cursor: pointer;
-      box-shadow: 3px 3px 0 var(--rule);
-      transition: transform 0.1s ease, background-color 0.15s ease;
+      box-shadow: 4px 4px 0 var(--border);
+      transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.1s ease;
+      margin-top: 2px;
     }
 
     .pledge-submit-btn:hover {
-      background-color: #F0AE26;
+      background-color: #F4B800;
     }
 
     .pledge-submit-btn:active {
       transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--rule);
+      box-shadow: 1px 1px 0 var(--border);
     }
 
     .pledge-submit-btn:disabled {
@@ -670,65 +639,67 @@
       border: 2px solid #C62828;
     }
 
-    /* BIG MACHO MONUMENT BUTTON */
-    .big-hub-btn {
+    /* QUIETER SECONDARY ACTIONS BELOW PLEDGE FORM */
+    .secondary-actions {
       width: 100%;
-      background-color: var(--purple);
-      color: #FFFFFF;
-      border: 2.5px solid var(--rule);
-      border-radius: 12px;
-      padding: 16px 18px;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1.5px solid #E6E1D6;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .secondary-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .quiet-merch-link {
+      width: 100%;
+      background-color: #FAF8F3;
+      color: var(--ink);
+      border: 1.5px solid #C8C1B4;
+      border-radius: 10px;
+      padding: 12px 16px;
       text-decoration: none;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 6px;
-      box-shadow: 4px 4px 0 var(--mcm-gold);
-      margin-top: 18px;
-      transition: transform 0.1s ease, background-color 0.15s ease;
+      gap: 3px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
-    .big-hub-btn:hover {
-      background-color: var(--purple-dark);
+    .quiet-merch-link:hover {
+      background-color: var(--purple-tint);
+      border-color: var(--purple);
     }
 
-    .big-hub-btn:active {
-      transform: translate(2px, 2px);
-    }
-
-    .big-hub-cheer {
+    .quiet-merch-title {
       font-size: 14px;
-      font-weight: 700;
-      line-height: 1.38;
-      color: #FFFFFF;
-      max-width: 420px;
-    }
-
-    .big-hub-title {
-      font-size: 17.5px;
       font-weight: 800;
-      color: #FFD54F;
-      letter-spacing: 0.01em;
+      color: var(--purple);
     }
 
-    .big-hub-sub {
-      font-size: 12px;
-      font-weight: 700;
-      color: #EDE7F6;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+    .quiet-merch-cheer {
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--muted);
+      max-width: 410px;
     }
 
     /* TEXT MESSAGE SHARE BOX */
     .sms-box {
       width: 100%;
-      margin-top: 18px;
-      background: var(--mcm-gold-soft);
-      border: 2px solid var(--rule);
-      border-radius: 12px;
+      background: #FAF8F3;
+      border: 1.5px solid #C8C1B4;
+      border-radius: 10px;
       padding: 12px 14px;
       text-align: left;
-      box-shadow: 3px 3px 0 var(--rule);
     }
 
     .sms-box-header {
@@ -744,53 +715,50 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--mcm-pine-dark);
+      color: var(--muted);
     }
 
     .shuffle-sms-btn {
-      background: #FFFDF8;
+      background: #FFFFFF;
       color: var(--ink);
-      border: 1.5px solid var(--rule);
+      border: 1.5px solid #C8C1B4;
       border-radius: 999px;
-      padding: 4px 10px;
+      padding: 3px 10px;
       font-family: inherit;
       font-size: 11.5px;
-      font-weight: 800;
+      font-weight: 700;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      transition: background-color 0.15s ease, transform 0.1s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
     .shuffle-sms-btn:hover {
-      background: var(--mcm-ice);
-    }
-
-    .shuffle-sms-btn:active {
-      transform: scale(0.96);
+      background: var(--purple-tint);
+      border-color: var(--purple);
     }
 
     .sms-preview {
-      font-size: 13.5px;
-      font-weight: 700;
+      font-size: 13px;
+      font-weight: 600;
       line-height: 1.4;
       color: var(--ink);
-      background: #FFFDF8;
-      border: 1.5px dashed var(--mcm-pine);
+      background: #FFFFFF;
+      border: 1px dashed #C8C1B4;
       border-radius: 8px;
-      padding: 9px 11px;
+      padding: 8px 10px;
       margin-bottom: 10px;
     }
 
     .share-btn {
       width: 100%;
-      background-color: var(--mcm-gold);
+      background-color: #FFFFFF;
       color: var(--ink);
-      border: 2px solid var(--rule);
+      border: 2px solid var(--border);
       border-radius: 999px;
-      padding: 10px 20px;
-      font-size: 14px;
+      padding: 9px 18px;
+      font-size: 13.5px;
       font-weight: 800;
       cursor: pointer;
       text-decoration: none;
@@ -798,17 +766,11 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      box-shadow: 2px 2px 0 var(--rule);
-      transition: transform 0.1s ease, background-color 0.15s ease;
+      transition: background-color 0.15s ease;
     }
 
     .share-btn:hover {
-      background-color: #F0AE26;
-    }
-
-    .share-btn:active {
-      transform: translate(1px, 1px);
-      box-shadow: 1px 1px 0 var(--rule);
+      background-color: var(--gold-light);
     }
 
     /* SOCIAL LINKS */
@@ -818,36 +780,36 @@
       justify-content: center;
       gap: 10px;
       width: 100%;
-      margin-top: 16px;
     }
 
     .social-pill {
       flex: 1;
-      min-width: 160px;
-      background: #FFFDF8;
-      color: var(--mcm-pine-dark);
-      border: 2px solid var(--mcm-pine);
+      min-width: 150px;
+      background: transparent;
+      color: var(--muted);
+      border: 1.5px solid #CFC9BC;
       border-radius: 999px;
-      padding: 9px 14px;
-      font-size: 13px;
-      font-weight: 800;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: background-color 0.15s ease, color 0.15s ease;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
     .social-pill:hover {
-      background: var(--mcm-pine);
-      color: #FFFFFF;
+      background: var(--purple-tint);
+      color: var(--purple);
+      border-color: var(--purple);
     }
 
     footer {
       width: 100%;
-      max-width: 500px;
-      margin-top: 22px;
+      max-width: 480px;
+      margin-top: 24px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -869,10 +831,10 @@
     }
 
     footer a {
-      color: var(--mcm-pine-dark);
+      color: var(--purple);
       font-weight: 700;
       text-decoration: none;
-      border-bottom: 1.5px solid var(--mcm-gold);
+      border-bottom: 1.5px solid var(--gold);
     }
 
     footer a:hover {
@@ -890,48 +852,38 @@
 
   <main>
     <div class="stage-card">
-      <div class="mcm-top-band"></div>
+      <div class="sweater-trim"></div>
 
       <!-- STAGE 1: WRAPPED GIFT -->
       <div id="wrappedView">
-        <div class="mcm-badge">60515 + 60516 • Mid-Century Holiday Edition</div>
-
-        <div class="mcm-art-showcase">
-          <div class="mcm-art-frame">
-            <img
-              src="mid-century-christmas.jpg"
-              alt="Mid-century modern holiday illustration of a woman in a red skirt and black top decorating an evergreen tree with starburst topper and presents below"
-            />
-          </div>
-          <div class="mcm-art-caption">
-            <span>Main Street Holiday Wish</span>
-            <span>Est. 1950s Spirit</span>
-          </div>
-        </div>
+        <div class="zip-pill">Special Delivery • 60515 + 60516</div>
 
         <div class="gift-stage" id="giftTrigger" role="button" tabindex="0" aria-label="Open the Christmas package">
           <div class="gift-box-wrap" id="giftBoxWrap">
-            <svg viewBox="0 0 220 200" width="210" height="196" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Mid-Century Ground Shadow -->
-              <ellipse cx="110" cy="186" rx="74" ry="8" fill="#1D1B18" fill-opacity="0.14" />
+            <svg viewBox="0 0 220 210" width="210" height="205" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shadow -->
+              <ellipse cx="110" cy="196" rx="76" ry="9" fill="#111111" fill-opacity="0.12" />
               <!-- Box Base -->
-              <rect x="36" y="70" width="148" height="110" rx="8" fill="#4F7A5A" stroke="#1D1B18" stroke-width="3.5" />
-              <!-- Mid-Century Starburst / Dots -->
-              <circle cx="58" cy="98" r="3" fill="#E5A11D" />
-              <circle cx="58" cy="152" r="3" fill="#E5A11D" />
-              <circle cx="162" cy="98" r="3" fill="#E5A11D" />
-              <circle cx="162" cy="152" r="3" fill="#E5A11D" />
-              <!-- Vertical Red Ribbon -->
-              <rect x="97" y="70" width="26" height="110" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
-              <!-- Horizontal Red Ribbon -->
-              <rect x="36" y="116" width="148" height="22" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
+              <rect x="34" y="76" width="152" height="114" rx="10" fill="#4B2E83" stroke="#111111" stroke-width="4" />
+              <!-- Subtle Knit Pattern Dots on Box -->
+              <circle cx="56" cy="105" r="2.5" fill="#7E57C2" />
+              <circle cx="56" cy="135" r="2.5" fill="#7E57C2" />
+              <circle cx="56" cy="165" r="2.5" fill="#7E57C2" />
+              <circle cx="164" cy="105" r="2.5" fill="#7E57C2" />
+              <circle cx="164" cy="135" r="2.5" fill="#7E57C2" />
+              <circle cx="164" cy="165" r="2.5" fill="#7E57C2" />
+              <!-- Vertical Gold Ribbon -->
+              <rect x="96" y="76" width="28" height="114" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+              <!-- Horizontal Gold Ribbon -->
+              <rect x="34" y="122" width="152" height="24" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
               <!-- Box Lid -->
-              <rect x="28" y="48" width="164" height="26" rx="6" fill="#63916F" stroke="#1D1B18" stroke-width="3.5" />
-              <rect x="97" y="48" width="26" height="26" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
-              <!-- Mid-Century Ribbon Bow -->
-              <path d="M110 48 C86 18, 52 22, 62 44 C67 52, 92 50, 110 48 Z" fill="#E5A11D" stroke="#1D1B18" stroke-width="3.5" stroke-linejoin="round" />
-              <path d="M110 48 C134 18, 168 22, 158 44 C153 52, 128 50, 110 48 Z" fill="#E5A11D" stroke="#1D1B18" stroke-width="3.5" stroke-linejoin="round" />
-              <circle cx="110" cy="48" r="9" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
+              <rect x="26" y="52" width="168" height="28" rx="7" fill="#5D3A9B" stroke="#111111" stroke-width="4" />
+              <rect x="96" y="52" width="28" height="28" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+              <!-- Ribbon Bow Loops -->
+              <path d="M110 52 C88 22, 54 24, 62 46 C67 56, 92 54, 110 52 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+              <path d="M110 52 C132 22, 166 24, 158 46 C153 56, 128 54, 110 52 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+              <!-- Bow Center Knot -->
+              <rect x="99" y="42" width="22" height="18" rx="6" fill="#FFD54F" stroke="#111111" stroke-width="3.5" />
             </svg>
             <div class="gift-tag">
               <strong>To: Downers Grove</strong>
@@ -947,53 +899,64 @@
 
       <!-- STAGE 2: UNWRAPPED OPEN BOX & COPY REVEAL -->
       <div class="reveal-stage" id="revealView">
-        <button type="button" class="mcm-badge pride-pill" id="resetGiftBtn" title="Back to wrapped present">
+        <button type="button" class="zip-pill pride-pill" id="resetGiftBtn" title="Back to wrapped present">
           The Pride of Downers Grove
         </button>
 
-        <p class="reveal-kicker">All Downers Grove wants for Christmas...</p>
+        <div class="punchline-hero">
+          <p class="reveal-kicker">All Downers Grove wants for Christmas...</p>
 
-        <div class="open-box-wrap" aria-hidden="true">
-          <svg viewBox="0 0 240 215" width="230" height="205" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible;">
-            <ellipse cx="112" cy="198" rx="74" ry="8" fill="#1D1B18" fill-opacity="0.14" />
-            <polygon points="38,94 186,94 172,78 52,78" fill="#293E2F" stroke="#1D1B18" stroke-width="3.5" stroke-linejoin="round" />
-            <line x1="52" y1="78" x2="52" y2="94" stroke="#1D1B18" stroke-width="3" />
-            <line x1="172" y1="78" x2="172" y2="94" stroke="#1D1B18" stroke-width="3" />
+          <div class="open-box-wrap" aria-hidden="true">
+            <svg viewBox="0 0 240 220" width="196" height="176" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible;">
+              <!-- Ground Shadow -->
+              <ellipse cx="112" cy="204" rx="76" ry="9" fill="#111111" fill-opacity="0.12" />
 
-            <rect x="38" y="94" width="148" height="98" rx="8" fill="#4F7A5A" stroke="#1D1B18" stroke-width="3.5" />
-            <rect x="99" y="94" width="26" height="98" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
-            <rect x="38" y="132" width="148" height="22" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
+              <!-- Open Box Interior -->
+              <polygon points="36,96 188,96 174,80 50,80" fill="#2A174D" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+              <line x1="50" y1="80" x2="50" y2="96" stroke="#111111" stroke-width="3.5" />
+              <line x1="174" y1="80" x2="174" y2="96" stroke="#111111" stroke-width="3.5" />
 
-            <g class="open-box-lid">
-              <path d="M112 40 C88 10, 54 14, 64 36 C69 44, 94 42, 112 40 Z" fill="#E5A11D" stroke="#1D1B18" stroke-width="3.5" stroke-linejoin="round" />
-              <path d="M112 40 C136 10, 170 14, 160 36 C155 44, 130 42, 112 40 Z" fill="#E5A11D" stroke="#1D1B18" stroke-width="3.5" stroke-linejoin="round" />
-              <rect x="30" y="40" width="164" height="26" rx="6" fill="#63916F" stroke="#1D1B18" stroke-width="3.5" />
-              <rect x="99" y="40" width="26" height="26" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
-              <circle cx="112" cy="40" r="9" fill="#D93829" stroke="#1D1B18" stroke-width="3" />
-            </g>
-          </svg>
-          <div class="gift-tag" style="right: -8px; bottom: 18px;">
-            <strong>To: Downers Grove</strong>
-            <span>From: The North Pole</span>
+              <!-- Box Base -->
+              <rect x="36" y="96" width="152" height="102" rx="10" fill="#4B2E83" stroke="#111111" stroke-width="4" />
+
+              <!-- Subtle Knit Pattern Dots on Box -->
+              <circle cx="58" cy="120" r="2.5" fill="#7E57C2" />
+              <circle cx="58" cy="176" r="2.5" fill="#7E57C2" />
+              <circle cx="166" cy="120" r="2.5" fill="#7E57C2" />
+
+              <!-- Vertical Gold Ribbon -->
+              <rect x="98" y="96" width="28" height="102" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+              <!-- Horizontal Gold Ribbon -->
+              <rect x="36" y="136" width="152" height="24" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+
+              <!-- Popped-Off Lid & Gold Bow -->
+              <g class="open-box-lid">
+                <path d="M112 42 C90 12, 56 14, 64 36 C69 46, 94 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+                <path d="M112 42 C134 12, 168 14, 160 36 C155 46, 130 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+                <rect x="28" y="42" width="168" height="28" rx="7" fill="#5D3A9B" stroke="#111111" stroke-width="4" />
+                <rect x="98" y="42" width="28" height="28" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
+                <rect x="101" y="32" width="22" height="18" rx="6" fill="#FFD54F" stroke="#111111" stroke-width="3.5" />
+              </g>
+            </svg>
           </div>
-        </div>
 
-        <h1>Is a Macho Man Statue at the Main Street Train Station in 2027.</h1>
-        <p class="subhead">It is time to celebrate Randy Poffo, Downers Grove North Class of ’71.</p>
+          <h1>Is a Macho Man Statue at the Main Street Train Station in 2027.</h1>
+          <p class="subhead">It is time to celebrate Randy Poffo, Downers Grove North Class of ’71.</p>
 
-        <!-- WHY BUTTON & BOX -->
-        <button type="button" class="primary-btn" id="whyBtn">Why Does Downers Grove Need The Macho Monument?</button>
+          <!-- QUIETER SECONDARY "WHY" TRIGGER -->
+          <button type="button" class="secondary-why-btn" id="whyBtn">Why Does Downers Grove Need The Macho Monument?</button>
 
-        <div class="why-box" id="whyBox" aria-live="polite">
-          <p class="why-text" id="whyText"></p>
+          <div class="why-box" id="whyBox" aria-live="polite">
+            <p class="why-text" id="whyText"></p>
+          </div>
         </div>
 
         <hr class="section-divider" />
 
-        <!-- BIG PLEDGE CTA & GOOGLE SHEET FORM -->
+        <!-- PRIMARY CTA: PLEDGE FORM & GOOGLE SHEET TRACKER -->
         <section class="pledge-section" aria-label="Macho Man Statue Pledge Tracker">
           <div class="big-pledge-cta">
-            <span class="big-pledge-cta-eyebrow">Help us Make This a Reality</span>
+            <span class="big-pledge-cta-eyebrow">Primary Action • Make This a Reality</span>
             <h2>Pledge to Fund the Macho Monument</h2>
           </div>
           <p class="pledge-disclaimer">This is a pledge only. No donations are collected today.</p>
@@ -1042,39 +1005,40 @@
           </form>
         </section>
 
-        <!-- BIG MACHO MONUMENT BUTTON -->
-        <a class="big-hub-btn" href="https://machomonument.com/" target="_blank" rel="noopener">
-          <div class="big-hub-cheer">
-            The best way to spread Christmas cheer is buying and wearing a Macho Monument T-Shirt around town.
-          </div>
-          <div class="big-hub-title">Buy merch, Back the Movement →</div>
-          <div class="big-hub-sub">Visit MachoMonument.com</div>
-        </a>
+        <!-- QUIETER SECONDARY ACTIONS BELOW PLEDGE FORM -->
+        <div class="secondary-actions">
+          <div class="secondary-label">More Ways to Support &amp; Share</div>
 
-        <!-- GROUP TEXT MESSAGE SHARE BOX -->
-        <div class="sms-box">
-          <div class="sms-box-header">
-            <span class="sms-box-label">Group Chat Text Message</span>
-            <button type="button" class="shuffle-sms-btn" id="shuffleSmsBtn" title="Shuffle text message">
-              🔀 Shuffle Text
-            </button>
-          </div>
-          <p class="sms-preview" id="smsPreview">
-            See what Downers Grove wants for Christmas. Click to open the present. https://alldownerswantsforchristmas.com/ 🎅✨
-          </p>
-          <a class="share-btn" id="shareBtn" href="sms:?&body=See%20what%20Downers%20Grove%20wants%20for%20Christmas.%20Click%20to%20open%20the%20present.%20https%3A%2F%2Falldownerswantsforchristmas.com%2F%20%F0%9F%8E%85%E2%9C%A8">
-            🎁 Text This Gift to the Group Chat
+          <a class="quiet-merch-link" href="https://machomonument.com/" target="_blank" rel="noopener">
+            <div class="quiet-merch-title">Buy a Macho Monument T-Shirt at MachoMonument.com →</div>
+            <div class="quiet-merch-cheer">
+              The best way to spread Christmas cheer is buying and wearing a Macho Monument T-Shirt around town.
+            </div>
           </a>
-        </div>
 
-        <!-- SOCIAL FOLLOW LINKS -->
-        <div class="social-row">
-          <a class="social-pill" href="https://www.instagram.com/machomonument/" target="_blank" rel="noopener">
-            📸 Follow on Instagram
-          </a>
-          <a class="social-pill" href="https://www.facebook.com/macho.monument.downers.grove/" target="_blank" rel="noopener">
-            👍 Follow on Facebook
-          </a>
+          <div class="sms-box">
+            <div class="sms-box-header">
+              <span class="sms-box-label">Group Chat Text Message</span>
+              <button type="button" class="shuffle-sms-btn" id="shuffleSmsBtn" title="Shuffle text message">
+                🔀 Shuffle Text
+              </button>
+            </div>
+            <p class="sms-preview" id="smsPreview">
+              See what Downers Grove wants for Christmas. Click to open the present. https://alldownerswantsforchristmas.com/ 🎅✨
+            </p>
+            <a class="share-btn" id="shareBtn" href="sms:?&body=See%20what%20Downers%20Grove%20wants%20for%20Christmas.%20Click%20to%20open%20the%20present.%20https%3A%2F%2Falldownerswantsforchristmas.com%2F%20%F0%9F%8E%85%E2%9C%A8">
+              🎁 Text This Gift to the Group Chat
+            </a>
+          </div>
+
+          <div class="social-row">
+            <a class="social-pill" href="https://www.instagram.com/machomonument/" target="_blank" rel="noopener">
+              📸 Follow on Instagram
+            </a>
+            <a class="social-pill" href="https://www.facebook.com/macho.monument.downers.grove/" target="_blank" rel="noopener">
+              👍 Follow on Facebook
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -1269,7 +1233,7 @@
 
     function launchUnwrapConfetti() {
       confettiLayer.innerHTML = "";
-      const colors = ["#D93829", "#4F7A5A", "#E5A11D", "#4B2E83", "#1D1B18"];
+      const colors = ["#4B2E83", "#7E57C2", "#E5A900", "#FFD54F", "#111111"];
       const icons = ["★", "✦", "❄", "🎁"];
 
       for (let i = 0; i < 65; i++) {
@@ -1356,7 +1320,7 @@
       setTimeout(shuffleSmsMessage, 250);
     });
 
-    // Subtle Snowfall
+    // Subtle Purple Snowfall
     const canvas = document.getElementById("snowCanvas");
     const ctx = canvas.getContext("2d");
     let flakes = [];
@@ -1368,14 +1332,14 @@
     window.addEventListener("resize", resizeSnow);
     resizeSnow();
 
-    for (let i = 0; i < 60; i++) {
+    for (let i = 0; i < 65; i++) {
       flakes.push({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
-        r: Math.random() * 2.5 + 1.1,
-        vy: Math.random() * 1.05 + 0.45,
-        vx: (Math.random() - 0.5) * 0.35,
-        alpha: Math.random() * 0.45 + 0.3
+        r: Math.random() * 2.6 + 1.1,
+        vy: Math.random() * 1.1 + 0.5,
+        vx: (Math.random() - 0.5) * 0.4,
+        alpha: Math.random() * 0.5 + 0.35
       });
     }
 
@@ -1390,7 +1354,7 @@
         }
         ctx.beginPath();
         ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(79, 122, 90, ${f.alpha})`;
+        ctx.fillStyle = `rgba(75, 46, 131, ${f.alpha})`;
         ctx.fill();
       }
       requestAnimationFrame(drawSnow);
