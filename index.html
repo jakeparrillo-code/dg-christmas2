@@ -155,6 +155,43 @@
       100% { transform: translateY(105vh) translateX(-8px); }
     }
 
+    /* 8-Bit Lightning Bolt Drop Layer */
+    .bolt-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 950;
+      overflow: hidden;
+    }
+
+    .pixel-bolt {
+      position: absolute;
+      top: -64px;
+      width: 34px;
+      height: 46px;
+      image-rendering: pixelated;
+      filter: drop-shadow(3px 3px 0 var(--border-ink));
+      animation: boltDrop linear forwards;
+    }
+
+    @keyframes boltDrop {
+      0% {
+        transform: translateY(-60px) rotate(-8deg);
+        opacity: 1;
+      }
+      50% {
+        transform: translateY(52vh) rotate(6deg);
+        opacity: 1;
+      }
+      90% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(108vh) rotate(-6deg);
+        opacity: 0;
+      }
+    }
+
     /* Main Container */
     .wrap {
       position: relative;
@@ -624,6 +661,9 @@
   <!-- Pixel Snow Overlay -->
   <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
 
+  <!-- 8-Bit Lightning Bolt Drop Overlay -->
+  <div class="bolt-layer" id="boltLayer" aria-hidden="true"></div>
+
   <main class="wrap">
     <!-- HERO / GIFT UNWRAP STAGE -->
     <section class="pixel-box red-accent hero">
@@ -728,7 +768,7 @@
           <strong>OH YEAH!</strong> Let’s bring a 7-foot bronze statue of Downers Grove North Class of ’71 legend <strong>Randy “Macho Man” Savage</strong> to the Main Street Train Station in 2027.
         </div>
         <button type="button" class="btn-pixel btn-mini" id="replayAudioBtn">
-          🔊 Replay Audio
+          ⚡ Replay Oh Yeah
         </button>
       </div>
     </section>
@@ -863,6 +903,56 @@
       }
     })();
 
+    // Spawn 8-bit pixel lightning bolts across the screen
+    function dropLightningBolts() {
+      const layer = document.getElementById("boltLayer");
+      if (!layer) return;
+
+      const palettes = [
+        { fill: "#ffcc33", hi: "#fff394" }, // Macho Gold
+        { fill: "#ffe64d", hi: "#ffffff" }, // Electric Yellow
+        { fill: "#ff4d4d", hi: "#ffb3b3" }  // Holiday Red
+      ];
+
+      const boltCount = 34;
+
+      for (let i = 0; i < boltCount; i++) {
+        const palette = palettes[i % palettes.length];
+        const bolt = document.createElement("div");
+        bolt.className = "pixel-bolt";
+
+        const scale = (0.75 + Math.random() * 0.65).toFixed(2);
+        const duration = (1.7 + Math.random() * 1.4).toFixed(2);
+        const delay = (Math.random() * 0.75).toFixed(2);
+
+        bolt.style.left = (Math.random() * 94) + "vw";
+        bolt.style.width = Math.round(34 * scale) + "px";
+        bolt.style.height = Math.round(46 * scale) + "px";
+        bolt.style.animationDuration = duration + "s";
+        bolt.style.animationDelay = delay + "s";
+
+        // 12x16 stepped 8-bit lightning bolt SVG
+        bolt.innerHTML =
+          '<svg viewBox="0 0 12 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" width="100%" height="100%">' +
+            '<rect x="6" y="1" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="5" y="3" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="4" y="5" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="3" y="7" width="7" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="5" y="9" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="4" y="11" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="3" y="13" width="3" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="6" y="1" width="1" height="6" fill="' + palette.hi + '"/>' +
+            '<rect x="5" y="9" width="1" height="4" fill="' + palette.hi + '"/>' +
+          '</svg>';
+
+        layer.appendChild(bolt);
+
+        setTimeout(function () {
+          bolt.remove();
+        }, (parseFloat(duration) + parseFloat(delay) + 0.3) * 1000);
+      }
+    }
+
     // Play reveal audio clip safely
     function playRevealSound() {
       const audio = document.getElementById("revealAudio");
@@ -905,6 +995,7 @@
     // Open Present Reveal Handler
     function openPresent() {
       playRevealSound();
+      dropLightningBolts();
 
       const headline = document.getElementById("heroHeadline");
       const sub = document.getElementById("heroSub");
@@ -934,7 +1025,10 @@
       }
     });
 
-    document.getElementById("replayAudioBtn").addEventListener("click", playRevealSound);
+    document.getElementById("replayAudioBtn").addEventListener("click", function () {
+      playRevealSound();
+      dropLightningBolts();
+    });
 
     // Pledge Form Submission
     document.getElementById("pledgeForm").addEventListener("submit", async function (e) {
