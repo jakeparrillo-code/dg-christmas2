@@ -60,7 +60,6 @@
       line-height: 1.4;
       min-height: 100vh;
       overflow-x: hidden;
-      image-rendering: pixelated;
     }
 
     /* Subtle CRT scanline texture */
@@ -255,6 +254,7 @@
       display: block;
       margin: 0 auto;
       filter: drop-shadow(6px 6px 0 var(--border-ink));
+      image-rendering: pixelated;
     }
 
     .bounce-idle {
@@ -264,6 +264,75 @@
     @keyframes pixelBounce {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-6px); }
+    }
+
+    /* Layered Open Box + Emerging Macho Santa Reveal */
+    .open-reveal-stage {
+      position: relative;
+      width: 290px;
+      height: 315px;
+      margin: 4px auto 0;
+    }
+
+    /* Back interior lip of box behind him */
+    .box-back-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 220px;
+      height: 220px;
+      z-index: 1;
+      image-rendering: pixelated;
+    }
+
+    /* Emerging Macho Santa Bust */
+    .macho-emerge-wrap {
+      position: absolute;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 245px;
+      z-index: 2;
+      pointer-events: none;
+      animation: machoRise 0.65s steps(8) forwards;
+    }
+
+    .macho-emerge-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter:
+        drop-shadow(4px 4px 0 var(--border-ink))
+        drop-shadow(0 0 14px rgba(255, 204, 51, 0.45));
+    }
+
+    @keyframes machoRise {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 72px) scale(0.75);
+      }
+      65% {
+        opacity: 1;
+        transform: translate(-50%, -10px) scale(1.04);
+      }
+      100% {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1);
+      }
+    }
+
+    /* Front box wall + popped lid layered OVER the bottom of his torso */
+    .box-front-svg {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 220px;
+      height: 220px;
+      z-index: 3;
+      filter: drop-shadow(6px 6px 0 var(--border-ink));
+      image-rendering: pixelated;
     }
 
     /* Retro Arcade Button */
@@ -338,7 +407,7 @@
       border: 4px solid var(--border-ink);
       box-shadow: 5px 5px 0 var(--border-ink);
       padding: 14px 16px;
-      margin: 18px auto 0;
+      margin: 14px auto 0;
       color: var(--cream);
       font-size: 24px;
     }
@@ -565,6 +634,7 @@
 
       <!-- Interactive Pixel Gift Box -->
       <div class="gift-stage bounce-idle" id="giftStage" role="button" tabindex="0" aria-label="Open the Present to Find Out">
+
         <!-- CLOSED 8-BIT GIFT BOX -->
         <svg id="closedBoxSvg" class="gift-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
           <!-- Gold Ribbon Bow -->
@@ -598,34 +668,46 @@
           <rect x="28" y="16" width="1" height="1" fill="#ffcc33"/>
         </svg>
 
-        <!-- OPEN 8-BIT GIFT BOX (Popped Lid + Gold Ribbon, No Statue Image) -->
-        <svg id="openBoxSvg" class="gift-svg hidden" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-          <!-- Popped-Off Tilted Lid Top-Left -->
-          <rect x="2" y="3" width="14" height="4" fill="#d62828"/>
-          <rect x="2" y="3" width="14" height="1" fill="#ff5959"/>
-          <rect x="7" y="3" width="4" height="4" fill="#ffcc33"/>
-          <rect x="5" y="1" width="3" height="2" fill="#ffcc33"/>
-          <rect x="10" y="1" width="3" height="2" fill="#ffcc33"/>
-          <!-- Festive Gold & Snow Burst Particles -->
-          <rect x="15" y="4" width="2" height="2" fill="#ffcc33"/>
-          <rect x="20" y="2" width="2" height="2" fill="#ffffff"/>
-          <rect x="25" y="5" width="2" height="2" fill="#ffcc33"/>
-          <rect x="12" y="9" width="2" height="2" fill="#38e57d"/>
-          <rect x="22" y="8" width="2" height="2" fill="#ff4d4d"/>
-          <rect x="17" y="10" width="2" height="2" fill="#ffe680"/>
-          <!-- Open Box Interior -->
-          <rect x="7" y="13" width="18" height="3" fill="#4a0909"/>
-          <!-- Open Box Front Body -->
-          <rect x="6" y="15" width="20" height="14" fill="#b81d1d"/>
-          <rect x="6" y="15" width="2" height="14" fill="#d62828"/>
-          <rect x="24" y="15" width="2" height="14" fill="#8f1414"/>
-          <rect x="6" y="28" width="20" height="1" fill="#6b0d0d"/>
-          <!-- Front Gold Ribbon -->
-          <rect x="14" y="15" width="4" height="14" fill="#ffcc33"/>
-          <rect x="15" y="15" width="2" height="14" fill="#ffe680"/>
-          <rect x="6" y="20" width="20" height="4" fill="#ffcc33"/>
-          <rect x="6" y="21" width="20" height="2" fill="#ffe680"/>
-        </svg>
+        <!-- OPEN 8-BIT GIFT BOX WITH SANTA-HAT BRONZE MACHO MAN EMERGING -->
+        <div id="openRevealStage" class="open-reveal-stage hidden">
+          <!-- Back Interior Wall of Box (behind torso) -->
+          <svg class="box-back-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <rect x="6" y="13" width="20" height="5" fill="#4a0909"/>
+            <rect x="6" y="13" width="20" height="1" fill="#7a1212"/>
+          </svg>
+
+          <!-- Santa-Hat Bronze Macho Man Bust Emerging -->
+          <div class="macho-emerge-wrap">
+            <img src="macho-santa.png" alt="Bronze Macho Man Randy Savage statue wearing a Santa hat" class="macho-emerge-img" />
+          </div>
+
+          <!-- Front Wall + Popped-Off Lid + Sparkles (in front of torso base) -->
+          <svg class="box-front-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <!-- Popped-Off Tilted Lid Top-Left -->
+            <rect x="1" y="4" width="11" height="3" fill="#d62828"/>
+            <rect x="1" y="4" width="11" height="1" fill="#ff5959"/>
+            <rect x="5" y="4" width="3" height="3" fill="#ffcc33"/>
+            <rect x="3" y="2" width="3" height="2" fill="#ffcc33"/>
+            <rect x="7" y="2" width="3" height="2" fill="#ffcc33"/>
+            <!-- Festive Sparkle Bursts -->
+            <rect x="27" y="3" width="2" height="2" fill="#ffcc33"/>
+            <rect x="29" y="8" width="2" height="2" fill="#ffffff"/>
+            <rect x="2" y="10" width="2" height="2" fill="#38e57d"/>
+            <rect x="28" y="13" width="2" height="2" fill="#ff4d4d"/>
+            <!-- Open Box Front Body -->
+            <rect x="6" y="16" width="20" height="13" fill="#b81d1d"/>
+            <rect x="6" y="16" width="20" height="1" fill="#ff5959"/>
+            <rect x="6" y="16" width="2" height="13" fill="#d62828"/>
+            <rect x="24" y="16" width="2" height="13" fill="#8f1414"/>
+            <rect x="6" y="28" width="20" height="1" fill="#6b0d0d"/>
+            <!-- Front Gold Ribbon -->
+            <rect x="14" y="16" width="4" height="13" fill="#ffcc33"/>
+            <rect x="15" y="16" width="2" height="13" fill="#ffe680"/>
+            <rect x="6" y="21" width="20" height="4" fill="#ffcc33"/>
+            <rect x="6" y="22" width="20" height="2" fill="#ffe680"/>
+          </svg>
+        </div>
+
       </div>
 
       <div>
@@ -805,7 +887,7 @@
       const sub = document.getElementById("heroSub");
       const giftStage = document.getElementById("giftStage");
       const closedSvg = document.getElementById("closedBoxSvg");
-      const openSvg = document.getElementById("openBoxSvg");
+      const openStage = document.getElementById("openRevealStage");
       const openBtn = document.getElementById("openBtn");
       const revealBanner = document.getElementById("revealBanner");
       const revealedContent = document.getElementById("revealedContent");
@@ -814,7 +896,7 @@
       sub.classList.add("hidden");
       giftStage.classList.remove("bounce-idle");
       closedSvg.classList.add("hidden");
-      openSvg.classList.remove("hidden");
+      openStage.classList.remove("hidden");
       openBtn.classList.add("hidden");
       revealBanner.classList.remove("hidden");
       revealedContent.classList.remove("hidden");
