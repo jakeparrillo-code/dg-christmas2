@@ -225,7 +225,7 @@
       border-top: 8px solid var(--gold);
     }
 
-    /* Pill Badges */
+    /* Clickable Home Badge Pill */
     .gift-tag {
       display: inline-block;
       background: var(--red);
@@ -238,6 +238,20 @@
       box-shadow: 4px 4px 0 var(--border-ink);
       margin-bottom: 18px;
       text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.08s steps(2);
+    }
+
+    .gift-tag:hover {
+      background: #e33434;
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--border-ink);
+    }
+
+    .gift-tag:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--border-ink);
     }
 
     .gold-pill {
@@ -651,23 +665,10 @@
       text-align: left;
     }
 
-    .lore-counter {
-      font-family: 'Press Start 2P', monospace;
-      font-size: 9px;
-      color: var(--gold);
-      margin-bottom: 8px;
-      display: block;
-    }
-
-    .lore-card h3 {
-      font-size: clamp(12px, 2.8vw, 15px);
-      color: var(--snow);
-      margin-bottom: 10px;
-    }
-
     .lore-card p {
-      font-size: 23px;
+      font-size: 24px;
       color: var(--cream);
+      line-height: 1.45;
     }
 
     /* Section Headings */
@@ -749,7 +750,9 @@
   <main class="wrap">
     <!-- HERO / GIFT UNWRAP STAGE -->
     <section class="pixel-box red-accent hero">
-      <div class="gift-tag">Special Delivery 60515 + 60516</div>
+      <button type="button" class="gift-tag" id="homePillBtn" title="Return to wrapped present">
+        Special Delivery 60515 + 60516
+      </button>
 
       <!-- Headline -->
       <h1 class="hero-title" id="heroHeadline">
@@ -912,15 +915,13 @@
         </form>
       </section>
 
-      <!-- LORE SHUFFLE BUTTON & CARD -->
+      <!-- LORE SHUFFLE BUTTON & SINGLE-PARAGRAPH CARD -->
       <section class="lore-shuffle-wrap">
         <button type="button" class="btn-pixel btn-red btn-full" id="loreShuffleBtn">
           Why Does Downers Grove Need The Macho Monument?
         </button>
 
         <div class="lore-card hidden" id="loreCard">
-          <span class="lore-counter" id="loreCounter">FACT 1 OF 6</span>
-          <h3 id="loreHeading"></h3>
           <p id="loreBody"></p>
         </div>
       </section>
@@ -968,32 +969,14 @@
     let currentTotal = 605;
     let currentBackers = 11;
 
-    // Curated Lore Deck for Shuffle Button
+    // Curated Lore Deck for Single-Paragraph Shuffle
     const loreDeck = [
-      {
-        title: "Downers Grove North Class of ’71",
-        body: "Before the neon fringe, wraparound sunglasses, and WrestleMania main events, Randy Poffo walked the halls of Downers Grove North High School and played varsity baseball right here in town."
-      },
-      {
-        title: "Every Great Town Has an Icon",
-        body: "Philadelphia has Rocky. Milwaukee has the Bronze Fonz. Chickasha has the Leg Lamp. Downers Grove has The Pride of Downers Grove—and he belongs in bronze at the Main Street Train Station."
-      },
-      {
-        title: "Built for Main Street in 2027",
-        body: "With the Main Street Train Station plaza upgrades slated for 2027, a 7-foot bronze Macho Man will welcome BNSF commuters, families, and visitors right into the heart of downtown."
-      },
-      {
-        title: "Instant BNSF Landmark",
-        body: "Thousands of riders pass through the Downers Grove Main Street station every week. A bronze Intercontinental Champion turns an ordinary commuter stop into a destination."
-      },
-      {
-        title: "100% Community-Driven Civic Pride",
-        body: "Funded by private pledges and sponsors—not taxpayer dollars—the Macho Monument celebrates one of Downers Grove’s most recognizable hometown legends."
-      },
-      {
-        title: "The Cream of the Crop on the BNSF Line",
-        body: "Other western suburbs have standard historic plaques and park benches. Downers Grove produced a global pop-culture icon—let’s give him the welcome home he deserves."
-      }
+      "Before the neon fringe, wraparound sunglasses, and WrestleMania main events, Randy Poffo walked the halls of Downers Grove North High School (Class of ’71) and played varsity baseball right here in town.",
+      "Philadelphia has Rocky. Milwaukee has the Bronze Fonz. Chickasha has the Leg Lamp. Downers Grove has The Pride of Downers Grove—and he belongs in bronze at the Main Street Train Station.",
+      "With the Main Street Train Station plaza upgrades slated for 2027, a 7-foot bronze Macho Man will welcome BNSF commuters, families, and visitors right into the heart of downtown.",
+      "Thousands of riders pass through the Downers Grove Main Street station every week. A bronze Intercontinental Champion turns an ordinary commuter stop into a destination.",
+      "Funded by private pledges and sponsors—not taxpayer dollars—the Macho Monument celebrates one of Downers Grove’s most recognizable hometown legends.",
+      "Other western suburbs have standard historic plaques and park benches. Downers Grove produced a global pop-culture icon—let’s give him the welcome home he deserves."
     ];
 
     let loreIndex = -1;
@@ -1125,23 +1108,42 @@
       playRevealSound();
       dropLightningBolts();
 
-      const sub = document.getElementById("heroSub");
-      const giftStage = document.getElementById("giftStage");
-      const closedSvg = document.getElementById("closedBoxSvg");
-      const openStage = document.getElementById("openRevealStage");
-      const openBtn = document.getElementById("openBtn");
-      const revealTitleBelow = document.getElementById("revealTitleBelow");
-      const revealedContent = document.getElementById("revealedContent");
-
-      sub.classList.add("hidden");
-      giftStage.classList.remove("bounce-idle");
-      closedSvg.classList.add("hidden");
-      openStage.classList.remove("hidden");
-      openBtn.classList.add("hidden");
-      revealTitleBelow.classList.remove("hidden");
-      revealedContent.classList.remove("hidden");
+      document.getElementById("heroSub").classList.add("hidden");
+      document.getElementById("giftStage").classList.remove("bounce-idle");
+      document.getElementById("closedBoxSvg").classList.add("hidden");
+      document.getElementById("openRevealStage").classList.remove("hidden");
+      document.getElementById("openBtn").classList.add("hidden");
+      document.getElementById("revealTitleBelow").classList.remove("hidden");
+      document.getElementById("revealedContent").classList.remove("hidden");
     }
 
+    // Return to Homepage (Wrapped Present) Handler
+    function resetToHome() {
+      const audio = document.getElementById("revealAudio");
+      if (audio) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
+      document.getElementById("boltLayer").innerHTML = "";
+
+      document.getElementById("heroSub").classList.remove("hidden");
+      document.getElementById("giftStage").classList.add("bounce-idle");
+      document.getElementById("closedBoxSvg").classList.remove("hidden");
+      document.getElementById("openRevealStage").classList.add("hidden");
+      document.getElementById("openBtn").classList.remove("hidden");
+      document.getElementById("revealTitleBelow").classList.add("hidden");
+      document.getElementById("revealedContent").classList.add("hidden");
+
+      // Reset lore shuffle state
+      loreIndex = -1;
+      document.getElementById("loreCard").classList.add("hidden");
+      document.getElementById("loreShuffleBtn").textContent =
+        "Why Does Downers Grove Need The Macho Monument?";
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("homePillBtn").addEventListener("click", resetToHome);
     document.getElementById("openBtn").addEventListener("click", openPresent);
     document.getElementById("giftStage").addEventListener("click", openPresent);
     document.getElementById("giftStage").addEventListener("keydown", function (e) {
@@ -1151,19 +1153,16 @@
       }
     });
 
-    // Lore Shuffle Button Handler
+    // Lore Shuffle Button Handler (Single Lore Paragraph + "Why Else?")
     document.getElementById("loreShuffleBtn").addEventListener("click", function () {
       if (loreIndex === -1) {
         loreIndex = 0;
       } else {
         loreIndex = (loreIndex + 1) % loreDeck.length;
       }
-      const item = loreDeck[loreIndex];
-      document.getElementById("loreCounter").textContent =
-        "FACT " + (loreIndex + 1) + " OF " + loreDeck.length + " • TAP BUTTON FOR NEXT";
-      document.getElementById("loreHeading").textContent = item.title;
-      document.getElementById("loreBody").textContent = item.body;
+      document.getElementById("loreBody").textContent = loreDeck[loreIndex];
       document.getElementById("loreCard").classList.remove("hidden");
+      this.textContent = "Why Else?";
     });
 
     // Group Chat Shuffle Mode
