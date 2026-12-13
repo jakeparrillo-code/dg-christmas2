@@ -3,43 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>All Downers Grove Wants for Christmas...</title>
-  <meta name="description" content="There's One Gift That's Pure DG Civic Pride. Tap to open the present." />
+  <title>All Downers Grove Wants for Christmas is...</title>
 
-  <!-- Open Graph / iMessage & SMS Link Preview (Spoiler-Free Wrapped Box) -->
-  <meta property="og:title" content="All Downers Grove Wants for Christmas..." />
+  <!-- Open Graph / iMessage & SMS Link Preview -->
+  <meta property="og:title" content="All Downers Grove Wants for Christmas is..." />
   <meta property="og:description" content="To: Downers Grove • From: The North Pole. Tap to open the package." />
-  <meta property="og:image" content="https://alldownerswantsforchristmas.com/og-gift.jpg" />
-  <meta property="og:image:secure_url" content="https://alldownerswantsforchristmas.com/og-gift.jpg" />
+  <meta property="og:image" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
+  <meta property="og:image:secure_url" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:url" content="https://alldownerswantsforchristmas.com/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://alldownerswantsforchristmas.com/og-gift.jpg" />
-  <link rel="canonical" href="https://alldownerswantsforchristmas.com/" />
+  <meta name="twitter:image" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
 
-  <!-- Favicon: Purple Gift Box with Gold Ribbon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234B2E83'/%3E%3Crect x='43' y='0' width='14' height='100' fill='%23E5A900'/%3E%3Crect x='0' y='43' width='100' height='14' fill='%23E5A900'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23FFF9E6' stroke='%23E5A900' stroke-width='4'/%3E%3C/svg%3E" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,700&display=swap" rel="stylesheet">
+  <!-- Retro 8-Bit Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #F7F4ED;
-      --card: #FFFFFF;
-      --purple: #4B2E83;
-      --purple-dark: #331D5E;
-      --purple-light: #EDE7F6;
-      --purple-tint: #F5F1FB;
-      --gold: #E5A900;
-      --gold-light: #FFF8E1;
-      --ink: #111111;
-      --muted: #5A5650;
-      --border: #111111;
+      --bg-night: #0c1f17;
+      --bg-pine: #133124;
+      --card-bg: #183d2d;
+      --card-dark: #0f291e;
+      --red: #d62828;
+      --red-dark: #8f1414;
+      --red-light: #ff4d4d;
+      --green: #1e6b43;
+      --green-bright: #2ea866;
+      --gold: #ffcc33;
+      --gold-dark: #b8860b;
+      --snow: #f8f9fa;
+      --cream: #fff8e7;
+      --border-ink: #07120d;
     }
 
     * {
@@ -49,1330 +47,839 @@
     }
 
     body {
-      background-color: var(--bg);
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><g fill="%234B2E83" fill-opacity="0.045"><rect x="30" y="10" width="4" height="4"/><rect x="30" y="22" width="4" height="4"/><rect x="30" y="38" width="4" height="4"/><rect x="30" y="50" width="4" height="4"/><rect x="10" y="30" width="4" height="4"/><rect x="22" y="30" width="4" height="4"/><rect x="38" y="30" width="4" height="4"/><rect x="50" y="30" width="4" height="4"/><rect x="18" y="18" width="4" height="4"/><rect x="42" y="18" width="4" height="4"/><rect x="18" y="42" width="4" height="4"/><rect x="42" y="42" width="4" height="4"/></g></svg>');
-      background-size: 64px 64px;
-      color: var(--ink);
-      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-      padding: 24px 16px 32px;
-      text-align: center;
-      position: relative;
+      background-color: var(--bg-night);
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.14) 2px, transparent 2px),
+        radial-gradient(rgba(255, 204, 51, 0.12) 2px, transparent 2px),
+        linear-gradient(180deg, #091811 0%, #123023 55%, #0c1f17 100%);
+      background-size: 48px 48px, 72px 72px, 100% 100%;
+      background-position: 0 0, 24px 24px, 0 0;
+      color: var(--snow);
+      font-family: 'VT323', monospace;
+      font-size: 22px;
+      line-height: 1.4;
+      min-height: 100vh;
       overflow-x: hidden;
+      image-rendering: pixelated;
     }
 
-    /* Snow & Confetti Layers */
-    #snowCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      pointer-events: none;
-      z-index: 5;
-      opacity: 0.72;
-    }
-
-    #confettiLayer {
+    /* Subtle CRT scanline texture */
+    body::after {
+      content: "";
       position: fixed;
       inset: 0;
       pointer-events: none;
-      overflow: hidden;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0px,
+        rgba(0, 0, 0, 0) 3px,
+        rgba(0, 0, 0, 0.14) 4px
+      );
       z-index: 999;
     }
 
-    .confetti-piece {
-      position: absolute;
-      top: -20px;
-      will-change: transform, opacity;
-      animation: confettiDrop var(--dur, 2.2s) cubic-bezier(0.22, 0.85, 0.36, 1) forwards;
-    }
-
-    @keyframes confettiDrop {
-      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.9); opacity: 1; }
-      80% { opacity: 1; }
-      100% { transform: translate3d(var(--drift, 40px), 105vh, 0) rotate(var(--spin, 540deg)) scale(1); opacity: 0; }
-    }
-
-    main {
-      flex: 1;
+    /* Twinkling 8-Bit String Lights Bar */
+    .lights-bar {
+      width: 100%;
+      background: #08150f;
+      border-bottom: 4px solid var(--border-ink);
+      padding: 10px 8px 14px;
       display: flex;
-      flex-direction: column;
-      align-items: center;
       justify-content: center;
-      width: 100%;
-      max-width: 560px;
+      gap: 18px;
+      overflow: hidden;
       position: relative;
-      z-index: 10;
     }
 
-    .stage-card {
-      width: 100%;
-      background: var(--card);
-      border: 2.5px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 24px 34px;
-      box-shadow: 5px 5px 0 var(--border);
+    .lights-bar::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #234d39;
+    }
+
+    .bulb {
+      width: 14px;
+      height: 18px;
       position: relative;
+      z-index: 1;
+      border: 3px solid var(--border-ink);
+      box-shadow: 0 0 10px currentColor;
+      animation: blink 1.6s infinite alternate;
+    }
+
+    .bulb::before {
+      content: "";
+      position: absolute;
+      top: -6px;
+      left: 2px;
+      width: 4px;
+      height: 4px;
+      background: #555;
+    }
+
+    .bulb.red { background: var(--red-light); color: var(--red-light); animation-delay: 0s; }
+    .bulb.green { background: #38e57d; color: #38e57d; animation-delay: 0.4s; }
+    .bulb.gold { background: var(--gold); color: var(--gold); animation-delay: 0.8s; }
+    .bulb.snow { background: #ffffff; color: #ffffff; animation-delay: 1.2s; }
+
+    @keyframes blink {
+      0% { opacity: 0.45; transform: translateY(0); }
+      100% { opacity: 1; transform: translateY(1px); }
+    }
+
+    /* Falling Pixel Snow */
+    .snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
       overflow: hidden;
     }
 
-    /* Purple Knit Sweater Top Trim */
-    .sweater-trim {
-      height: 12px;
-      width: 100%;
+    .flake {
       position: absolute;
-      top: 0;
-      left: 0;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="30" height="12" viewBox="0 0 30 12"><path d="M0 6 L5 1 L10 6 L15 1 L20 6 L25 1 L30 6" fill="none" stroke="%234B2E83" stroke-width="2"/><circle cx="5" cy="8" r="1.5" fill="%23E5A900"/><circle cx="15" cy="8" r="1.5" fill="%23E5A900"/><circle cx="25" cy="8" r="1.5" fill="%23E5A900"/><rect x="0" y="0" width="30" height="2" fill="%234B2E83"/></svg>');
-      background-size: 30px 12px;
+      top: -12px;
+      width: 6px;
+      height: 6px;
+      background: #ffffff;
+      opacity: 0.75;
+      animation: snowfall linear infinite;
     }
 
-    .zip-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: inherit;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+    @keyframes snowfall {
+      0% { transform: translateY(-10px) translateX(0); }
+      50% { transform: translateY(50vh) translateX(12px); }
+      100% { transform: translateY(105vh) translateX(-8px); }
+    }
+
+    /* Main Container */
+    .wrap {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    /* 8-Bit Framed Card */
+    .pixel-box {
+      background: var(--card-bg);
+      border: 4px solid var(--border-ink);
+      box-shadow:
+        inset 4px 4px 0 rgba(255, 255, 255, 0.12),
+        inset -4px -4px 0 rgba(0, 0, 0, 0.35),
+        8px 8px 0 var(--border-ink);
+      padding: 24px 20px;
+      margin-bottom: 28px;
+      position: relative;
+    }
+
+    .pixel-box.red-accent {
+      border-top: 8px solid var(--red);
+    }
+
+    .pixel-box.gold-accent {
+      border-top: 8px solid var(--gold);
+    }
+
+    /* Gift Tag Pill */
+    .gift-tag {
+      display: inline-block;
+      background: var(--red);
+      color: var(--cream);
+      font-family: 'Press Start 2P', monospace;
+      font-size: 10px;
+      letter-spacing: 0.5px;
+      padding: 8px 12px;
+      border: 3px solid var(--border-ink);
+      box-shadow: 4px 4px 0 var(--border-ink);
+      margin-bottom: 18px;
       text-transform: uppercase;
-      color: var(--purple);
-      background: var(--purple-tint);
-      border: 1.5px dashed var(--purple);
-      border-radius: 999px;
-      padding: 5px 13px;
-      margin-top: 4px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Press Start 2P', monospace;
+      text-transform: uppercase;
+      line-height: 1.45;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: clamp(16px, 3.8vw, 24px);
+      color: var(--gold);
+      text-shadow: 3px 3px 0 var(--border-ink);
       margin-bottom: 14px;
     }
 
-    button.zip-pill.pride-pill {
-      font-size: clamp(12.5px, 3.4vw, 14.5px);
-      padding: 6px 16px;
-      border-width: 2px;
-      margin-bottom: 14px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+    .hero-title .reveal-line {
+      display: block;
+      color: var(--snow);
+      margin-top: 12px;
+      font-size: clamp(15px, 3.5vw, 21px);
     }
 
-    button.zip-pill.pride-pill:hover {
-      background: var(--purple);
-      color: #FFFFFF;
-      border-style: solid;
+    .hero-sub {
+      font-size: 24px;
+      color: var(--cream);
+      max-width: 540px;
+      margin: 0 auto 20px;
     }
 
-    button.zip-pill.pride-pill:active {
-      transform: scale(0.97);
-    }
-
-    /* STAGE 1: WRAPPED GIFT BOX */
+    /* Interactive Gift Box Stage */
     .gift-stage {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      margin: 8px 0 20px;
+      margin: 12px auto 22px;
       cursor: pointer;
+      display: inline-block;
+      transition: transform 0.12s steps(2);
       user-select: none;
     }
 
-    .gift-box-wrap {
-      position: relative;
-      width: 210px;
-      height: 205px;
-      transition: transform 0.2s ease;
+    .gift-stage:hover {
+      transform: translateY(-4px);
     }
 
-    .gift-stage:hover .gift-box-wrap {
-      animation: giftWiggle 0.55s ease-in-out infinite;
+    .gift-stage:active {
+      transform: translateY(2px);
     }
 
-    .gift-box-wrap.unwrapping {
-      animation: giftPopOpen 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
-    }
-
-    @keyframes giftWiggle {
-      0%, 100% { transform: rotate(0deg) scale(1.02); }
-      25% { transform: rotate(-3deg) scale(1.03); }
-      75% { transform: rotate(3deg) scale(1.03); }
-    }
-
-    @keyframes giftPopOpen {
-      0% { transform: scale(1); opacity: 1; }
-      45% { transform: scale(1.16) rotate(-2deg); opacity: 1; }
-      100% { transform: scale(0.4) translateY(-30px); opacity: 0; }
-    }
-
-    .gift-tag {
-      position: absolute;
-      right: -12px;
-      bottom: 24px;
-      background: #FFFDF7;
-      border: 2px solid var(--border);
-      border-radius: 6px;
-      padding: 6px 10px;
-      text-align: left;
-      box-shadow: 2px 2px 0 var(--border);
-      transform: rotate(6deg);
-      font-size: 11px;
-      line-height: 1.3;
-    }
-
-    .gift-tag strong {
+    .gift-svg {
+      width: 220px;
+      height: 220px;
       display: block;
-      color: var(--purple);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .gift-tag span {
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    /* STAGE 2: PUNCHLINE HERO + PLEDGE BOX */
-    .reveal-stage {
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      width: 100%;
-    }
-
-    .reveal-stage.active {
-      display: flex;
-      animation: statueReveal 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-    }
-
-    @keyframes statueReveal {
-      0% { opacity: 0; transform: scale(0.88) translateY(14px); }
-      100% { opacity: 1; transform: scale(1) translateY(0); }
-    }
-
-    .punchline-hero {
-      width: 100%;
-      max-width: 480px;
-      padding: 18px 14px 6px;
-      margin: 2px auto 16px;
-    }
-
-    .reveal-kicker {
-      font-size: clamp(1rem, 3.2vw, 1.18rem);
-      font-weight: 700;
-      color: var(--purple);
-      letter-spacing: -0.01em;
-      margin-bottom: 12px;
-    }
-
-    .open-box-wrap {
-      position: relative;
-      width: 196px;
-      height: 176px;
-      margin: 0 auto 18px;
-    }
-
-    .open-box-lid {
-      transform-origin: 42px 84px;
-      animation: lidPopFloat 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
-    }
-
-    @keyframes lidPopFloat {
-      0% { transform: translate(0, 26px) rotate(0deg); }
-      100% { transform: translate(-12px, -8px) rotate(-18deg); }
-    }
-
-    h1 {
-      font-size: clamp(1.85rem, 5.8vw, 2.5rem);
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      line-height: 1.12;
-      color: var(--ink);
-      margin-bottom: 12px;
-    }
-
-    #wrappedView h1 {
-      margin-bottom: 22px;
-    }
-
-    .subhead {
-      font-size: 15.5px;
-      font-weight: 600;
-      line-height: 1.55;
-      color: var(--muted);
-      max-width: 420px;
       margin: 0 auto;
+      filter: drop-shadow(6px 6px 0 var(--border-ink));
     }
 
-    .pre-gift-subhead {
-      margin-bottom: 14px;
+    .bounce-idle {
+      animation: pixelBounce 1.1s steps(2) infinite;
     }
 
-    .primary-btn {
-      background-color: var(--purple);
-      color: #FFFFFF;
-      border: 2px solid var(--border);
-      border-radius: 999px;
-      padding: 13px 24px;
-      font-family: inherit;
-      font-size: 15.5px;
-      font-weight: 800;
-      line-height: 1.3;
-      letter-spacing: 0.01em;
-      cursor: pointer;
-      box-shadow: 3px 3px 0 var(--border);
-      transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.1s ease;
+    @keyframes pixelBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
     }
 
-    .primary-btn:hover {
-      background-color: var(--purple-dark);
-    }
-
-    .primary-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--border);
-    }
-
-    /* PRIMARY CTA: PLEDGE FORM & THERMOMETER IN ITS OWN BOX */
-    .pledge-section {
-      width: 100%;
-      text-align: left;
-      background: var(--purple-tint);
-      border: 3px solid var(--border);
-      border-radius: 16px;
-      padding: 24px 20px;
-      box-shadow: 6px 6px 0 var(--purple);
-      margin-top: 6px;
-    }
-
-    .big-pledge-cta {
-      text-align: center;
-      margin-bottom: 10px;
-    }
-
-    .big-pledge-cta-eyebrow {
+    /* Retro Arcade Button */
+    .btn-pixel {
       display: inline-block;
-      font-size: 12px;
-      font-weight: 800;
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(11px, 2.6vw, 14px);
+      line-height: 1.4;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--ink);
+      text-decoration: none;
+      color: var(--border-ink);
       background: var(--gold);
-      border: 1.5px solid var(--border);
-      border-radius: 999px;
-      padding: 4px 13px;
-      margin-bottom: 10px;
+      border: 4px solid var(--border-ink);
+      box-shadow:
+        inset 4px 4px 0 #ffe680,
+        inset -4px -4px 0 var(--gold-dark),
+        6px 6px 0 var(--border-ink);
+      padding: 16px 22px;
+      cursor: pointer;
+      transition: transform 0.08s steps(2);
     }
 
-    .big-pledge-cta h2 {
-      font-size: clamp(1.45rem, 4.8vw, 1.8rem);
-      font-weight: 800;
-      line-height: 1.18;
-      color: var(--purple);
-      margin-bottom: 6px;
+    .btn-pixel:hover {
+      background: #ffd84d;
+      transform: translate(-2px, -2px);
+      box-shadow:
+        inset 4px 4px 0 #fff0a6,
+        inset -4px -4px 0 var(--gold-dark),
+        8px 8px 0 var(--border-ink);
     }
 
-    .pledge-disclaimer {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--muted);
-      text-align: center;
-      margin-bottom: 16px;
+    .btn-pixel:active {
+      transform: translate(4px, 4px);
+      box-shadow:
+        inset 4px 4px 0 var(--gold-dark),
+        2px 2px 0 var(--border-ink);
     }
 
-    /* Thermometer Bar */
-    .thermo-wrap {
-      background: #FFFFFF;
-      border: 2px solid var(--border);
-      border-radius: 10px;
-      padding: 13px;
-      margin-bottom: 18px;
-      box-shadow: 2px 2px 0 var(--border);
+    .btn-red {
+      background: var(--red);
+      color: var(--snow);
+      box-shadow:
+        inset 4px 4px 0 var(--red-light),
+        inset -4px -4px 0 var(--red-dark),
+        6px 6px 0 var(--border-ink);
     }
 
-    .thermo-headline {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--purple);
-      line-height: 1.3;
-      margin-bottom: 3px;
+    .btn-red:hover {
+      background: #e33434;
+      box-shadow:
+        inset 4px 4px 0 #ff7070,
+        inset -4px -4px 0 var(--red-dark),
+        8px 8px 0 var(--border-ink);
     }
 
-    .thermo-call {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 10px;
+    .btn-green {
+      background: var(--green-bright);
+      color: var(--border-ink);
+      box-shadow:
+        inset 4px 4px 0 #63f5a4,
+        inset -4px -4px 0 #18633a,
+        6px 6px 0 var(--border-ink);
     }
 
-    .thermo-track {
-      width: 100%;
-      height: 22px;
-      background: #EAE4F5;
-      border: 2px solid var(--border);
-      border-radius: 999px;
-      overflow: hidden;
-      position: relative;
+    /* Hidden Reveal Sections */
+    .hidden {
+      display: none !important;
     }
 
-    .thermo-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--purple) 0%, #6D44B8 60%, var(--gold) 100%);
-      border-radius: 999px;
-      transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-      min-width: 0;
+    .reveal-banner {
+      background: var(--red);
+      border: 4px solid var(--border-ink);
+      box-shadow: 5px 5px 0 var(--border-ink);
+      padding: 14px 16px;
+      margin: 18px auto 0;
+      color: var(--cream);
+      font-size: 24px;
     }
 
-    .thermo-sub {
+    .reveal-banner strong {
+      color: var(--gold);
+      font-weight: normal;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-size: clamp(13px, 3vw, 17px);
+      color: var(--gold);
+      text-shadow: 3px 3px 0 var(--border-ink);
+      margin-bottom: 14px;
       display: flex;
-      justify-content: space-between;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--muted);
-      margin-top: 6px;
-    }
-
-    /* Form Fields */
-    .pledge-form {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .form-row-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+      align-items: center;
       gap: 10px;
     }
 
-    @media (max-width: 460px) {
-      .form-row-2 {
+    /* 8-Bit Thermometer / Health Bar */
+    .meter-stats {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 11px;
+      color: var(--cream);
+      margin-bottom: 10px;
+    }
+
+    .meter-stats span.highlight {
+      color: var(--gold);
+    }
+
+    .pixel-meter-track {
+      width: 100%;
+      height: 32px;
+      background: var(--card-dark);
+      border: 4px solid var(--border-ink);
+      padding: 3px;
+      margin-bottom: 12px;
+      position: relative;
+    }
+
+    .pixel-meter-fill {
+      height: 100%;
+      width: 38%;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--red) 0px,
+        var(--red) 14px,
+        var(--red-light) 14px,
+        var(--red-light) 18px
+      );
+      transition: width 0.6s steps(12);
+    }
+
+    .meter-note {
+      font-size: 21px;
+      color: #d6ede2;
+      margin-bottom: 18px;
+    }
+
+    /* Pledge Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .form-grid {
         grid-template-columns: 1fr;
       }
     }
 
-    .field-group {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+    .field label {
+      display: block;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 10px;
+      color: var(--gold);
+      margin-bottom: 6px;
     }
 
-    .field-group label {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--ink);
-    }
-
-    .field-group input[type="text"],
-    .field-group input[type="email"],
-    .field-group input[type="number"] {
+    .field input,
+    .field select {
       width: 100%;
-      padding: 11px 12px;
-      font-family: inherit;
-      font-size: 15px;
-      font-weight: 600;
-      border: 2px solid var(--border);
-      border-radius: 8px;
-      background: #FFFFFF;
-      color: var(--ink);
-    }
-
-    .field-group input:focus {
-      outline: none;
-      border-color: var(--purple);
-      box-shadow: 0 0 0 3px rgba(75, 46, 131, 0.18);
-    }
-
-    .amount-input-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .amount-prefix {
-      position: absolute;
-      left: 12px;
-      font-weight: 800;
-      font-size: 15px;
-      color: var(--purple);
-    }
-
-    .amount-input-wrap input {
-      padding-left: 26px !important;
-    }
-
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      background: #FFFFFF;
-      border: 2px solid var(--border);
-      border-radius: 8px;
+      background: var(--cream);
+      color: var(--border-ink);
+      border: 4px solid var(--border-ink);
       padding: 10px 12px;
-      cursor: pointer;
+      font-family: 'VT323', monospace;
+      font-size: 23px;
+      outline: none;
     }
 
-    .check-row input[type="checkbox"] {
-      width: 20px;
-      height: 20px;
-      margin-top: 1px;
-      accent-color: var(--purple);
-      cursor: pointer;
-      flex-shrink: 0;
+    .field input:focus,
+    .field select:focus {
+      background: #ffffff;
+      box-shadow: 0 0 0 3px var(--gold);
     }
 
-    .check-row span {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--ink);
-      line-height: 1.35;
-    }
-
-    .pledge-submit-btn {
-      width: 100%;
-      background-color: var(--gold);
-      color: var(--ink);
-      border: 2.5px solid var(--border);
-      border-radius: 999px;
-      padding: 14px 22px;
-      font-family: inherit;
-      font-size: 16.5px;
-      font-weight: 800;
-      cursor: pointer;
-      box-shadow: 4px 4px 0 var(--border);
-      transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.1s ease;
-      margin-top: 2px;
-    }
-
-    .pledge-submit-btn:hover {
-      background-color: #F4B800;
-    }
-
-    .pledge-submit-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--border);
-    }
-
-    .pledge-submit-btn:disabled {
-      opacity: 0.65;
-      cursor: not-allowed;
-    }
-
-    .pledge-status {
-      font-size: 13.5px;
-      font-weight: 800;
-      line-height: 1.45;
-      text-align: center;
-      padding: 11px 12px;
-      border-radius: 8px;
-      display: none;
-    }
-
-    .pledge-status.success {
-      display: block;
-      background: #E8F5E9;
-      color: #1B5E20;
-      border: 2px solid #2E7D32;
-    }
-
-    .pledge-status.error {
-      display: block;
-      background: #FFEBEE;
-      color: #B71C1C;
-      border: 2px solid #C62828;
-    }
-
-    /* WHY SECTION (UNDER PLEDGE FORM, ABOVE MORE WAYS TO SUPPORT) */
-    .why-section {
-      width: 100%;
-      margin-top: 24px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .why-btn {
-      width: 100%;
-      background-color: var(--purple);
-      color: #FFFFFF;
-      border: 2px solid var(--border);
-      border-radius: 999px;
-      padding: 13px 22px;
-      font-family: inherit;
-      font-size: 15px;
-      font-weight: 800;
-      line-height: 1.3;
-      cursor: pointer;
-      box-shadow: 3px 3px 0 var(--border);
-      transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.1s ease;
-    }
-
-    .why-btn:hover {
-      background-color: var(--purple-dark);
-    }
-
-    .why-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--border);
-    }
-
-    .why-box {
-      width: 100%;
+    .form-status {
       margin-top: 14px;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
+      padding: 12px;
+      background: var(--card-dark);
+      border: 3px solid var(--gold);
+      color: var(--gold);
+      font-size: 22px;
     }
 
-    .why-box.active {
-      display: flex;
-      animation: fadeSlide 0.25s ease forwards;
-    }
-
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .why-text {
-      width: 100%;
-      font-size: 15.5px;
-      font-weight: 700;
-      line-height: 1.48;
-      color: var(--ink);
-      background-color: var(--purple-tint);
-      border: 1.5px solid var(--purple);
-      border-left: 5px solid var(--gold);
-      padding: 13px 15px;
-      border-radius: 8px;
-      text-align: left;
-    }
-
-    /* QUIETER SECONDARY ACTIONS BELOW WHY SECTION */
-    .secondary-actions {
-      width: 100%;
-      margin-top: 26px;
-      padding-top: 22px;
-      border-top: 1.5px solid #E6E1D6;
-      display: flex;
-      flex-direction: column;
+    /* Lore Cards */
+    .lore-list {
+      list-style: none;
+      display: grid;
       gap: 14px;
     }
 
-    .secondary-label {
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
+    .lore-item {
+      background: var(--card-dark);
+      border: 3px solid var(--border-ink);
+      border-left: 8px solid var(--red);
+      padding: 14px 16px;
     }
 
-    .quiet-merch-link {
-      width: 100%;
-      background-color: #FAF8F3;
-      color: var(--ink);
-      border: 1.5px solid #C8C1B4;
-      border-radius: 10px;
-      padding: 12px 16px;
-      text-decoration: none;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .quiet-merch-link:hover {
-      background-color: var(--purple-tint);
-      border-color: var(--purple);
-    }
-
-    .quiet-merch-title {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--purple);
-    }
-
-    .quiet-merch-cheer {
-      font-size: 12.5px;
-      font-weight: 600;
-      line-height: 1.38;
-      color: var(--muted);
-      max-width: 410px;
-    }
-
-    /* TEXT MESSAGE SHARE BOX */
-    .sms-box {
-      width: 100%;
-      background: #FAF8F3;
-      border: 1.5px solid #C8C1B4;
-      border-radius: 10px;
-      padding: 12px 14px;
-      text-align: left;
-    }
-
-    .sms-box-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    .lore-item h3 {
+      font-size: 12px;
+      color: var(--gold);
       margin-bottom: 6px;
-      gap: 8px;
     }
 
-    .sms-box-label {
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+    .lore-item p {
+      font-size: 22px;
+      color: var(--snow);
     }
 
-    .shuffle-sms-btn {
-      background: #FFFFFF;
-      color: var(--ink);
-      border: 1.5px solid #C8C1B4;
-      border-radius: 999px;
-      padding: 3px 10px;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .shuffle-sms-btn:hover {
-      background: var(--purple-tint);
-      border-color: var(--purple);
-    }
-
+    /* Group Chat Share Box */
     .sms-preview {
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.4;
-      color: var(--ink);
-      background: #FFFFFF;
-      border: 1px dashed #C8C1B4;
-      border-radius: 8px;
-      padding: 8px 10px;
-      margin-bottom: 10px;
+      background: var(--card-dark);
+      border: 3px dashed var(--gold);
+      padding: 14px;
+      font-size: 21px;
+      color: var(--cream);
+      margin-bottom: 16px;
+      word-break: break-word;
     }
 
-    .share-btn {
-      width: 100%;
-      background-color: #FFFFFF;
-      color: var(--ink);
-      border: 2px solid var(--border);
-      border-radius: 999px;
-      padding: 9px 18px;
-      font-size: 13.5px;
-      font-weight: 800;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: background-color 0.15s ease;
-    }
-
-    .share-btn:hover {
-      background-color: var(--gold-light);
-    }
-
-    /* SOCIAL LINKS */
-    .social-row {
+    .share-actions {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
+      gap: 12px;
     }
 
-    .social-pill {
-      flex: 1;
-      min-width: 150px;
-      background: transparent;
-      color: var(--muted);
-      border: 1.5px solid #CFC9BC;
-      border-radius: 999px;
-      padding: 8px 12px;
-      font-size: 12.5px;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .social-pill:hover {
-      background: var(--purple-tint);
-      color: var(--purple);
-      border-color: var(--purple);
-    }
-
+    /* Footer */
     footer {
-      width: 100%;
-      max-width: 480px;
-      margin-top: 24px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-      position: relative;
-      z-index: 10;
-    }
-
-    .footer-promo {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .footer-disclaimer {
-      font-size: 11.5px;
-      line-height: 1.45;
-      color: var(--muted);
+      text-align: center;
+      padding-top: 12px;
+      font-size: 20px;
+      color: #a9cbb9;
     }
 
     footer a {
-      color: var(--purple);
-      font-weight: 700;
-      text-decoration: none;
-      border-bottom: 1.5px solid var(--gold);
+      color: var(--gold);
+      text-decoration: underline;
     }
 
-    footer a:hover {
-      color: var(--ink);
-    }
-
-    .hidden {
-      display: none !important;
+    .pixel-divider {
+      height: 8px;
+      margin: 18px 0;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--red) 0px,
+        var(--red) 16px,
+        var(--snow) 16px,
+        var(--snow) 32px,
+        var(--green-bright) 32px,
+        var(--green-bright) 48px
+      );
+      border: 2px solid var(--border-ink);
     }
   </style>
 </head>
 <body>
-  <canvas id="snowCanvas" aria-hidden="true"></canvas>
-  <div id="confettiLayer" aria-hidden="true"></div>
 
-  <main>
-    <div class="stage-card">
-      <div class="sweater-trim"></div>
+  <!-- Twinkling 8-Bit Holiday Lights -->
+  <div class="lights-bar" aria-hidden="true">
+    <span class="bulb red"></span>
+    <span class="bulb green"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb snow"></span>
+    <span class="bulb red"></span>
+    <span class="bulb green"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb snow"></span>
+    <span class="bulb red"></span>
+    <span class="bulb green"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb snow"></span>
+    <span class="bulb red"></span>
+    <span class="bulb green"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb snow"></span>
+  </div>
 
-      <!-- STAGE 1: WRAPPED GIFT -->
-      <div id="wrappedView">
-        <div class="zip-pill">Special Delivery • 60515 + 60516</div>
-        <p class="subhead pre-gift-subhead">There's One Gift That's Pure DG Civic Pride.</p>
+  <!-- Pixel Snow Overlay -->
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
 
-        <div class="gift-stage" id="giftTrigger" role="button" tabindex="0" aria-label="Open the Christmas package">
-          <div class="gift-box-wrap" id="giftBoxWrap">
-            <svg viewBox="0 0 220 210" width="210" height="205" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Shadow -->
-              <ellipse cx="110" cy="196" rx="76" ry="9" fill="#111111" fill-opacity="0.12" />
-              <!-- Box Base -->
-              <rect x="34" y="76" width="152" height="114" rx="10" fill="#4B2E83" stroke="#111111" stroke-width="4" />
-              <!-- Subtle Knit Pattern Dots on Box -->
-              <circle cx="56" cy="105" r="2.5" fill="#7E57C2" />
-              <circle cx="56" cy="135" r="2.5" fill="#7E57C2" />
-              <circle cx="56" cy="165" r="2.5" fill="#7E57C2" />
-              <circle cx="164" cy="105" r="2.5" fill="#7E57C2" />
-              <circle cx="164" cy="135" r="2.5" fill="#7E57C2" />
-              <circle cx="164" cy="165" r="2.5" fill="#7E57C2" />
-              <!-- Vertical Gold Ribbon -->
-              <rect x="96" y="76" width="28" height="114" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-              <!-- Horizontal Gold Ribbon -->
-              <rect x="34" y="122" width="152" height="24" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-              <!-- Box Lid -->
-              <rect x="26" y="52" width="168" height="28" rx="7" fill="#5D3A9B" stroke="#111111" stroke-width="4" />
-              <rect x="96" y="52" width="28" height="28" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-              <!-- Ribbon Bow Loops -->
-              <path d="M110 52 C88 22, 54 24, 62 46 C67 56, 92 54, 110 52 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-              <path d="M110 52 C132 22, 166 24, 158 46 C153 56, 128 54, 110 52 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-              <!-- Bow Center Knot -->
-              <rect x="99" y="42" width="22" height="18" rx="6" fill="#FFD54F" stroke="#111111" stroke-width="3.5" />
-            </svg>
-            <div class="gift-tag">
-              <strong>To: Downers Grove</strong>
-              <span>From: The North Pole</span>
-            </div>
-          </div>
-        </div>
+  <main class="wrap">
+    <!-- HERO / GIFT UNWRAP STAGE -->
+    <section class="pixel-box red-accent hero">
+      <div class="gift-tag">TO: DOWNERS GROVE • FROM: NORTH POLE</div>
 
-        <h1>All Downers Grove Wants for Christmas...</h1>
-        <button type="button" class="primary-btn" id="openGiftBtn">Open the Present NOW</button>
+      <!-- Pre-Click Headline -->
+      <h1 class="hero-title" id="heroHeadline">
+        All Downers Grove Wants for Christmas is…
+      </h1>
+
+      <p class="hero-sub" id="heroSub">
+        Special holiday delivery for 60515 &amp; 60516. Tap the package below to see what’s inside.
+      </p>
+
+      <!-- Interactive Pixel Gift Box -->
+      <div class="gift-stage bounce-idle" id="giftStage" role="button" tabindex="0" aria-label="Open the Present to Find Out">
+        <!-- CLOSED 8-BIT GIFT BOX -->
+        <svg id="closedBoxSvg" class="gift-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+          <!-- Gold Ribbon Bow -->
+          <rect x="9" y="2" width="5" height="4" fill="#ffcc33"/>
+          <rect x="18" y="2" width="5" height="4" fill="#ffcc33"/>
+          <rect x="10" y="3" width="3" height="2" fill="#ffe680"/>
+          <rect x="19" y="3" width="3" height="2" fill="#ffe680"/>
+          <rect x="14" y="4" width="4" height="3" fill="#e6a800"/>
+          <!-- Lid -->
+          <rect x="4" y="7" width="24" height="5" fill="#d62828"/>
+          <rect x="4" y="7" width="24" height="1" fill="#ff5959"/>
+          <rect x="4" y="11" width="24" height="1" fill="#8f1414"/>
+          <!-- Lid Ribbon -->
+          <rect x="14" y="7" width="4" height="5" fill="#ffcc33"/>
+          <rect x="15" y="7" width="2" height="5" fill="#ffe680"/>
+          <!-- Box Body -->
+          <rect x="6" y="12" width="20" height="16" fill="#b81d1d"/>
+          <rect x="6" y="12" width="2" height="16" fill="#d62828"/>
+          <rect x="24" y="12" width="2" height="16" fill="#8f1414"/>
+          <rect x="6" y="27" width="20" height="1" fill="#6b0d0d"/>
+          <!-- Vertical Ribbon -->
+          <rect x="14" y="12" width="4" height="16" fill="#ffcc33"/>
+          <rect x="15" y="12" width="2" height="16" fill="#ffe680"/>
+          <!-- Horizontal Ribbon -->
+          <rect x="6" y="18" width="20" height="4" fill="#ffcc33"/>
+          <rect x="6" y="19" width="20" height="2" fill="#ffe680"/>
+          <!-- Pixel Sparkles -->
+          <rect x="2" y="5" width="1" height="1" fill="#ffcc33"/>
+          <rect x="29" y="6" width="1" height="1" fill="#ffffff"/>
+          <rect x="3" y="21" width="1" height="1" fill="#ffffff"/>
+          <rect x="28" y="16" width="1" height="1" fill="#ffcc33"/>
+        </svg>
+
+        <!-- OPEN 8-BIT GIFT BOX (Popped Lid + Gold Ribbon, No Statue Image) -->
+        <svg id="openBoxSvg" class="gift-svg hidden" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+          <!-- Popped-Off Tilted Lid Top-Left -->
+          <rect x="2" y="3" width="14" height="4" fill="#d62828"/>
+          <rect x="2" y="3" width="14" height="1" fill="#ff5959"/>
+          <rect x="7" y="3" width="4" height="4" fill="#ffcc33"/>
+          <rect x="5" y="1" width="3" height="2" fill="#ffcc33"/>
+          <rect x="10" y="1" width="3" height="2" fill="#ffcc33"/>
+          <!-- Festive Gold & Snow Burst Particles -->
+          <rect x="15" y="4" width="2" height="2" fill="#ffcc33"/>
+          <rect x="20" y="2" width="2" height="2" fill="#ffffff"/>
+          <rect x="25" y="5" width="2" height="2" fill="#ffcc33"/>
+          <rect x="12" y="9" width="2" height="2" fill="#38e57d"/>
+          <rect x="22" y="8" width="2" height="2" fill="#ff4d4d"/>
+          <rect x="17" y="10" width="2" height="2" fill="#ffe680"/>
+          <!-- Open Box Interior -->
+          <rect x="7" y="13" width="18" height="3" fill="#4a0909"/>
+          <!-- Open Box Front Body -->
+          <rect x="6" y="15" width="20" height="14" fill="#b81d1d"/>
+          <rect x="6" y="15" width="2" height="14" fill="#d62828"/>
+          <rect x="24" y="15" width="2" height="14" fill="#8f1414"/>
+          <rect x="6" y="28" width="20" height="1" fill="#6b0d0d"/>
+          <!-- Front Gold Ribbon -->
+          <rect x="14" y="15" width="4" height="14" fill="#ffcc33"/>
+          <rect x="15" y="15" width="2" height="14" fill="#ffe680"/>
+          <rect x="6" y="20" width="20" height="4" fill="#ffcc33"/>
+          <rect x="6" y="21" width="20" height="2" fill="#ffe680"/>
+        </svg>
       </div>
 
-      <!-- STAGE 2: UNWRAPPED OPEN BOX & PLEDGE REVEAL -->
-      <div class="reveal-stage" id="revealView">
-        <button type="button" class="zip-pill pride-pill" id="resetGiftBtn" title="Back to wrapped present">
-          The Pride of Downers Grove
+      <div>
+        <button type="button" class="btn-pixel" id="openBtn">
+          Open the Present to Find Out
         </button>
-
-        <div class="punchline-hero">
-          <p class="reveal-kicker">All Downers Grove wants for Christmas...</p>
-
-          <div class="open-box-wrap" aria-hidden="true">
-            <svg viewBox="0 0 240 220" width="196" height="176" fill="none" xmlns="http://www.w3.org/2000/svg" style="overflow: visible;">
-              <!-- Ground Shadow -->
-              <ellipse cx="112" cy="204" rx="76" ry="9" fill="#111111" fill-opacity="0.12" />
-
-              <!-- Open Box Interior -->
-              <polygon points="36,96 188,96 174,80 50,80" fill="#2A174D" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-              <line x1="50" y1="80" x2="50" y2="96" stroke="#111111" stroke-width="3.5" />
-              <line x1="174" y1="80" x2="174" y2="96" stroke="#111111" stroke-width="3.5" />
-
-              <!-- Box Base -->
-              <rect x="36" y="96" width="152" height="102" rx="10" fill="#4B2E83" stroke="#111111" stroke-width="4" />
-
-              <!-- Subtle Knit Pattern Dots on Box -->
-              <circle cx="58" cy="120" r="2.5" fill="#7E57C2" />
-              <circle cx="58" cy="176" r="2.5" fill="#7E57C2" />
-              <circle cx="166" cy="120" r="2.5" fill="#7E57C2" />
-
-              <!-- Vertical Gold Ribbon -->
-              <rect x="98" y="96" width="28" height="102" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-              <!-- Horizontal Gold Ribbon -->
-              <rect x="36" y="136" width="152" height="24" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-
-              <!-- Popped-Off Lid & Gold Bow -->
-              <g class="open-box-lid">
-                <path d="M112 42 C90 12, 56 14, 64 36 C69 46, 94 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-                <path d="M112 42 C134 12, 168 14, 160 36 C155 46, 130 44, 112 42 Z" fill="#E5A900" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
-                <rect x="28" y="42" width="168" height="28" rx="7" fill="#5D3A9B" stroke="#111111" stroke-width="4" />
-                <rect x="98" y="42" width="28" height="28" fill="#E5A900" stroke="#111111" stroke-width="3.5" />
-                <rect x="101" y="32" width="22" height="18" rx="6" fill="#FFD54F" stroke="#111111" stroke-width="3.5" />
-              </g>
-            </svg>
-          </div>
-
-          <h1>Is a Macho Man Statue at the Main Street Train Station in 2027.</h1>
-          <p class="subhead">It is time to celebrate Randy Poffo, Downers Grove North Class of ’71.</p>
-        </div>
-
-        <!-- PRIMARY CTA: PLEDGE FORM & GOOGLE SHEET TRACKER IN ITS OWN BOX -->
-        <section class="pledge-section" aria-label="Macho Man Statue Pledge Tracker">
-          <div class="big-pledge-cta">
-            <span class="big-pledge-cta-eyebrow">Help Make This a Reality</span>
-            <h2>Pledge to Fund the Macho Monument</h2>
-          </div>
-          <p class="pledge-disclaimer">This is a pledge only. No donations are collected today.</p>
-
-          <div class="thermo-wrap">
-            <div class="thermo-headline" id="thermoHeadline">$0.00 pledged from 0 pledgers</div>
-            <div class="thermo-call">Help us reach our $30,000.00 fundraising pledge goal</div>
-            <div class="thermo-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="0" id="thermoProgress">
-              <div class="thermo-fill" id="thermoFill"></div>
-            </div>
-            <div class="thermo-sub">
-              <span id="thermoPercent">0.0% of $30,000.00 goal</span>
-              <span>Goal: $30,000.00</span>
-            </div>
-          </div>
-
-          <form class="pledge-form" id="pledgeForm">
-            <div class="form-row-2">
-              <div class="field-group">
-                <label for="pledgeName">Your Name</label>
-                <input type="text" id="pledgeName" name="name" placeholder="Randy Poffo" required />
-              </div>
-              <div class="field-group">
-                <label for="pledgeEmail">Email Address</label>
-                <input type="email" id="pledgeEmail" name="email" placeholder="ohyeah@60515.com" required />
-              </div>
-            </div>
-
-            <div class="field-group">
-              <label for="pledgeAmount">Pledge Commitment Amount (USD)</label>
-              <div class="amount-input-wrap">
-                <span class="amount-prefix">$</span>
-                <input type="number" id="pledgeAmount" name="amount" min="1" step="any" placeholder="50.00" required />
-              </div>
-            </div>
-
-            <label class="check-row" for="pledgeYes">
-              <input type="checkbox" id="pledgeYes" name="yes" required />
-              <span>Yes! I will donate to fund the Macho Man Statue.</span>
-            </label>
-
-            <button type="submit" class="pledge-submit-btn" id="pledgeSubmitBtn">
-              Lock In My Pledge (No Money Today)
-            </button>
-            <div class="pledge-status" id="pledgeStatus" role="status" aria-live="polite"></div>
-          </form>
-        </section>
-
-        <!-- WHY SECTION (UNDER PLEDGE FORM, ABOVE MORE WAYS TO SUPPORT) -->
-        <div class="why-section">
-          <button type="button" class="why-btn" id="whyBtn">Why Does Downers Grove Need The Macho Monument?</button>
-
-          <div class="why-box" id="whyBox" aria-live="polite">
-            <p class="why-text" id="whyText"></p>
-          </div>
-        </div>
-
-        <!-- QUIETER SECONDARY ACTIONS BELOW WHY SECTION -->
-        <div class="secondary-actions">
-          <div class="secondary-label">More Ways to Support &amp; Share</div>
-
-          <a class="quiet-merch-link" href="https://machomonument.com/" target="_blank" rel="noopener">
-            <div class="quiet-merch-title">Buy a Macho Monument T-Shirt at MachoMonument.com →</div>
-            <div class="quiet-merch-cheer">
-              The best way to spread Christmas cheer is buying and wearing a Macho Monument T-Shirt around town.
-            </div>
-          </a>
-
-          <div class="sms-box">
-            <div class="sms-box-header">
-              <span class="sms-box-label">Hit Up The Group Chat</span>
-              <button type="button" class="shuffle-sms-btn" id="shuffleSmsBtn" title="Shuffle text message">
-                🔀 Shuffle Text
-              </button>
-            </div>
-            <p class="sms-preview" id="smsPreview">
-              See what Downers Grove wants for Christmas. Click to open the present. https://alldownerswantsforchristmas.com/ 🎅✨
-            </p>
-            <a class="share-btn" id="shareBtn" href="sms:?&body=See%20what%20Downers%20Grove%20wants%20for%20Christmas.%20Click%20to%20open%20the%20present.%20https%3A%2F%2Falldownerswantsforchristmas.com%2F%20%F0%9F%8E%85%E2%9C%A8">
-              🎁 Text This Gift to the Group Chat
-            </a>
-          </div>
-
-          <div class="social-row">
-            <a class="social-pill" href="https://www.instagram.com/machomonument/" target="_blank" rel="noopener">
-              📸 Follow on Instagram
-            </a>
-            <a class="social-pill" href="https://www.facebook.com/macho.monument.downers.grove/" target="_blank" rel="noopener">
-              👍 Follow on Facebook
-            </a>
-          </div>
-        </div>
       </div>
+
+      <!-- Post-Click Reveal Banner -->
+      <div class="reveal-banner hidden" id="revealBanner">
+        <strong>OH YEAH!</strong> Let’s bring a 7-foot bronze statue of Downers Grove North Class of ’71 legend <strong>Randy “Macho Man” Savage</strong> to the Main Street Train Station in 2027.
+      </div>
+    </section>
+
+    <!-- REVEALED CONTENT -->
+    <div id="revealedContent" class="hidden">
+
+      <!-- PLEDGE THERMOMETER & $0-TODAY FORM -->
+      <section class="pixel-box gold-accent">
+        <h2 class="section-title">🎄 2027 Statue Pledge Tracker</h2>
+
+        <div class="meter-stats">
+          <span>PLEDGED: <span class="highlight" id="pledgedTotal">$11,450</span></span>
+          <span>GOAL: <span class="highlight">$30,000</span></span>
+          <span>BACKERS: <span class="highlight" id="backerCount">142</span></span>
+        </div>
+
+        <div class="pixel-meter-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="11450" id="meterBar">
+          <div class="pixel-meter-fill" id="meterFill"></div>
+        </div>
+
+        <p class="meter-note">
+          <strong>$0 Due Today.</strong> Add your name and pledge amount below to show Village leaders and sponsors that Downers Grove is ready to make this landmark happen in 2027.
+        </p>
+
+        <form id="pledgeForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="pledgeName">YOUR NAME</label>
+              <input type="text" id="pledgeName" name="name" placeholder="Randy Poffo" required />
+            </div>
+            <div class="field">
+              <label for="pledgeEmail">EMAIL ADDRESS</label>
+              <input type="email" id="pledgeEmail" name="email" placeholder="ohyeah@downersgrove.com" required />
+            </div>
+            <div class="field">
+              <label for="pledgeZip">ZIP CODE / NEIGHBORHOOD</label>
+              <input type="text" id="pledgeZip" name="zip" placeholder="60515" required />
+            </div>
+            <div class="field">
+              <label for="pledgeAmount">2027 PLEDGE ($0 TODAY)</label>
+              <select id="pledgeAmount" name="amount">
+                <option value="25">$25 — Slim Jim Tier</option>
+                <option value="50">$50 — BNSF Commuter</option>
+                <option value="100" selected>$100 — DGN Class of ’71</option>
+                <option value="250">$250 — Intercontinental Champ</option>
+                <option value="500">$500 — Cream of the Crop</option>
+                <option value="1000">$1,000 — Macho Madness Patron</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-pixel btn-red" id="submitPledgeBtn">
+            Lock In My $0-Today Pledge
+          </button>
+
+          <div class="form-status hidden" id="formStatus"></div>
+        </form>
+      </section>
+
+      <!-- WHY DOWNERS GROVE / CURATED LORE -->
+      <section class="pixel-box">
+        <h2 class="section-title">⭐ Why Downers Grove?</h2>
+        <div class="pixel-divider"></div>
+        <ul class="lore-list">
+          <li class="lore-item">
+            <h3>1. Downers Grove North Class of ’71</h3>
+            <p>Before the neon fringe, wraparound sunglasses, and WrestleMania main events, Randy Poffo walked the halls of Downers Grove North High School and played varsity baseball right here in town.</p>
+          </li>
+          <li class="lore-item">
+            <h3>2. Every Great Town Has an Icon</h3>
+            <p>Philadelphia has Rocky. Milwaukee has the Bronze Fonz. Chickasha has the Leg Lamp. Downers Grove has The Pride of Downers Grove—and he belongs in bronze at the Main Street Train Station.</p>
+          </li>
+          <li class="lore-item">
+            <h3>3. Built for Main Street in 2027</h3>
+            <p>With the Main Street Train Station plaza upgrades slated for 2027, a 7-foot bronze Macho Man will welcome BNSF commuters, families, and visitors right into the heart of downtown.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SHARE IN THE GROUP CHAT -->
+      <section class="pixel-box gold-accent">
+        <h2 class="section-title">📱 Drop It in the Group Chat</h2>
+        <p class="meter-note">
+          Send the mystery box to your Downers Grove friends, neighbors, and DGN group texts without spoiling the surprise:
+        </p>
+
+        <div class="sms-preview" id="smsPreview">
+          All Downers Grove Wants for Christmas is… tap to unwrap 60515’s holiday surprise: https://alldownerswantsforchristmas.com/?v=2
+        </div>
+
+        <div class="share-actions">
+          <a class="btn-pixel btn-green" id="smsShareBtn" href="sms:?&body=All%20Downers%20Grove%20Wants%20for%20Christmas%20is%E2%80%A6%20tap%20to%20unwrap%2060515%E2%80%99s%20holiday%20surprise%3A%20https%3A%2F%2Falldownerswantsforchristmas.com%2F%3Fv%3D2">
+            Text the Group Chat
+          </a>
+          <button type="button" class="btn-pixel" id="copyLinkBtn">
+            Copy Link
+          </button>
+        </div>
+      </section>
+
     </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        Part of the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument</a> civic movement • Downers Grove, IL
+      </p>
+    </footer>
   </main>
 
-  <footer>
-    <p class="footer-promo">
-      A holiday project from the <a href="https://machomonument.com/" target="_blank" rel="noopener">Macho Monument Movement</a> in Downers Grove, IL.
-    </p>
-    <p class="footer-disclaimer">
-      Celebrating The Pride of Downers Grove, Randy Poffo ("Macho Man" Randy Savage) and the push to bring a statue to downtown Downers Grove.
-    </p>
-  </footer>
-
   <script>
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzsf7BZYBWoM6as5p8yqTAcpg6CFnVeBSRLZInAY2ikSxvj-Yma7GHU5_ahzEdH4y4/exec";
+    // Replace with your deployed Google Apps Script Web App URL
+    const SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
     const GOAL_AMOUNT = 30000;
-    const pageUrl = "https://alldownerswantsforchristmas.com/";
+    const pageUrl = "https://alldownerswantsforchristmas.com/?v=2";
 
-    const reasons = [
-      "Randy Poffo graduated from Downers Grove North in 1971, which legally makes him the greatest Trojan athlete since the invention of the forward pass.",
-      "Legend has it Angelo never let Randy or Lanny pin him at the Poffo family Feats of Strength on Festivus in Downers Grove.  That's whythe statue has to be cast in heavy bronze.",
-      "Forget the Rockefeller Center tree. Nothing says holiday magic like 7 feet of bronze fringe glistening under the Main Street Christmas lights.",
-      "Milwaukee has the Bronze Fonz and Oklahoma has a giant Leg Lamp. Downers Grove deserves a bronze Randy Savage.",
-      "Eggnog is fine, but the cream always rises to the top.",
-      "He sees you when you're sleeping, he knows when you're awake, and he knows you'll get a flying elbow instead of coal if you’re on the naughty list.",
-      "Hinsdale has historic plaques. Downers Grove needs a statue of the guy who body-slammed Ricky 'The Dragon' Steamboat.",
-      "Rudolph has a shiny nose, but Macho Man has bronze wraparound sunglasses that reflect the Tivoli marquee.",
-      "The Ghost of Christmas Past already visited Downers Grove North Class of ’71, and he said 'Why isn't there a Macho Monument yet'.",
-      "Property values within a three-block radius of Main Street go up 12% the second the monument goes up.",
-      "He made a list, he checked it twice, and Naperville still doesn't have a single former Intercontinental Champion."
-    ];
+    let currentTotal = 11450;
+    let currentBackers = 142;
 
-    const smsMessages = [
-      `See what Downers Grove wants for Christmas. Click to open the present. ${pageUrl} 🎅✨`,
-      `Special holiday delivery for 60515 & 60516! Unwrap Downers Grove's Christmas wish right here: ${pageUrl} 🎅✨`,
-      `The cream always rises to the top of the Christmas tree. Unwrap Downers Grove's holiday gift: ${pageUrl} 🎅✨`
-    ];
-
-    let deck = [];
-    let lastShown = "";
-    let smsDeck = [];
-    let lastSms = "";
-    let currentTotal = 0;
-    let currentCount = 0;
-
-    const wrappedView = document.getElementById("wrappedView");
-    const revealView = document.getElementById("revealView");
-    const giftBoxWrap = document.getElementById("giftBoxWrap");
-    const openGiftBtn = document.getElementById("openGiftBtn");
-    const giftTrigger = document.getElementById("giftTrigger");
-    const resetGiftBtn = document.getElementById("resetGiftBtn");
-    const whyBtn = document.getElementById("whyBtn");
-    const whyBox = document.getElementById("whyBox");
-    const whyText = document.getElementById("whyText");
-    const smsPreview = document.getElementById("smsPreview");
-    const shareBtn = document.getElementById("shareBtn");
-    const shuffleSmsBtn = document.getElementById("shuffleSmsBtn");
-    const confettiLayer = document.getElementById("confettiLayer");
-
-    const thermoHeadline = document.getElementById("thermoHeadline");
-    const thermoFill = document.getElementById("thermoFill");
-    const thermoPercent = document.getElementById("thermoPercent");
-    const thermoProgress = document.getElementById("thermoProgress");
-    const pledgeForm = document.getElementById("pledgeForm");
-    const pledgeSubmitBtn = document.getElementById("pledgeSubmitBtn");
-    const pledgeStatus = document.getElementById("pledgeStatus");
-
-    function randomIndex(max) {
-      if (window.crypto && window.crypto.getRandomValues) {
-        const arr = new Uint32Array(1);
-        window.crypto.getRandomValues(arr);
-        return arr[0] % max;
+    // Generate pixel snowflakes
+    (function makeSnow() {
+      const layer = document.getElementById("snowLayer");
+      for (let i = 0; i < 28; i++) {
+        const flake = document.createElement("div");
+        flake.className = "flake";
+        flake.style.left = Math.random() * 100 + "vw";
+        flake.style.animationDuration = (6 + Math.random() * 8) + "s";
+        flake.style.animationDelay = (-Math.random() * 10) + "s";
+        flake.style.opacity = (0.35 + Math.random() * 0.5).toFixed(2);
+        layer.appendChild(flake);
       }
-      return Math.floor(Math.random() * max);
+    })();
+
+    // Update thermometer UI
+    function renderMeter(total, backers) {
+      currentTotal = Number(total) || currentTotal;
+      currentBackers = Number(backers) || currentBackers;
+      const pct = Math.min(100, Math.round((currentTotal / GOAL_AMOUNT) * 100));
+
+      document.getElementById("pledgedTotal").textContent = "$" + currentTotal.toLocaleString();
+      document.getElementById("backerCount").textContent = currentBackers.toLocaleString();
+      document.getElementById("meterFill").style.width = pct + "%";
+      document.getElementById("meterBar").setAttribute("aria-valuenow", currentTotal);
     }
 
-    function buildShuffledList(items, avoidItem) {
-      const copy = [...items];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = randomIndex(i + 1);
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      if (copy[copy.length - 1] === avoidItem && copy.length > 1) {
-        [copy[0], copy[copy.length - 1]] = [copy[copy.length - 1], copy[0]];
-      }
-      return copy;
-    }
-
-    function applySmsMessage(msg) {
-      lastSms = msg;
-      smsPreview.textContent = msg;
-      shareBtn.href = `sms:?&body=${encodeURIComponent(msg)}`;
-    }
-
-    function shuffleSmsMessage() {
-      if (smsDeck.length === 0) {
-        smsDeck = buildShuffledList(smsMessages, lastSms);
-      }
-      applySmsMessage(smsDeck.pop());
-    }
-
-    function formatCurrency(num) {
-      return new Intl.NumberFormat("en-US", {
-        style: "currency",
-        currency: "USD",
-        minimumFractionDigits: 2,
-        maximumFractionDigits: 2
-      }).format(num);
-    }
-
-    function updateThermometer(total, count) {
-      currentTotal = Math.max(0, Number(total) || 0);
-      currentCount = Math.max(0, Number(count) || 0);
-      const pct = Math.min(100, (currentTotal / GOAL_AMOUNT) * 100);
-      const pledgerLabel = currentCount === 1 ? "pledger" : "pledgers";
-
-      thermoHeadline.textContent = `${formatCurrency(currentTotal)} pledged from ${currentCount} ${pledgerLabel}`;
-      thermoFill.style.width = `${pct.toFixed(2)}%`;
-      thermoPercent.textContent = `${pct.toFixed(1)}% of $30,000.00 goal`;
-      thermoProgress.setAttribute("aria-valuenow", currentTotal.toFixed(2));
-    }
-
-    async function loadPledgeTotals() {
-      if (!SCRIPT_URL || SCRIPT_URL.includes("YOUR_APPS_SCRIPT")) return;
-      try {
-        const res = await fetch(`${SCRIPT_URL}?t=${Date.now()}`);
-        const data = await res.json();
-        if (typeof data.total === "number") {
-          updateThermometer(data.total, data.count || 0);
-        }
-      } catch (err) {
-        // Keep current state if offline
-      }
-    }
-
-    pledgeForm.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const name = document.getElementById("pledgeName").value.trim();
-      const email = document.getElementById("pledgeEmail").value.trim();
-      const yes = document.getElementById("pledgeYes").checked;
-      const amount = parseFloat(document.getElementById("pledgeAmount").value);
-
-      if (!name || !email || !yes || isNaN(amount) || amount <= 0) {
-        pledgeStatus.className = "pledge-status error";
-        pledgeStatus.style.display = "block";
-        pledgeStatus.textContent = "Please fill in all fields, check the box, and enter a pledge amount.";
+    // Fetch live totals from Google Sheets if configured
+    async function loadTrackerStats() {
+      if (!SCRIPT_URL || SCRIPT_URL.includes("YOUR_GOOGLE_APPS_SCRIPT")) {
+        renderMeter(currentTotal, currentBackers);
         return;
       }
-
-      if (!SCRIPT_URL || SCRIPT_URL.includes("YOUR_APPS_SCRIPT")) {
-        pledgeStatus.className = "pledge-status error";
-        pledgeStatus.style.display = "block";
-        pledgeStatus.textContent = "Alert: Google Sheet Web App URL (SCRIPT_URL) is not configured yet.";
-        return;
-      }
-
-      pledgeSubmitBtn.disabled = true;
-      pledgeSubmitBtn.textContent = "Recording Your Pledge...";
-      pledgeStatus.className = "pledge-status";
-      pledgeStatus.style.display = "none";
-
       try {
-        const res = await fetch(SCRIPT_URL, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify({ name, email, yes, amount })
-        });
+        const res = await fetch(SCRIPT_URL);
         const data = await res.json();
-
-        if (data && data.status === "ok") {
-          updateThermometer(
-            typeof data.total === "number" ? data.total : currentTotal + amount,
-            typeof data.count === "number" ? data.count : currentCount + 1
-          );
-          launchUnwrapConfetti();
-          pledgeStatus.className = "pledge-status success";
-          pledgeStatus.style.display = "block";
-          pledgeStatus.textContent = "Pledge received! We'll reach out when the time comes to solicit donations. Thank you for your support.";
-          pledgeForm.reset();
-        } else {
-          throw new Error("Unexpected response from Google Sheet");
+        if (data && typeof data.total !== "undefined") {
+          renderMeter(data.total, data.count || currentBackers);
         }
       } catch (err) {
-        pledgeStatus.className = "pledge-status error";
-        pledgeStatus.style.display = "block";
-        pledgeStatus.textContent = "Could not save to Google Sheets right now. Make sure your Apps Script Web App is deployed with 'Who has access: Anyone'.";
-      } finally {
-        pledgeSubmitBtn.disabled = false;
-        pledgeSubmitBtn.textContent = "Lock In My Pledge (No Money Today)";
+        renderMeter(currentTotal, currentBackers);
       }
-    });
-
-    function launchUnwrapConfetti() {
-      confettiLayer.innerHTML = "";
-      const colors = ["#4B2E83", "#7E57C2", "#E5A900", "#FFD54F", "#111111"];
-      const icons = ["★", "✦", "❄", "🎁"];
-
-      for (let i = 0; i < 65; i++) {
-        const el = document.createElement("div");
-        el.className = "confetti-piece";
-        const left = Math.random() * 100;
-        const drift = (Math.random() - 0.5) * 200;
-        const spin = (Math.random() > 0.5 ? 1 : -1) * (360 + Math.random() * 540);
-        const dur = 1.7 + Math.random() * 1.1;
-        const delay = Math.random() * 0.2;
-
-        el.style.left = `${left}%`;
-        el.style.setProperty("--drift", `${drift.toFixed(0)}px`);
-        el.style.setProperty("--spin", `${spin.toFixed(0)}deg`);
-        el.style.setProperty("--dur", `${dur.toFixed(2)}s`);
-        el.style.animationDelay = `${delay.toFixed(2)}s`;
-
-        if (i % 3 === 0) {
-          el.textContent = icons[i % icons.length];
-          el.style.fontSize = `${15 + Math.random() * 10}px`;
-          el.style.color = colors[i % colors.length];
-          el.style.fontWeight = "800";
-        } else {
-          el.style.width = `${(7 + Math.random() * 6).toFixed(0)}px`;
-          el.style.height = `${(10 + Math.random() * 8).toFixed(0)}px`;
-          el.style.borderRadius = "2px";
-          el.style.backgroundColor = colors[i % colors.length];
-        }
-        confettiLayer.appendChild(el);
-      }
-      setTimeout(() => { confettiLayer.innerHTML = ""; }, 3200);
     }
 
-    function unwrapGift() {
-      if (giftBoxWrap.classList.contains("unwrapping")) return;
-      giftBoxWrap.classList.add("unwrapping");
-      openGiftBtn.disabled = true;
-      launchUnwrapConfetti();
-      loadPledgeTotals();
+    // Open Present Reveal Handler
+    function openPresent() {
+      const headline = document.getElementById("heroHeadline");
+      const sub = document.getElementById("heroSub");
+      const giftStage = document.getElementById("giftStage");
+      const closedSvg = document.getElementById("closedBoxSvg");
+      const openSvg = document.getElementById("openBoxSvg");
+      const openBtn = document.getElementById("openBtn");
+      const revealBanner = document.getElementById("revealBanner");
+      const revealedContent = document.getElementById("revealedContent");
 
-      setTimeout(() => {
-        wrappedView.classList.add("hidden");
-        revealView.classList.add("active");
-      }, 420);
+      headline.innerHTML = 'All Downers Grove Wants for Christmas is <span class="reveal-line">A Macho Man Statue at the Main Street Train Station in 2027.</span>';
+      sub.classList.add("hidden");
+      giftStage.classList.remove("bounce-idle");
+      closedSvg.classList.add("hidden");
+      openSvg.classList.remove("hidden");
+      openBtn.classList.add("hidden");
+      revealBanner.classList.remove("hidden");
+      revealedContent.classList.remove("hidden");
     }
 
-    function resetGift() {
-      giftBoxWrap.classList.remove("unwrapping");
-      openGiftBtn.disabled = false;
-      revealView.classList.remove("active");
-      wrappedView.classList.remove("hidden");
-      whyBox.classList.remove("active");
-      whyBtn.textContent = "Why Does Downers Grove Need The Macho Monument?";
-    }
-
-    function nextReason() {
-      if (deck.length === 0) {
-        deck = buildShuffledList(reasons, lastShown);
-      }
-      const pick = deck.pop();
-      lastShown = pick;
-      whyText.textContent = pick;
-      whyBox.classList.add("active");
-      whyBtn.textContent = "Why else?";
-    }
-
-    deck = buildShuffledList(reasons, "");
-    smsDeck = buildShuffledList(smsMessages, smsMessages[0]);
-    applySmsMessage(smsMessages[0]);
-    loadPledgeTotals();
-
-    openGiftBtn.addEventListener("click", unwrapGift);
-    giftTrigger.addEventListener("click", unwrapGift);
-    giftTrigger.addEventListener("keydown", (e) => {
+    document.getElementById("openBtn").addEventListener("click", openPresent);
+    document.getElementById("giftStage").addEventListener("click", openPresent);
+    document.getElementById("giftStage").addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        unwrapGift();
+        openPresent();
       }
     });
-    resetGiftBtn.addEventListener("click", resetGift);
-    whyBtn.addEventListener("click", nextReason);
-    shuffleSmsBtn.addEventListener("click", shuffleSmsMessage);
-    shareBtn.addEventListener("click", () => {
-      setTimeout(shuffleSmsMessage, 250);
-    });
 
-    // Subtle Purple Snowfall
-    const canvas = document.getElementById("snowCanvas");
-    const ctx = canvas.getContext("2d");
-    let flakes = [];
+    // Pledge Form Submission
+    document.getElementById("pledgeForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitPledgeBtn");
+      const status = document.getElementById("formStatus");
 
-    function resizeSnow() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener("resize", resizeSnow);
-    resizeSnow();
+      const payload = {
+        name: document.getElementById("pledgeName").value.trim(),
+        email: document.getElementById("pledgeEmail").value.trim(),
+        zip: document.getElementById("pledgeZip").value.trim(),
+        amount: Number(document.getElementById("pledgeAmount").value)
+      };
 
-    for (let i = 0; i < 65; i++) {
-      flakes.push({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        r: Math.random() * 2.6 + 1.1,
-        vy: Math.random() * 1.1 + 0.5,
-        vx: (Math.random() - 0.5) * 0.4,
-        alpha: Math.random() * 0.5 + 0.35
-      });
-    }
+      btn.disabled = true;
+      btn.textContent = "Saving Pledge...";
 
-    function drawSnow() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (const f of flakes) {
-        f.y += f.vy;
-        f.x += f.vx;
-        if (f.y > canvas.height + 8) {
-          f.y = -8;
-          f.x = Math.random() * canvas.width;
+      try {
+        if (SCRIPT_URL && !SCRIPT_URL.includes("YOUR_GOOGLE_APPS_SCRIPT")) {
+          await fetch(SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
         }
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(75, 46, 131, ${f.alpha})`;
-        ctx.fill();
+        renderMeter(currentTotal + payload.amount, currentBackers + 1);
+        status.textContent = "OH YEAH! Thank you, " + payload.name + "—your $" + payload.amount + " pledge ($0 due today) is locked in!";
+        status.classList.remove("hidden");
+        document.getElementById("pledgeForm").reset();
+      } catch (err) {
+        status.textContent = "Something glitched—please try submitting your pledge again.";
+        status.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Lock In My $0-Today Pledge";
       }
-      requestAnimationFrame(drawSnow);
-    }
-    drawSnow();
+    });
+
+    // Copy Link Button
+    document.getElementById("copyLinkBtn").addEventListener("click", async function () {
+      const btn = this;
+      try {
+        await navigator.clipboard.writeText(pageUrl);
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = "Copy Link"; }, 2000);
+      } catch (err) {
+        btn.textContent = pageUrl;
+      }
+    });
+
+    loadTrackerStats();
   </script>
 </body>
 </html>
