@@ -274,7 +274,6 @@
       margin: 4px auto 0;
     }
 
-    /* Back interior lip of box behind him */
     .box-back-svg {
       position: absolute;
       bottom: 0;
@@ -286,7 +285,6 @@
       image-rendering: pixelated;
     }
 
-    /* Emerging Macho Santa Bust */
     .macho-emerge-wrap {
       position: absolute;
       bottom: 84px;
@@ -322,7 +320,6 @@
       }
     }
 
-    /* Front box wall + popped lid layered OVER the bottom of his torso */
     .box-front-svg {
       position: absolute;
       bottom: 0;
@@ -395,6 +392,12 @@
         inset 4px 4px 0 #63f5a4,
         inset -4px -4px 0 #18633a,
         6px 6px 0 var(--border-ink);
+    }
+
+    .btn-mini {
+      font-size: 10px;
+      padding: 8px 12px;
+      margin-top: 12px;
     }
 
     /* Hidden Reveal Sections */
@@ -595,6 +598,9 @@
 </head>
 <body>
 
+  <!-- Audio Clip (upload oh-yeah.mp3 to the root repo folder) -->
+  <audio id="revealAudio" src="oh-yeah.mp3" preload="auto"></audio>
+
   <!-- Twinkling 8-Bit Holiday Lights -->
   <div class="lights-bar" aria-hidden="true">
     <span class="bulb red"></span>
@@ -718,7 +724,12 @@
 
       <!-- Post-Click Reveal Banner -->
       <div class="reveal-banner hidden" id="revealBanner">
-        <strong>OH YEAH!</strong> Let’s bring a 7-foot bronze statue of Downers Grove North Class of ’71 legend <strong>Randy “Macho Man” Savage</strong> to the Main Street Train Station in 2027.
+        <div>
+          <strong>OH YEAH!</strong> Let’s bring a 7-foot bronze statue of Downers Grove North Class of ’71 legend <strong>Randy “Macho Man” Savage</strong> to the Main Street Train Station in 2027.
+        </div>
+        <button type="button" class="btn-pixel btn-mini" id="replayAudioBtn">
+          🔊 Replay Audio
+        </button>
       </div>
     </section>
 
@@ -852,6 +863,16 @@
       }
     })();
 
+    // Play reveal audio clip safely
+    function playRevealSound() {
+      const audio = document.getElementById("revealAudio");
+      if (!audio) return;
+      audio.currentTime = 0;
+      audio.play().catch(function () {
+        // Ignore if browser blocks playback before interaction or file isn't uploaded yet
+      });
+    }
+
     // Update thermometer UI
     function renderMeter(total, backers) {
       currentTotal = Number(total) || currentTotal;
@@ -883,6 +904,8 @@
 
     // Open Present Reveal Handler
     function openPresent() {
+      playRevealSound();
+
       const headline = document.getElementById("heroHeadline");
       const sub = document.getElementById("heroSub");
       const giftStage = document.getElementById("giftStage");
@@ -910,6 +933,8 @@
         openPresent();
       }
     });
+
+    document.getElementById("replayAudioBtn").addEventListener("click", playRevealSound);
 
     // Pledge Form Submission
     document.getElementById("pledgeForm").addEventListener("submit", async function (e) {
