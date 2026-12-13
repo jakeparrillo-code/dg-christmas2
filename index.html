@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>All Downers Grove Wants for Christmas is...</title>
+  <title>All Downers Grove Wants for Christmas Is...</title>
+
+  <!-- Inline 8-Bit Gift Box Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='4' y='1' width='3' height='2' fill='%23ffcc33'/%3E%3Crect x='9' y='1' width='3' height='2' fill='%23ffcc33'/%3E%3Crect x='2' y='4' width='12' height='3' fill='%23d62828'/%3E%3Crect x='7' y='4' width='2' height='3' fill='%23ffcc33'/%3E%3Crect x='3' y='7' width='10' height='8' fill='%23b81d1d'/%3E%3Crect x='7' y='7' width='2' height='8' fill='%23ffcc33'/%3E%3Crect x='3' y='10' width='10' height='2' fill='%23ffcc33'/%3E%3C/svg%3E" />
 
   <!-- Open Graph / iMessage & SMS Link Preview -->
-  <meta property="og:title" content="All Downers Grove Wants for Christmas is..." />
-  <meta property="og:description" content="To: Downers Grove • From: The North Pole. Tap to open the package." />
+  <meta property="og:title" content="All Downers Grove Wants for Christmas Is..." />
+  <meta property="og:description" content="Special Delivery 60515 + 60516. Tap to open the present." />
   <meta property="og:image" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
   <meta property="og:image:secure_url" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -222,7 +225,7 @@
       border-top: 8px solid var(--gold);
     }
 
-    /* Gift Tag Pill */
+    /* Pill Badges */
     .gift-tag {
       display: inline-block;
       background: var(--red);
@@ -230,10 +233,24 @@
       font-family: 'Press Start 2P', monospace;
       font-size: 10px;
       letter-spacing: 0.5px;
-      padding: 8px 12px;
+      padding: 9px 14px;
       border: 3px solid var(--border-ink);
       box-shadow: 4px 4px 0 var(--border-ink);
       margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .gold-pill {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--border-ink);
+      font-family: 'Press Start 2P', monospace;
+      font-size: 10px;
+      letter-spacing: 0.5px;
+      padding: 9px 14px;
+      border: 3px solid var(--border-ink);
+      box-shadow: 4px 4px 0 var(--border-ink);
+      margin-bottom: 16px;
       text-transform: uppercase;
     }
 
@@ -251,26 +268,30 @@
       font-size: clamp(16px, 3.8vw, 24px);
       color: var(--gold);
       text-shadow: 3px 3px 0 var(--border-ink);
-      margin-bottom: 14px;
-    }
-
-    .hero-title .reveal-line {
-      display: block;
-      color: var(--snow);
-      margin-top: 12px;
-      font-size: clamp(15px, 3.5vw, 21px);
+      margin-bottom: 12px;
     }
 
     .hero-sub {
-      font-size: 24px;
+      font-size: 25px;
       color: var(--cream);
       max-width: 540px;
       margin: 0 auto 20px;
     }
 
+    /* Post-Click Reveal Headline Below Present */
+    .reveal-title-below {
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(14px, 3.4vw, 20px);
+      line-height: 1.5;
+      text-transform: uppercase;
+      color: var(--snow);
+      text-shadow: 3px 3px 0 var(--border-ink);
+      margin-top: 18px;
+    }
+
     /* Interactive Gift Box Stage */
     .gift-stage {
-      margin: 12px auto 22px;
+      margin: 8px auto 18px;
       cursor: pointer;
       display: inline-block;
       transition: transform 0.12s steps(2);
@@ -373,8 +394,8 @@
     .btn-pixel {
       display: inline-block;
       font-family: 'Press Start 2P', monospace;
-      font-size: clamp(11px, 2.6vw, 14px);
-      line-height: 1.4;
+      font-size: clamp(11px, 2.5vw, 13px);
+      line-height: 1.45;
       text-transform: uppercase;
       text-decoration: none;
       color: var(--border-ink);
@@ -384,9 +405,10 @@
         inset 4px 4px 0 #ffe680,
         inset -4px -4px 0 var(--gold-dark),
         6px 6px 0 var(--border-ink);
-      padding: 16px 22px;
+      padding: 15px 20px;
       cursor: pointer;
       transition: transform 0.08s steps(2);
+      text-align: center;
     }
 
     .btn-pixel:hover {
@@ -403,6 +425,10 @@
       box-shadow:
         inset 4px 4px 0 var(--gold-dark),
         2px 2px 0 var(--border-ink);
+    }
+
+    .btn-full {
+      width: 100%;
     }
 
     .btn-red {
@@ -431,90 +457,84 @@
         6px 6px 0 var(--border-ink);
     }
 
-    .btn-mini {
-      font-size: 10px;
-      padding: 8px 12px;
-      margin-top: 12px;
-    }
-
-    /* Hidden Reveal Sections */
     .hidden {
       display: none !important;
     }
 
-    .reveal-banner {
-      background: var(--red);
+    /* Pledge Section (8-Bit Adaptation of Reference Layout) */
+    .pledge-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .pledge-title {
+      font-size: clamp(15px, 3.6vw, 22px);
+      color: var(--snow);
+      text-shadow: 3px 3px 0 var(--border-ink);
+      margin-bottom: 8px;
+    }
+
+    .pledge-subtitle {
+      font-size: 22px;
+      color: #d6ede2;
+    }
+
+    .tracker-card {
+      background: var(--card-dark);
       border: 4px solid var(--border-ink);
       box-shadow: 5px 5px 0 var(--border-ink);
-      padding: 14px 16px;
-      margin: 14px auto 0;
-      color: var(--cream);
-      font-size: 24px;
+      padding: 16px;
+      margin-bottom: 18px;
     }
 
-    .reveal-banner strong {
-      color: var(--gold);
-      font-weight: normal;
-    }
-
-    /* Section Headings */
-    .section-title {
-      font-size: clamp(13px, 3vw, 17px);
-      color: var(--gold);
-      text-shadow: 3px 3px 0 var(--border-ink);
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    /* 8-Bit Thermometer / Health Bar */
-    .meter-stats {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
+    .tracker-headline {
       font-family: 'Press Start 2P', monospace;
-      font-size: 11px;
-      color: var(--cream);
-      margin-bottom: 10px;
+      font-size: clamp(11px, 2.5vw, 13px);
+      line-height: 1.5;
+      color: var(--gold);
+      margin-bottom: 6px;
     }
 
-    .meter-stats span.highlight {
-      color: var(--gold);
+    .tracker-sub {
+      font-size: 21px;
+      color: var(--cream);
+      margin-bottom: 12px;
     }
 
     .pixel-meter-track {
       width: 100%;
-      height: 32px;
-      background: var(--card-dark);
+      height: 28px;
+      background: #07140e;
       border: 4px solid var(--border-ink);
       padding: 3px;
-      margin-bottom: 12px;
-      position: relative;
+      margin-bottom: 10px;
     }
 
     .pixel-meter-fill {
       height: 100%;
-      width: 38%;
+      width: 2%;
+      min-width: 12px;
       background: repeating-linear-gradient(
         90deg,
         var(--red) 0px,
-        var(--red) 14px,
-        var(--red-light) 14px,
-        var(--red-light) 18px
+        var(--red) 12px,
+        var(--gold) 12px,
+        var(--gold) 16px
       );
-      transition: width 0.6s steps(12);
+      transition: width 0.5s steps(10);
     }
 
-    .meter-note {
-      font-size: 21px;
-      color: #d6ede2;
-      margin-bottom: 18px;
+    .tracker-footer-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 20px;
+      color: #b7d8c7;
     }
 
-    /* Pledge Form */
-    .form-grid {
+    /* Pledge Form Inputs */
+    .form-row-two {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
@@ -522,9 +542,17 @@
     }
 
     @media (max-width: 560px) {
-      .form-grid {
+      .form-row-two {
         grid-template-columns: 1fr;
       }
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .form-row-two .field {
+      margin-bottom: 0;
     }
 
     .field label {
@@ -532,25 +560,69 @@
       font-family: 'Press Start 2P', monospace;
       font-size: 10px;
       color: var(--gold);
-      margin-bottom: 6px;
+      margin-bottom: 7px;
+      line-height: 1.4;
     }
 
-    .field input,
-    .field select {
+    .field input {
       width: 100%;
       background: var(--cream);
       color: var(--border-ink);
       border: 4px solid var(--border-ink);
+      box-shadow: 4px 4px 0 var(--border-ink);
       padding: 10px 12px;
       font-family: 'VT323', monospace;
-      font-size: 23px;
+      font-size: 24px;
       outline: none;
     }
 
-    .field input:focus,
-    .field select:focus {
+    .field input:focus {
       background: #ffffff;
-      box-shadow: 0 0 0 3px var(--gold);
+      box-shadow: 4px 4px 0 var(--gold);
+    }
+
+    .currency-input-wrap {
+      position: relative;
+    }
+
+    .currency-prefix {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: 'Press Start 2P', monospace;
+      font-size: 13px;
+      color: var(--red-dark);
+      pointer-events: none;
+    }
+
+    .currency-input-wrap input {
+      padding-left: 36px;
+    }
+
+    .checkbox-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--card-dark);
+      border: 4px solid var(--border-ink);
+      box-shadow: 4px 4px 0 var(--border-ink);
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      cursor: pointer;
+    }
+
+    .checkbox-box input[type="checkbox"] {
+      width: 24px;
+      height: 24px;
+      accent-color: var(--red);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .checkbox-box span {
+      font-size: 22px;
+      color: var(--cream);
     }
 
     .form-status {
@@ -560,31 +632,56 @@
       border: 3px solid var(--gold);
       color: var(--gold);
       font-size: 22px;
+      text-align: center;
     }
 
-    /* Lore Cards */
-    .lore-list {
-      list-style: none;
-      display: grid;
-      gap: 14px;
+    /* Lore Shuffle Section */
+    .lore-shuffle-wrap {
+      margin-bottom: 28px;
+      text-align: center;
     }
 
-    .lore-item {
-      background: var(--card-dark);
-      border: 3px solid var(--border-ink);
-      border-left: 8px solid var(--red);
-      padding: 14px 16px;
+    .lore-card {
+      margin-top: 16px;
+      background: var(--card-bg);
+      border: 4px solid var(--border-ink);
+      border-left: 10px solid var(--red);
+      box-shadow: 8px 8px 0 var(--border-ink);
+      padding: 20px 18px;
+      text-align: left;
     }
 
-    .lore-item h3 {
-      font-size: 12px;
+    .lore-counter {
+      font-family: 'Press Start 2P', monospace;
+      font-size: 9px;
       color: var(--gold);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+      display: block;
     }
 
-    .lore-item p {
-      font-size: 22px;
+    .lore-card h3 {
+      font-size: clamp(12px, 2.8vw, 15px);
       color: var(--snow);
+      margin-bottom: 10px;
+    }
+
+    .lore-card p {
+      font-size: 23px;
+      color: var(--cream);
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-size: clamp(13px, 3vw, 17px);
+      color: var(--gold);
+      text-shadow: 3px 3px 0 var(--border-ink);
+      margin-bottom: 12px;
+    }
+
+    .meter-note {
+      font-size: 21px;
+      color: #d6ede2;
+      margin-bottom: 16px;
     }
 
     /* Group Chat Share Box */
@@ -592,7 +689,7 @@
       background: var(--card-dark);
       border: 3px dashed var(--gold);
       padding: 14px;
-      font-size: 21px;
+      font-size: 22px;
       color: var(--cream);
       margin-bottom: 16px;
       word-break: break-word;
@@ -607,7 +704,7 @@
     /* Footer */
     footer {
       text-align: center;
-      padding-top: 12px;
+      padding-top: 8px;
       font-size: 20px;
       color: #a9cbb9;
     }
@@ -615,21 +712,6 @@
     footer a {
       color: var(--gold);
       text-decoration: underline;
-    }
-
-    .pixel-divider {
-      height: 8px;
-      margin: 18px 0;
-      background: repeating-linear-gradient(
-        90deg,
-        var(--red) 0px,
-        var(--red) 16px,
-        var(--snow) 16px,
-        var(--snow) 32px,
-        var(--green-bright) 32px,
-        var(--green-bright) 48px
-      );
-      border: 2px solid var(--border-ink);
     }
   </style>
 </head>
@@ -667,19 +749,19 @@
   <main class="wrap">
     <!-- HERO / GIFT UNWRAP STAGE -->
     <section class="pixel-box red-accent hero">
-      <div class="gift-tag">TO: DOWNERS GROVE • FROM: NORTH POLE</div>
+      <div class="gift-tag">Special Delivery 60515 + 60516</div>
 
-      <!-- Pre-Click Headline -->
+      <!-- Headline -->
       <h1 class="hero-title" id="heroHeadline">
-        All Downers Grove Wants for Christmas is…
+        All Downers Grove Wants for Christmas Is...
       </h1>
 
       <p class="hero-sub" id="heroSub">
-        Special holiday delivery for 60515 &amp; 60516. Tap the package below to see what’s inside.
+        There's One Gift That's Pure DG Civic Pride.
       </p>
 
       <!-- Interactive Pixel Gift Box -->
-      <div class="gift-stage bounce-idle" id="giftStage" role="button" tabindex="0" aria-label="Open the Present to Find Out">
+      <div class="gift-stage bounce-idle" id="giftStage" role="button" tabindex="0" aria-label="Tap to Open the Present">
 
         <!-- CLOSED 8-BIT GIFT BOX -->
         <svg id="closedBoxSvg" class="gift-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
@@ -758,112 +840,109 @@
 
       <div>
         <button type="button" class="btn-pixel" id="openBtn">
-          Open the Present to Find Out
+          Tap to Open the Present
         </button>
       </div>
 
-      <!-- Post-Click Reveal Banner -->
-      <div class="reveal-banner hidden" id="revealBanner">
-        <div>
-          <strong>OH YEAH!</strong> Let’s bring a 7-foot bronze statue of Downers Grove North Class of ’71 legend <strong>Randy “Macho Man” Savage</strong> to the Main Street Train Station in 2027.
-        </div>
-        <button type="button" class="btn-pixel btn-mini" id="replayAudioBtn">
-          ⚡ Replay Oh Yeah
-        </button>
-      </div>
+      <!-- Post-Click Reveal Line Below Present -->
+      <h2 class="reveal-title-below hidden" id="revealTitleBelow">
+        A Macho Man Statue at the Main Street Train Station in 2027.
+      </h2>
     </section>
 
     <!-- REVEALED CONTENT -->
     <div id="revealedContent" class="hidden">
 
-      <!-- PLEDGE THERMOMETER & $0-TODAY FORM -->
+      <!-- PLEDGE FORM (8-BIT ADAPTATION OF REFERENCE DESIGN) -->
       <section class="pixel-box gold-accent">
-        <h2 class="section-title">🎄 2027 Statue Pledge Tracker</h2>
-
-        <div class="meter-stats">
-          <span>PLEDGED: <span class="highlight" id="pledgedTotal">$11,450</span></span>
-          <span>GOAL: <span class="highlight">$30,000</span></span>
-          <span>BACKERS: <span class="highlight" id="backerCount">142</span></span>
+        <div class="pledge-header">
+          <div class="gold-pill">HELP MAKE THIS A REALITY</div>
+          <h2 class="pledge-title">Pledge to Fund the Macho Monument</h2>
+          <p class="pledge-subtitle">This is a pledge only. No donations are collected today.</p>
         </div>
 
-        <div class="pixel-meter-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="11450" id="meterBar">
-          <div class="pixel-meter-fill" id="meterFill"></div>
-        </div>
+        <div class="tracker-card">
+          <div class="tracker-headline" id="trackerHeadline">
+            $605.00 pledged from 11 supporters
+          </div>
+          <div class="tracker-sub">
+            Help us reach our $30,000.00 fundraising pledge goal
+          </div>
 
-        <p class="meter-note">
-          <strong>$0 Due Today.</strong> Add your name and pledge amount below to show Village leaders and sponsors that Downers Grove is ready to make this landmark happen in 2027.
-        </p>
+          <div class="pixel-meter-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="605" id="meterBar">
+            <div class="pixel-meter-fill" id="meterFill"></div>
+          </div>
+
+          <div class="tracker-footer-row">
+            <span id="trackerPctText">2.0% of $30,000.00 goal</span>
+            <span>Goal: $30,000.00</span>
+          </div>
+        </div>
 
         <form id="pledgeForm">
-          <div class="form-grid">
+          <div class="form-row-two">
             <div class="field">
-              <label for="pledgeName">YOUR NAME</label>
+              <label for="pledgeName">Your Name</label>
               <input type="text" id="pledgeName" name="name" placeholder="Randy Poffo" required />
             </div>
             <div class="field">
-              <label for="pledgeEmail">EMAIL ADDRESS</label>
-              <input type="email" id="pledgeEmail" name="email" placeholder="ohyeah@downersgrove.com" required />
-            </div>
-            <div class="field">
-              <label for="pledgeZip">ZIP CODE / NEIGHBORHOOD</label>
-              <input type="text" id="pledgeZip" name="zip" placeholder="60515" required />
-            </div>
-            <div class="field">
-              <label for="pledgeAmount">2027 PLEDGE ($0 TODAY)</label>
-              <select id="pledgeAmount" name="amount">
-                <option value="25">$25 — Slim Jim Tier</option>
-                <option value="50">$50 — BNSF Commuter</option>
-                <option value="100" selected>$100 — DGN Class of ’71</option>
-                <option value="250">$250 — Intercontinental Champ</option>
-                <option value="500">$500 — Cream of the Crop</option>
-                <option value="1000">$1,000 — Macho Madness Patron</option>
-              </select>
+              <label for="pledgeEmail">Email Address</label>
+              <input type="email" id="pledgeEmail" name="email" placeholder="ohyeah@60515.com" required />
             </div>
           </div>
 
-          <button type="submit" class="btn-pixel btn-red" id="submitPledgeBtn">
-            Lock In My $0-Today Pledge
+          <div class="field">
+            <label for="pledgeAmount">Pledge Commitment Amount (USD)</label>
+            <div class="currency-input-wrap">
+              <span class="currency-prefix">$</span>
+              <input type="number" id="pledgeAmount" name="amount" min="1" step="any" placeholder="50.00" required />
+            </div>
+          </div>
+
+          <label class="checkbox-box" for="pledgeConfirm">
+            <input type="checkbox" id="pledgeConfirm" required />
+            <span>Yes! I will donate to fund the Macho Man Statue.</span>
+          </label>
+
+          <button type="submit" class="btn-pixel btn-full" id="submitPledgeBtn">
+            Lock In My Pledge (No Money Today)
           </button>
 
           <div class="form-status hidden" id="formStatus"></div>
         </form>
       </section>
 
-      <!-- WHY DOWNERS GROVE / CURATED LORE -->
-      <section class="pixel-box">
-        <h2 class="section-title">⭐ Why Downers Grove?</h2>
-        <div class="pixel-divider"></div>
-        <ul class="lore-list">
-          <li class="lore-item">
-            <h3>1. Downers Grove North Class of ’71</h3>
-            <p>Before the neon fringe, wraparound sunglasses, and WrestleMania main events, Randy Poffo walked the halls of Downers Grove North High School and played varsity baseball right here in town.</p>
-          </li>
-          <li class="lore-item">
-            <h3>2. Every Great Town Has an Icon</h3>
-            <p>Philadelphia has Rocky. Milwaukee has the Bronze Fonz. Chickasha has the Leg Lamp. Downers Grove has The Pride of Downers Grove—and he belongs in bronze at the Main Street Train Station.</p>
-          </li>
-          <li class="lore-item">
-            <h3>3. Built for Main Street in 2027</h3>
-            <p>With the Main Street Train Station plaza upgrades slated for 2027, a 7-foot bronze Macho Man will welcome BNSF commuters, families, and visitors right into the heart of downtown.</p>
-          </li>
-        </ul>
+      <!-- LORE SHUFFLE BUTTON & CARD -->
+      <section class="lore-shuffle-wrap">
+        <button type="button" class="btn-pixel btn-red btn-full" id="loreShuffleBtn">
+          Why Does Downers Grove Need The Macho Monument?
+        </button>
+
+        <div class="lore-card hidden" id="loreCard">
+          <span class="lore-counter" id="loreCounter">FACT 1 OF 6</span>
+          <h3 id="loreHeading"></h3>
+          <p id="loreBody"></p>
+        </div>
       </section>
 
-      <!-- SHARE IN THE GROUP CHAT -->
+      <!-- SHARE IN THE GROUP CHAT WITH SHUFFLE MODE -->
       <section class="pixel-box gold-accent">
         <h2 class="section-title">📱 Drop It in the Group Chat</h2>
         <p class="meter-note">
-          Send the mystery box to your Downers Grove friends, neighbors, and DGN group texts without spoiling the surprise:
+          Send the mystery box to your Downers Grove group texts without spoiling what’s inside:
         </p>
 
         <div class="sms-preview" id="smsPreview">
-          All Downers Grove Wants for Christmas is… tap to unwrap 60515’s holiday surprise: https://alldownerswantsforchristmas.com/?v=2
+          All Downers Grove Wants for Christmas Is… tap to open 60515’s holiday present: https://alldownerswantsforchristmas.com/
         </div>
 
         <div class="share-actions">
-          <a class="btn-pixel btn-green" id="smsShareBtn" href="sms:?&body=All%20Downers%20Grove%20Wants%20for%20Christmas%20is%E2%80%A6%20tap%20to%20unwrap%2060515%E2%80%99s%20holiday%20surprise%3A%20https%3A%2F%2Falldownerswantsforchristmas.com%2F%3Fv%3D2">
+          <a class="btn-pixel btn-green" id="smsShareBtn" href="sms:?&body=All%20Downers%20Grove%20Wants%20for%20Christmas%20Is%E2%80%A6%20tap%20to%20open%2060515%E2%80%99s%20holiday%20present%3A%20https%3A%2F%2Falldownerswantsforchristmas.com%2F">
             Text the Group Chat
           </a>
+          <button type="button" class="btn-pixel btn-red" id="shuffleSmsBtn">
+            🔀 Shuffle Message
+          </button>
           <button type="button" class="btn-pixel" id="copyLinkBtn">
             Copy Link
           </button>
@@ -875,7 +954,7 @@
     <!-- FOOTER -->
     <footer>
       <p>
-        Part of the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument</a> civic movement • Downers Grove, IL
+        A holiday project from the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument Movement</a> in Downers Grove, IL.
       </p>
     </footer>
   </main>
@@ -884,10 +963,51 @@
     // Replace with your deployed Google Apps Script Web App URL
     const SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
     const GOAL_AMOUNT = 30000;
-    const pageUrl = "https://alldownerswantsforchristmas.com/?v=2";
+    const pageUrl = "https://alldownerswantsforchristmas.com/";
 
-    let currentTotal = 11450;
-    let currentBackers = 142;
+    let currentTotal = 605;
+    let currentBackers = 11;
+
+    // Curated Lore Deck for Shuffle Button
+    const loreDeck = [
+      {
+        title: "Downers Grove North Class of ’71",
+        body: "Before the neon fringe, wraparound sunglasses, and WrestleMania main events, Randy Poffo walked the halls of Downers Grove North High School and played varsity baseball right here in town."
+      },
+      {
+        title: "Every Great Town Has an Icon",
+        body: "Philadelphia has Rocky. Milwaukee has the Bronze Fonz. Chickasha has the Leg Lamp. Downers Grove has The Pride of Downers Grove—and he belongs in bronze at the Main Street Train Station."
+      },
+      {
+        title: "Built for Main Street in 2027",
+        body: "With the Main Street Train Station plaza upgrades slated for 2027, a 7-foot bronze Macho Man will welcome BNSF commuters, families, and visitors right into the heart of downtown."
+      },
+      {
+        title: "Instant BNSF Landmark",
+        body: "Thousands of riders pass through the Downers Grove Main Street station every week. A bronze Intercontinental Champion turns an ordinary commuter stop into a destination."
+      },
+      {
+        title: "100% Community-Driven Civic Pride",
+        body: "Funded by private pledges and sponsors—not taxpayer dollars—the Macho Monument celebrates one of Downers Grove’s most recognizable hometown legends."
+      },
+      {
+        title: "The Cream of the Crop on the BNSF Line",
+        body: "Other western suburbs have standard historic plaques and park benches. Downers Grove produced a global pop-culture icon—let’s give him the welcome home he deserves."
+      }
+    ];
+
+    let loreIndex = -1;
+
+    // Group Chat SMS Templates for Shuffle Mode
+    const smsTemplates = [
+      "All Downers Grove Wants for Christmas Is… tap to open 60515’s holiday present: https://alldownerswantsforchristmas.com/",
+      "Special Delivery 60515 + 60516: Somebody left a mystery gift for Downers Grove. Open it here: https://alldownerswantsforchristmas.com/",
+      "There’s one holiday gift that’s pure Downers Grove civic pride. Tap to unwrap it: https://alldownerswantsforchristmas.com/",
+      "DGN Class of ’71 and 60515/60516 folks—you have to open this Christmas box: https://alldownerswantsforchristmas.com/",
+      "Naperville doesn’t have a holiday surprise like this. Tap to open Downers Grove’s present: https://alldownerswantsforchristmas.com/"
+    ];
+
+    let smsIndex = 0;
 
     // Generate pixel snowflakes
     (function makeSnow() {
@@ -909,9 +1029,9 @@
       if (!layer) return;
 
       const palettes = [
-        { fill: "#ffcc33", hi: "#fff394" }, // Macho Gold
-        { fill: "#ffe64d", hi: "#ffffff" }, // Electric Yellow
-        { fill: "#ff4d4d", hi: "#ffb3b3" }  // Holiday Red
+        { fill: "#ffcc33", hi: "#fff394" },
+        { fill: "#ffe64d", hi: "#ffffff" },
+        { fill: "#ff4d4d", hi: "#ffb3b3" }
       ];
 
       const boltCount = 34;
@@ -931,7 +1051,6 @@
         bolt.style.animationDuration = duration + "s";
         bolt.style.animationDelay = delay + "s";
 
-        // 12x16 stepped 8-bit lightning bolt SVG
         bolt.innerHTML =
           '<svg viewBox="0 0 12 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" width="100%" height="100%">' +
             '<rect x="6" y="1" width="4" height="2" fill="' + palette.fill + '"/>' +
@@ -958,8 +1077,14 @@
       const audio = document.getElementById("revealAudio");
       if (!audio) return;
       audio.currentTime = 0;
-      audio.play().catch(function () {
-        // Ignore if browser blocks playback before interaction or file isn't uploaded yet
+      audio.play().catch(function () {});
+    }
+
+    // Format USD currency cleanly
+    function formatUSD(amount) {
+      return "$" + Number(amount).toLocaleString("en-US", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
       });
     }
 
@@ -967,11 +1092,14 @@
     function renderMeter(total, backers) {
       currentTotal = Number(total) || currentTotal;
       currentBackers = Number(backers) || currentBackers;
-      const pct = Math.min(100, Math.round((currentTotal / GOAL_AMOUNT) * 100));
+      const rawPct = (currentTotal / GOAL_AMOUNT) * 100;
+      const barPct = Math.min(100, Math.max(2, rawPct));
 
-      document.getElementById("pledgedTotal").textContent = "$" + currentTotal.toLocaleString();
-      document.getElementById("backerCount").textContent = currentBackers.toLocaleString();
-      document.getElementById("meterFill").style.width = pct + "%";
+      document.getElementById("trackerHeadline").textContent =
+        formatUSD(currentTotal) + " pledged from " + currentBackers.toLocaleString() + " supporters";
+      document.getElementById("trackerPctText").textContent =
+        rawPct.toFixed(1) + "% of $30,000.00 goal";
+      document.getElementById("meterFill").style.width = barPct + "%";
       document.getElementById("meterBar").setAttribute("aria-valuenow", currentTotal);
     }
 
@@ -997,22 +1125,20 @@
       playRevealSound();
       dropLightningBolts();
 
-      const headline = document.getElementById("heroHeadline");
       const sub = document.getElementById("heroSub");
       const giftStage = document.getElementById("giftStage");
       const closedSvg = document.getElementById("closedBoxSvg");
       const openStage = document.getElementById("openRevealStage");
       const openBtn = document.getElementById("openBtn");
-      const revealBanner = document.getElementById("revealBanner");
+      const revealTitleBelow = document.getElementById("revealTitleBelow");
       const revealedContent = document.getElementById("revealedContent");
 
-      headline.innerHTML = 'All Downers Grove Wants for Christmas is <span class="reveal-line">A Macho Man Statue at the Main Street Train Station in 2027.</span>';
       sub.classList.add("hidden");
       giftStage.classList.remove("bounce-idle");
       closedSvg.classList.add("hidden");
       openStage.classList.remove("hidden");
       openBtn.classList.add("hidden");
-      revealBanner.classList.remove("hidden");
+      revealTitleBelow.classList.remove("hidden");
       revealedContent.classList.remove("hidden");
     }
 
@@ -1025,9 +1151,43 @@
       }
     });
 
-    document.getElementById("replayAudioBtn").addEventListener("click", function () {
-      playRevealSound();
-      dropLightningBolts();
+    // Lore Shuffle Button Handler
+    document.getElementById("loreShuffleBtn").addEventListener("click", function () {
+      if (loreIndex === -1) {
+        loreIndex = 0;
+      } else {
+        loreIndex = (loreIndex + 1) % loreDeck.length;
+      }
+      const item = loreDeck[loreIndex];
+      document.getElementById("loreCounter").textContent =
+        "FACT " + (loreIndex + 1) + " OF " + loreDeck.length + " • TAP BUTTON FOR NEXT";
+      document.getElementById("loreHeading").textContent = item.title;
+      document.getElementById("loreBody").textContent = item.body;
+      document.getElementById("loreCard").classList.remove("hidden");
+    });
+
+    // Group Chat Shuffle Mode
+    function setSmsMessage(index) {
+      const msg = smsTemplates[index];
+      document.getElementById("smsPreview").textContent = msg;
+      document.getElementById("smsShareBtn").href = "sms:?&body=" + encodeURIComponent(msg);
+    }
+
+    document.getElementById("shuffleSmsBtn").addEventListener("click", function () {
+      smsIndex = (smsIndex + 1) % smsTemplates.length;
+      setSmsMessage(smsIndex);
+    });
+
+    // Copy Link Button
+    document.getElementById("copyLinkBtn").addEventListener("click", async function () {
+      const btn = this;
+      try {
+        await navigator.clipboard.writeText(pageUrl);
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = "Copy Link"; }, 2000);
+      } catch (err) {
+        btn.textContent = pageUrl;
+      }
     });
 
     // Pledge Form Submission
@@ -1036,11 +1196,17 @@
       const btn = document.getElementById("submitPledgeBtn");
       const status = document.getElementById("formStatus");
 
+      const amountVal = parseFloat(document.getElementById("pledgeAmount").value);
+      if (isNaN(amountVal) || amountVal <= 0) {
+        status.textContent = "Please enter a valid pledge amount greater than $0.";
+        status.classList.remove("hidden");
+        return;
+      }
+
       const payload = {
         name: document.getElementById("pledgeName").value.trim(),
         email: document.getElementById("pledgeEmail").value.trim(),
-        zip: document.getElementById("pledgeZip").value.trim(),
-        amount: Number(document.getElementById("pledgeAmount").value)
+        amount: amountVal
       };
 
       btn.disabled = true;
@@ -1056,7 +1222,7 @@
           });
         }
         renderMeter(currentTotal + payload.amount, currentBackers + 1);
-        status.textContent = "OH YEAH! Thank you, " + payload.name + "—your $" + payload.amount + " pledge ($0 due today) is locked in!";
+        status.textContent = "OH YEAH! Thank you, " + payload.name + "—your " + formatUSD(payload.amount) + " pledge ($0 due today) is locked in!";
         status.classList.remove("hidden");
         document.getElementById("pledgeForm").reset();
       } catch (err) {
@@ -1064,19 +1230,7 @@
         status.classList.remove("hidden");
       } finally {
         btn.disabled = false;
-        btn.textContent = "Lock In My $0-Today Pledge";
-      }
-    });
-
-    // Copy Link Button
-    document.getElementById("copyLinkBtn").addEventListener("click", async function () {
-      const btn = this;
-      try {
-        await navigator.clipboard.writeText(pageUrl);
-        btn.textContent = "Copied!";
-        setTimeout(() => { btn.textContent = "Copy Link"; }, 2000);
-      } catch (err) {
-        btn.textContent = pageUrl;
+        btn.textContent = "Lock In My Pledge (No Money Today)";
       }
     });
 
