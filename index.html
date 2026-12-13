@@ -810,12 +810,14 @@
       text-align: center;
       padding-top: 8px;
       font-size: 20px;
+      line-height: 1.35;
       color: #a9cbb9;
     }
 
     footer a {
       color: var(--gold);
       text-decoration: underline;
+      white-space: nowrap;
     }
   </style>
 </head>
@@ -1059,7 +1061,8 @@
     <!-- FOOTER -->
     <footer>
       <p>
-        A holiday project from the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument Movement</a> in Downers Grove, IL.
+        A holiday project from the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument Movement</a><br />
+        in Downers Grove, IL.
       </p>
     </footer>
   </main>
@@ -1110,18 +1113,19 @@
       }
     })();
 
-    // Spawn 8-bit pixel lightning bolts across the screen
+    // Spawn 8-bit pixel lightning bolts across the screen (Gold, Red, and Green)
     function dropLightningBolts() {
       const layer = document.getElementById("boltLayer");
       if (!layer) return;
 
       const palettes = [
-        { fill: "#ffcc33", hi: "#fff394" },
-        { fill: "#ffe64d", hi: "#ffffff" },
-        { fill: "#ff4d4d", hi: "#ffb3b3" }
+        { fill: "#ffcc33", hi: "#fff394" }, // Macho Gold
+        { fill: "#38e57d", hi: "#b8ffd4" }, // Holiday Green
+        { fill: "#ff4d4d", hi: "#ffb3b3" }, // Holiday Red
+        { fill: "#2ea866", hi: "#8ff7be" }  // Pine Green
       ];
 
-      const boltCount = 34;
+      const boltCount = 36;
 
       for (let i = 0; i < boltCount; i++) {
         const palette = palettes[i % palettes.length];
