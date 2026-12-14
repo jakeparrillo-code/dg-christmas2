@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>All Downers Grove Wants for Christmas Is...</title>
 
-  <!-- Inline 8-Bit Gift Box Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='4' y='1' width='3' height='2' fill='%23ffcc33'/%3E%3Crect x='9' y='1' width='3' height='2' fill='%23ffcc33'/%3E%3Crect x='2' y='4' width='12' height='3' fill='%23d62828'/%3E%3Crect x='7' y='4' width='2' height='3' fill='%23ffcc33'/%3E%3Crect x='3' y='7' width='10' height='8' fill='%23b81d1d'/%3E%3Crect x='7' y='7' width='2' height='8' fill='%23ffcc33'/%3E%3Crect x='3' y='10' width='10' height='2' fill='%23ffcc33'/%3E%3C/svg%3E" />
+  <!-- Inline 16-Bit Gift Box Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' shape-rendering='crispEdges'%3E%3Crect x='7' y='2' width='4' height='3' fill='%23ffd447'/%3E%3Crect x='13' y='2' width='4' height='3' fill='%23ffd447'/%3E%3Crect x='3' y='6' width='18' height='4' fill='%23d92626'/%3E%3Crect x='10' y='6' width='4' height='4' fill='%23ffd447'/%3E%3Crect x='5' y='10' width='14' height='12' fill='%23b31919'/%3E%3Crect x='10' y='10' width='4' height='12' fill='%23ffd447'/%3E%3Crect x='5' y='14' width='14' height='3' fill='%23ffd447'/%3E%3C/svg%3E" />
 
   <!-- Open Graph / iMessage & SMS Link Preview -->
   <meta property="og:title" content="All Downers Grove Wants for Christmas Is..." />
@@ -20,27 +20,28 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://alldownerswantsforchristmas.com/og-gift-v2.jpg" />
 
-  <!-- Retro 8-Bit Fonts -->
+  <!-- Retro Arcade Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-night: #0c1f17;
-      --bg-pine: #133124;
-      --card-bg: #183d2d;
-      --card-dark: #0f291e;
-      --red: #d62828;
-      --red-dark: #8f1414;
-      --red-light: #ff4d4d;
-      --green: #1e6b43;
-      --green-bright: #2ea866;
-      --gold: #ffcc33;
-      --gold-dark: #b8860b;
-      --snow: #f8f9fa;
-      --cream: #fff8e7;
-      --border-ink: #07120d;
+      --bg-night: #091a13;
+      --bg-mid: #102b20;
+      --card-bg: #153829;
+      --card-deep: #0c2219;
+      --red: #d92626;
+      --red-bright: #ff4d4d;
+      --red-dark: #7d1111;
+      --green: #1d6b43;
+      --green-bright: #33d17a;
+      --gold: #ffd447;
+      --gold-bright: #fff099;
+      --gold-dark: #a6760a;
+      --snow: #f7faf8;
+      --cream: #fff9eb;
+      --ink: #06100b;
     }
 
     * {
@@ -52,11 +53,11 @@
     body {
       background-color: var(--bg-night);
       background-image:
-        radial-gradient(rgba(255, 255, 255, 0.14) 2px, transparent 2px),
-        radial-gradient(rgba(255, 204, 51, 0.12) 2px, transparent 2px),
-        linear-gradient(180deg, #091811 0%, #123023 55%, #0c1f17 100%);
-      background-size: 48px 48px, 72px 72px, 100% 100%;
-      background-position: 0 0, 24px 24px, 0 0;
+        radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px),
+        radial-gradient(rgba(255, 212, 71, 0.14) 2px, transparent 2px),
+        linear-gradient(180deg, #07140e 0%, #112e22 50%, #091a13 100%);
+      background-size: 52px 52px, 84px 84px, 100% 100%;
+      background-position: 0 0, 28px 28px, 0 0;
       color: var(--snow);
       font-family: 'VT323', monospace;
       font-size: 22px;
@@ -65,7 +66,7 @@
       overflow-x: hidden;
     }
 
-    /* Subtle CRT scanline texture */
+    /* Subtle 16-bit CRT scanline texture */
     body::after {
       content: "";
       position: fixed;
@@ -75,16 +76,16 @@
         to bottom,
         rgba(0, 0, 0, 0) 0px,
         rgba(0, 0, 0, 0) 3px,
-        rgba(0, 0, 0, 0.14) 4px
+        rgba(0, 0, 0, 0.11) 4px
       );
       z-index: 999;
     }
 
-    /* Twinkling 8-Bit String Lights Bar */
+    /* Twinkling 16-Bit Holiday Lights Bar */
     .lights-bar {
       width: 100%;
-      background: #08150f;
-      border-bottom: 4px solid var(--border-ink);
+      background: linear-gradient(180deg, #07130d 0%, #0d2219 100%);
+      border-bottom: 4px solid var(--ink);
       padding: 10px 8px 14px;
       display: flex;
       justify-content: center;
@@ -100,7 +101,7 @@
       left: 0;
       right: 0;
       height: 4px;
-      background: #234d39;
+      background: #234f3a;
     }
 
     .bulb {
@@ -108,32 +109,33 @@
       height: 18px;
       position: relative;
       z-index: 1;
-      border: 3px solid var(--border-ink);
-      box-shadow: 0 0 10px currentColor;
-      animation: blink 1.6s infinite alternate;
+      border: 2px solid var(--ink);
+      border-radius: 3px 3px 6px 6px;
+      box-shadow: 0 0 12px currentColor, inset 2px 2px 0 rgba(255, 255, 255, 0.45);
+      animation: blink 1.6s ease-in-out infinite alternate;
     }
 
     .bulb::before {
       content: "";
       position: absolute;
-      top: -6px;
-      left: 2px;
+      top: -5px;
+      left: 3px;
       width: 4px;
       height: 4px;
-      background: #555;
+      background: #4e5953;
     }
 
-    .bulb.red { background: var(--red-light); color: var(--red-light); animation-delay: 0s; }
-    .bulb.green { background: #38e57d; color: #38e57d; animation-delay: 0.4s; }
-    .bulb.gold { background: var(--gold); color: var(--gold); animation-delay: 0.8s; }
-    .bulb.snow { background: #ffffff; color: #ffffff; animation-delay: 1.2s; }
+    .bulb.red { background: linear-gradient(180deg, #ff6b6b 0%, var(--red) 100%); color: var(--red-bright); animation-delay: 0s; }
+    .bulb.green { background: linear-gradient(180deg, #74f2a9 0%, #209e59 100%); color: var(--green-bright); animation-delay: 0.4s; }
+    .bulb.gold { background: linear-gradient(180deg, #fff099 0%, #e5ac1c 100%); color: var(--gold); animation-delay: 0.8s; }
+    .bulb.snow { background: linear-gradient(180deg, #ffffff 0%, #d8e6df 100%); color: #ffffff; animation-delay: 1.2s; }
 
     @keyframes blink {
-      0% { opacity: 0.45; transform: translateY(0); }
+      0% { opacity: 0.5; transform: translateY(0); }
       100% { opacity: 1; transform: translateY(1px); }
     }
 
-    /* Falling Pixel Snow */
+    /* Pixel Snow Overlay */
     .snow-layer {
       position: fixed;
       inset: 0;
@@ -148,7 +150,7 @@
       width: 6px;
       height: 6px;
       background: #ffffff;
-      opacity: 0.75;
+      opacity: 0.72;
       animation: snowfall linear infinite;
     }
 
@@ -158,7 +160,7 @@
       100% { transform: translateY(105vh) translateX(-8px); }
     }
 
-    /* 8-Bit Lightning Bolt Drop Layer */
+    /* 16-Bit Lightning Bolt Drop Layer */
     .bolt-layer {
       position: fixed;
       inset: 0;
@@ -167,23 +169,23 @@
       overflow: hidden;
     }
 
-    .pixel-bolt {
+    .bolt-16 {
       position: absolute;
       top: -64px;
       width: 34px;
-      height: 46px;
+      height: 48px;
       image-rendering: pixelated;
-      filter: drop-shadow(3px 3px 0 var(--border-ink));
+      filter: drop-shadow(3px 4px 0 var(--ink));
       animation: boltDrop linear forwards;
     }
 
     @keyframes boltDrop {
       0% {
-        transform: translateY(-60px) rotate(-8deg);
+        transform: translateY(-60px) rotate(-9deg);
         opacity: 1;
       }
       50% {
-        transform: translateY(52vh) rotate(6deg);
+        transform: translateY(52vh) rotate(7deg);
         opacity: 1;
       }
       90% {
@@ -204,66 +206,71 @@
       padding: 24px 16px 48px;
     }
 
-    /* 8-Bit Framed Card */
-    .pixel-box {
-      background: var(--card-bg);
-      border: 4px solid var(--border-ink);
+    /* 16-Bit Beveled Arcade Card */
+    .card-16 {
+      background: linear-gradient(180deg, #1a4432 0%, var(--card-bg) 100%);
+      border: 4px solid var(--ink);
+      border-radius: 6px;
       box-shadow:
-        inset 4px 4px 0 rgba(255, 255, 255, 0.12),
-        inset -4px -4px 0 rgba(0, 0, 0, 0.35),
-        8px 8px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.16),
+        inset -3px -3px 0 rgba(0, 0, 0, 0.38),
+        0 8px 0 var(--ink);
       padding: 24px 20px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
       position: relative;
     }
 
-    .pixel-box.red-accent {
+    .card-16.red-accent {
       border-top: 8px solid var(--red);
     }
 
-    .pixel-box.gold-accent {
+    .card-16.gold-accent {
       border-top: 8px solid var(--gold);
     }
 
     /* Clickable Home Badge Pill */
-    .gift-tag {
+    .delivery-pill {
       display: inline-block;
-      background: var(--red);
+      background: linear-gradient(180deg, #ef3737 0%, var(--red) 65%, #a31818 100%);
       color: var(--cream);
       font-family: 'Press Start 2P', monospace;
       font-size: 10px;
       letter-spacing: 0.5px;
-      padding: 9px 14px;
-      border: 3px solid var(--border-ink);
-      box-shadow: 4px 4px 0 var(--border-ink);
+      padding: 9px 15px;
+      border: 3px solid var(--ink);
+      border-radius: 4px;
+      box-shadow:
+        inset 2px 2px 0 rgba(255, 255, 255, 0.28),
+        0 4px 0 var(--ink);
       margin-bottom: 16px;
       text-transform: uppercase;
-      text-decoration: none;
       cursor: pointer;
-      transition: transform 0.08s steps(2);
+      transition: transform 0.1s ease, filter 0.1s ease;
     }
 
-    .gift-tag:hover {
-      background: #e33434;
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0 var(--border-ink);
+    .delivery-pill:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
     }
 
-    .gift-tag:active {
-      transform: translate(2px, 2px);
-      box-shadow: 2px 2px 0 var(--border-ink);
+    .delivery-pill:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--ink);
     }
 
     .gold-pill {
       display: inline-block;
-      background: var(--gold);
-      color: var(--border-ink);
+      background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 65%, #d69e18 100%);
+      color: var(--ink);
       font-family: 'Press Start 2P', monospace;
       font-size: 10px;
       letter-spacing: 0.5px;
       padding: 9px 14px;
-      border: 3px solid var(--border-ink);
-      box-shadow: 4px 4px 0 var(--border-ink);
+      border: 3px solid var(--ink);
+      border-radius: 4px;
+      box-shadow:
+        inset 2px 2px 0 rgba(255, 255, 255, 0.55),
+        0 4px 0 var(--ink);
       margin-bottom: 16px;
       text-transform: uppercase;
     }
@@ -281,7 +288,7 @@
     .hero-title {
       font-size: clamp(16px, 3.8vw, 24px);
       color: var(--gold);
-      text-shadow: 3px 3px 0 var(--border-ink);
+      text-shadow: 2px 3px 0 var(--ink), 0 0 14px rgba(255, 212, 71, 0.22);
       margin-bottom: 12px;
     }
 
@@ -305,19 +312,21 @@
       letter-spacing: 0.5px;
       text-transform: uppercase;
       color: var(--gold);
-      background: var(--card-dark);
+      background: linear-gradient(180deg, #102a1f 0%, var(--card-deep) 100%);
       border: 4px solid var(--gold);
+      border-radius: 6px;
       padding: 16px 14px;
       margin-top: 12px;
       text-shadow:
-        3px 3px 0 var(--border-ink),
-        -1px -1px 0 var(--border-ink);
+        3px 3px 0 var(--ink),
+        -1px -1px 0 var(--ink);
       box-shadow:
-        6px 6px 0 var(--border-ink),
-        0 0 18px rgba(255, 204, 51, 0.35);
+        inset 2px 2px 0 rgba(255, 240, 153, 0.3),
+        0 6px 0 var(--ink),
+        0 0 20px rgba(255, 212, 71, 0.35);
       animation:
-        revealPopIn 0.45s steps(5) forwards,
-        revealMarqueePulse 1.4s steps(2) 0.45s infinite alternate;
+        revealPopIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards,
+        revealMarqueePulse 1.5s ease-in-out 0.45s infinite alternate;
     }
 
     .reveal-title-below .statue-highlight {
@@ -326,13 +335,13 @@
       margin-bottom: 6px;
       text-shadow:
         3px 3px 0 var(--red-dark),
-        5px 5px 0 var(--border-ink);
+        5px 5px 0 var(--ink);
     }
 
     @keyframes revealPopIn {
       0% {
         opacity: 0;
-        transform: scale(0.84) translateY(8px);
+        transform: scale(0.86) translateY(8px);
       }
       70% {
         opacity: 1;
@@ -348,15 +357,17 @@
       0% {
         border-color: var(--gold);
         box-shadow:
-          6px 6px 0 var(--border-ink),
-          0 0 10px rgba(255, 204, 51, 0.25);
+          inset 2px 2px 0 rgba(255, 240, 153, 0.25),
+          0 6px 0 var(--ink),
+          0 0 12px rgba(255, 212, 71, 0.25);
         transform: scale(1);
       }
       100% {
-        border-color: #fff099;
+        border-color: var(--gold-bright);
         box-shadow:
-          6px 6px 0 var(--border-ink),
-          0 0 24px rgba(255, 204, 51, 0.65);
+          inset 2px 2px 0 rgba(255, 240, 153, 0.5),
+          0 6px 0 var(--ink),
+          0 0 26px rgba(255, 212, 71, 0.6);
         transform: scale(1.015);
       }
     }
@@ -366,7 +377,7 @@
       margin: 8px auto 18px;
       cursor: pointer;
       display: inline-block;
-      transition: transform 0.12s steps(2);
+      transition: transform 0.15s ease;
       user-select: none;
     }
 
@@ -387,24 +398,24 @@
       height: 220px;
       display: block;
       margin: 0 auto;
-      filter: drop-shadow(6px 6px 0 var(--border-ink));
+      filter: drop-shadow(0 8px 0 var(--ink));
       image-rendering: pixelated;
     }
 
     .bounce-idle {
-      animation: pixelBounce 1.1s steps(2) infinite;
+      animation: bounce16 1.4s ease-in-out infinite;
     }
 
-    @keyframes pixelBounce {
+    @keyframes bounce16 {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-6px); }
     }
 
-    /* Layered Open Box + Emerging Macho Santa Reveal */
+    /* Wider Open Box + Emerging Macho Santa Reveal (No Top Lid + More Pixel Squares) */
     .open-reveal-stage {
       position: relative;
-      width: 290px;
-      height: 280px;
+      width: 315px;
+      height: 300px;
       margin: 0 auto;
     }
 
@@ -413,21 +424,25 @@
       bottom: 0;
       left: 50%;
       transform: translateX(-50%);
-      width: 210px;
-      height: 210px;
+      width: 265px;
+      height: 265px;
       z-index: 1;
       image-rendering: pixelated;
     }
 
     .macho-emerge-wrap {
       position: absolute;
-      bottom: 78px;
+      bottom: 94px;
       left: 50%;
       transform: translateX(-50%);
-      width: 240px;
+      width: 245px;
       z-index: 2;
       pointer-events: none;
-      animation: machoRise 0.65s steps(8) forwards;
+      animation: machoRise16 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .macho-emerge-wrap.sound-tap-bounce {
+      animation: machoTapBounce 0.32s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .macho-emerge-img {
@@ -435,14 +450,14 @@
       height: auto;
       display: block;
       filter:
-        drop-shadow(4px 4px 0 var(--border-ink))
-        drop-shadow(0 0 14px rgba(255, 204, 51, 0.45));
+        drop-shadow(3px 5px 0 var(--ink))
+        drop-shadow(0 0 16px rgba(255, 212, 71, 0.45));
     }
 
-    @keyframes machoRise {
+    @keyframes machoRise16 {
       0% {
         opacity: 0;
-        transform: translate(-50%, 72px) scale(0.75);
+        transform: translate(-50%, 72px) scale(0.76);
       }
       65% {
         opacity: 1;
@@ -454,25 +469,48 @@
       }
     }
 
+    @keyframes machoTapBounce {
+      0% { transform: translate(-50%, 0) scale(1); }
+      45% { transform: translate(-50%, -10px) scale(1.05); }
+      100% { transform: translate(-50%, 0) scale(1); }
+    }
+
     .box-front-svg {
       position: absolute;
       bottom: 0;
       left: 50%;
       transform: translateX(-50%);
-      width: 210px;
-      height: 210px;
+      width: 265px;
+      height: 265px;
       z-index: 3;
-      filter: drop-shadow(6px 6px 0 var(--border-ink));
+      filter: drop-shadow(0 8px 0 var(--ink));
       image-rendering: pixelated;
+    }
+
+    /* Pixel Confetti Squares Surrounding Macho Santa */
+    .pixel-squares-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 4;
+      pointer-events: none;
+      image-rendering: pixelated;
+      animation: pixelTwinkle 1.6s steps(2) infinite alternate;
+    }
+
+    @keyframes pixelTwinkle {
+      0% { transform: translateY(0); opacity: 0.92; }
+      100% { transform: translateY(-3px); opacity: 1; }
     }
 
     /* Tighter Mobile Spacing Around Reveal & Macho Santa */
     @media (max-width: 560px) {
-      .pixel-box {
+      .card-16 {
         padding: 18px 14px;
       }
 
-      .hero.is-opened .gift-tag {
+      .hero.is-opened .delivery-pill {
         margin-bottom: 10px;
       }
 
@@ -485,18 +523,18 @@
       }
 
       .open-reveal-stage {
-        width: 264px;
-        height: 242px;
+        width: 280px;
+        height: 260px;
       }
 
       .box-back-svg,
       .box-front-svg {
-        width: 184px;
-        height: 184px;
+        width: 232px;
+        height: 232px;
       }
 
       .macho-emerge-wrap {
-        bottom: 66px;
+        bottom: 82px;
         width: 214px;
       }
 
@@ -507,41 +545,42 @@
       }
     }
 
-    /* Retro Arcade Button */
-    .btn-pixel {
+    /* 16-Bit Beveled Arcade Buttons */
+    .btn-16 {
       display: inline-block;
       font-family: 'Press Start 2P', monospace;
       font-size: clamp(11px, 2.5vw, 13px);
       line-height: 1.45;
       text-transform: uppercase;
       text-decoration: none;
-      color: var(--border-ink);
-      background: var(--gold);
-      border: 4px solid var(--border-ink);
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 65%, #d69e18 100%);
+      border: 4px solid var(--ink);
+      border-radius: 5px;
       box-shadow:
-        inset 4px 4px 0 #ffe680,
-        inset -4px -4px 0 var(--gold-dark),
-        6px 6px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.55),
+        inset -3px -3px 0 rgba(122, 85, 0, 0.45),
+        0 6px 0 var(--ink);
       padding: 15px 20px;
       cursor: pointer;
-      transition: transform 0.08s steps(2);
+      transition: transform 0.1s ease, filter 0.1s ease;
       text-align: center;
     }
 
-    .btn-pixel:hover {
-      background: #ffd84d;
-      transform: translate(-2px, -2px);
+    .btn-16:hover {
+      filter: brightness(1.07);
+      transform: translateY(-2px);
       box-shadow:
-        inset 4px 4px 0 #fff0a6,
-        inset -4px -4px 0 var(--gold-dark),
-        8px 8px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.65),
+        inset -3px -3px 0 rgba(122, 85, 0, 0.45),
+        0 8px 0 var(--ink);
     }
 
-    .btn-pixel:active {
-      transform: translate(4px, 4px);
+    .btn-16:active {
+      transform: translateY(3px);
       box-shadow:
-        inset 4px 4px 0 var(--gold-dark),
-        2px 2px 0 var(--border-ink);
+        inset 2px 2px 0 rgba(0, 0, 0, 0.25),
+        0 3px 0 var(--ink);
     }
 
     .btn-full {
@@ -549,36 +588,42 @@
     }
 
     .btn-red {
-      background: var(--red);
       color: var(--snow);
+      background: linear-gradient(180deg, #f24141 0%, var(--red) 65%, #9c1515 100%);
       box-shadow:
-        inset 4px 4px 0 var(--red-light),
-        inset -4px -4px 0 var(--red-dark),
-        6px 6px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.28),
+        inset -3px -3px 0 rgba(85, 6, 6, 0.5),
+        0 6px 0 var(--ink);
     }
 
     .btn-red:hover {
-      background: #e33434;
       box-shadow:
-        inset 4px 4px 0 #ff7070,
-        inset -4px -4px 0 var(--red-dark),
-        8px 8px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.36),
+        inset -3px -3px 0 rgba(85, 6, 6, 0.5),
+        0 8px 0 var(--ink);
     }
 
     .btn-green {
-      background: var(--green-bright);
-      color: var(--border-ink);
+      color: var(--ink);
+      background: linear-gradient(180deg, #69f2a4 0%, #2bc46e 65%, #198c4c 100%);
       box-shadow:
-        inset 4px 4px 0 #63f5a4,
-        inset -4px -4px 0 #18633a,
-        6px 6px 0 var(--border-ink);
+        inset 3px 3px 0 rgba(255, 255, 255, 0.45),
+        inset -3px -3px 0 rgba(13, 82, 43, 0.45),
+        0 6px 0 var(--ink);
+    }
+
+    .btn-green:hover {
+      box-shadow:
+        inset 3px 3px 0 rgba(255, 255, 255, 0.55),
+        inset -3px -3px 0 rgba(13, 82, 43, 0.45),
+        0 8px 0 var(--ink);
     }
 
     .hidden {
       display: none !important;
     }
 
-    /* Pledge Section (8-Bit Adaptation of Reference Layout) */
+    /* Pledge Section */
     .pledge-header {
       text-align: center;
       margin-bottom: 18px;
@@ -587,7 +632,7 @@
     .pledge-title {
       font-size: clamp(15px, 3.6vw, 22px);
       color: var(--snow);
-      text-shadow: 3px 3px 0 var(--border-ink);
+      text-shadow: 2px 3px 0 var(--ink);
       margin-bottom: 8px;
     }
 
@@ -597,9 +642,10 @@
     }
 
     .tracker-card {
-      background: var(--card-dark);
-      border: 4px solid var(--border-ink);
-      box-shadow: 5px 5px 0 var(--border-ink);
+      background: linear-gradient(180deg, #0b1f16 0%, var(--card-deep) 100%);
+      border: 4px solid var(--ink);
+      border-radius: 5px;
+      box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.08), 0 5px 0 var(--ink);
       padding: 16px;
       margin-bottom: 18px;
     }
@@ -618,27 +664,24 @@
       margin-bottom: 12px;
     }
 
-    .pixel-meter-track {
+    .meter-track-16 {
       width: 100%;
       height: 28px;
-      background: #07140e;
-      border: 4px solid var(--border-ink);
+      background: #06120c;
+      border: 3px solid var(--ink);
+      border-radius: 3px;
       padding: 3px;
       margin-bottom: 10px;
     }
 
-    .pixel-meter-fill {
+    .meter-fill-16 {
       height: 100%;
       width: 2%;
       min-width: 12px;
-      background: repeating-linear-gradient(
-        90deg,
-        var(--red) 0px,
-        var(--red) 12px,
-        var(--gold) 12px,
-        var(--gold) 16px
-      );
-      transition: width 0.5s steps(10);
+      background: linear-gradient(90deg, var(--red) 0%, #ff6b3d 55%, var(--gold) 100%);
+      border-radius: 2px;
+      box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35);
+      transition: width 0.5s ease;
     }
 
     .tracker-footer-row {
@@ -684,9 +727,10 @@
     .field input {
       width: 100%;
       background: var(--cream);
-      color: var(--border-ink);
-      border: 4px solid var(--border-ink);
-      box-shadow: 4px 4px 0 var(--border-ink);
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      border-radius: 4px;
+      box-shadow: inset 2px 2px 0 rgba(0, 0, 0, 0.08), 0 4px 0 var(--ink);
       padding: 10px 12px;
       font-family: 'VT323', monospace;
       font-size: 24px;
@@ -695,7 +739,7 @@
 
     .field input:focus {
       background: #ffffff;
-      box-shadow: 4px 4px 0 var(--gold);
+      border-color: var(--gold);
     }
 
     .currency-input-wrap {
@@ -721,9 +765,10 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      background: var(--card-dark);
-      border: 4px solid var(--border-ink);
-      box-shadow: 4px 4px 0 var(--border-ink);
+      background: var(--card-deep);
+      border: 3px solid var(--ink);
+      border-radius: 4px;
+      box-shadow: 0 4px 0 var(--ink);
       padding: 12px 14px;
       margin-bottom: 18px;
       cursor: pointer;
@@ -745,8 +790,9 @@
     .form-status {
       margin-top: 14px;
       padding: 12px;
-      background: var(--card-dark);
+      background: var(--card-deep);
       border: 3px solid var(--gold);
+      border-radius: 4px;
       color: var(--gold);
       font-size: 22px;
       text-align: center;
@@ -754,16 +800,17 @@
 
     /* Lore Shuffle Section */
     .lore-shuffle-wrap {
-      margin-bottom: 28px;
+      margin-bottom: 26px;
       text-align: center;
     }
 
     .lore-card {
       margin-top: 16px;
-      background: var(--card-bg);
-      border: 4px solid var(--border-ink);
-      border-left: 10px solid var(--red);
-      box-shadow: 8px 8px 0 var(--border-ink);
+      background: linear-gradient(180deg, #194230 0%, var(--card-bg) 100%);
+      border: 4px solid var(--ink);
+      border-left: 8px solid var(--red);
+      border-radius: 6px;
+      box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.12), 0 7px 0 var(--ink);
       padding: 20px 18px;
       text-align: left;
     }
@@ -778,7 +825,7 @@
     .section-title {
       font-size: clamp(13px, 3vw, 17px);
       color: var(--gold);
-      text-shadow: 3px 3px 0 var(--border-ink);
+      text-shadow: 2px 3px 0 var(--ink);
       margin-bottom: 12px;
     }
 
@@ -790,8 +837,9 @@
 
     /* Group Chat Share Box */
     .sms-preview {
-      background: var(--card-dark);
+      background: var(--card-deep);
       border: 3px dashed var(--gold);
+      border-radius: 4px;
       padding: 14px;
       font-size: 22px;
       color: var(--cream);
@@ -823,10 +871,10 @@
 </head>
 <body>
 
-  <!-- Audio Clip (upload oh-yeah.mp3 to the root repo folder) -->
+  <!-- Audio Player (upload oh-yeah.mp3 plus clip-2.mp3, clip-3.mp3, clip-4.mp3, clip-5.mp3 to root repo folder) -->
   <audio id="revealAudio" src="oh-yeah.mp3" preload="auto"></audio>
 
-  <!-- Twinkling 8-Bit Holiday Lights -->
+  <!-- Twinkling 16-Bit Holiday Lights -->
   <div class="lights-bar" aria-hidden="true">
     <span class="bulb red"></span>
     <span class="bulb green"></span>
@@ -849,13 +897,13 @@
   <!-- Pixel Snow Overlay -->
   <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
 
-  <!-- 8-Bit Lightning Bolt Drop Overlay -->
+  <!-- 16-Bit Lightning Bolt Drop Overlay -->
   <div class="bolt-layer" id="boltLayer" aria-hidden="true"></div>
 
   <main class="wrap">
     <!-- HERO / GIFT UNWRAP STAGE -->
-    <section class="pixel-box red-accent hero" id="heroSection">
-      <button type="button" class="gift-tag" id="homePillBtn" title="Return to wrapped present">
+    <section class="card-16 red-accent hero" id="heroSection">
+      <button type="button" class="delivery-pill" id="homePillBtn" title="Return to wrapped present">
         Special Delivery 60515 + 60516
       </button>
 
@@ -868,86 +916,107 @@
         There's One Gift That's Pure DG Civic Pride.
       </p>
 
-      <!-- Interactive Pixel Gift Box -->
+      <!-- Interactive 16-Bit Gift Box -->
       <div class="gift-stage bounce-idle" id="giftStage" role="button" tabindex="0" aria-label="Tap to Open the Present">
 
-        <!-- CLOSED 8-BIT GIFT BOX -->
-        <svg id="closedBoxSvg" class="gift-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-          <!-- Gold Ribbon Bow -->
-          <rect x="9" y="2" width="5" height="4" fill="#ffcc33"/>
-          <rect x="18" y="2" width="5" height="4" fill="#ffcc33"/>
-          <rect x="10" y="3" width="3" height="2" fill="#ffe680"/>
-          <rect x="19" y="3" width="3" height="2" fill="#ffe680"/>
-          <rect x="14" y="4" width="4" height="3" fill="#e6a800"/>
-          <!-- Lid -->
-          <rect x="4" y="7" width="24" height="5" fill="#d62828"/>
-          <rect x="4" y="7" width="24" height="1" fill="#ff5959"/>
-          <rect x="4" y="11" width="24" height="1" fill="#8f1414"/>
-          <!-- Lid Ribbon -->
-          <rect x="14" y="7" width="4" height="5" fill="#ffcc33"/>
-          <rect x="15" y="7" width="2" height="5" fill="#ffe680"/>
-          <!-- Box Body -->
-          <rect x="6" y="12" width="20" height="16" fill="#b81d1d"/>
-          <rect x="6" y="12" width="2" height="16" fill="#d62828"/>
-          <rect x="24" y="12" width="2" height="16" fill="#8f1414"/>
-          <rect x="6" y="27" width="20" height="1" fill="#6b0d0d"/>
-          <!-- Vertical Ribbon -->
-          <rect x="14" y="12" width="4" height="16" fill="#ffcc33"/>
-          <rect x="15" y="12" width="2" height="16" fill="#ffe680"/>
-          <!-- Horizontal Ribbon -->
-          <rect x="6" y="18" width="20" height="4" fill="#ffcc33"/>
-          <rect x="6" y="19" width="20" height="2" fill="#ffe680"/>
-          <!-- Pixel Sparkles -->
-          <rect x="2" y="5" width="1" height="1" fill="#ffcc33"/>
-          <rect x="29" y="6" width="1" height="1" fill="#ffffff"/>
-          <rect x="3" y="21" width="1" height="1" fill="#ffffff"/>
-          <rect x="28" y="16" width="1" height="1" fill="#ffcc33"/>
+        <!-- CLOSED 16-BIT GIFT BOX -->
+        <svg id="closedBoxSvg" class="gift-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+          <!-- Shaded 16-Bit Gold Bow -->
+          <rect x="13" y="3" width="8" height="6" fill="#e6a817"/>
+          <rect x="14" y="4" width="6" height="3" fill="#ffd447"/>
+          <rect x="15" y="4" width="3" height="2" fill="#fff3a8"/>
+          <rect x="27" y="3" width="8" height="6" fill="#e6a817"/>
+          <rect x="28" y="4" width="6" height="3" fill="#ffd447"/>
+          <rect x="30" y="4" width="3" height="2" fill="#fff3a8"/>
+          <rect x="21" y="5" width="6" height="5" fill="#c4890a"/>
+          <rect x="22" y="6" width="4" height="3" fill="#ffd447"/>
+
+          <!-- 16-Bit Lid -->
+          <rect x="6" y="10" width="36" height="7" fill="#b81b1b"/>
+          <rect x="6" y="10" width="36" height="2" fill="#ff5959"/>
+          <rect x="6" y="15" width="36" height="2" fill="#7d0f0f"/>
+          <!-- Lid Gold Ribbon -->
+          <rect x="21" y="10" width="6" height="7" fill="#ffd447"/>
+          <rect x="23" y="10" width="2" height="7" fill="#fff3a8"/>
+
+          <!-- 16-Bit Box Body -->
+          <rect x="9" y="17" width="30" height="25" fill="#c41e1e"/>
+          <rect x="9" y="17" width="3" height="25" fill="#e83838"/>
+          <rect x="36" y="17" width="3" height="25" fill="#8c1212"/>
+          <rect x="9" y="17" width="30" height="2" fill="#780e0e"/>
+          <rect x="9" y="40" width="30" height="2" fill="#5e0909"/>
+
+          <!-- Vertical Gold Ribbon -->
+          <rect x="21" y="17" width="6" height="25" fill="#ffd447"/>
+          <rect x="23" y="17" width="2" height="25" fill="#fff3a8"/>
+          <!-- Horizontal Gold Ribbon -->
+          <rect x="9" y="27" width="30" height="6" fill="#ffd447"/>
+          <rect x="9" y="28" width="30" height="3" fill="#fff3a8"/>
+
+          <!-- 16-Bit Sparkle Stars -->
+          <rect x="4" y="6" width="2" height="2" fill="#ffd447"/>
+          <rect x="42" y="7" width="2" height="2" fill="#ffffff"/>
+          <rect x="5" y="31" width="2" height="2" fill="#ffffff"/>
+          <rect x="41" y="23" width="2" height="2" fill="#ffd447"/>
         </svg>
 
-        <!-- OPEN 8-BIT GIFT BOX WITH SANTA-HAT BRONZE MACHO MAN EMERGING -->
-        <div id="openRevealStage" class="open-reveal-stage hidden">
-          <!-- Back Interior Wall of Box (behind torso) -->
-          <svg class="box-back-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-            <rect x="6" y="13" width="20" height="5" fill="#4a0909"/>
-            <rect x="6" y="13" width="20" height="1" fill="#7a1212"/>
+        <!-- WIDER OPEN 16-BIT GIFT BOX (NO LID) + MACHO SANTA + PIXEL SQUARES -->
+        <div id="openRevealStage" class="open-reveal-stage hidden" title="Tap Macho Santa for more audio!">
+          <!-- Wider Back Interior Wall of Box (behind torso) -->
+          <svg class="box-back-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <rect x="4" y="21" width="40" height="8" fill="#4f0a0a"/>
+            <rect x="4" y="21" width="40" height="2" fill="#851515"/>
           </svg>
 
           <!-- Santa-Hat Bronze Macho Man Bust Emerging -->
-          <div class="macho-emerge-wrap">
+          <div class="macho-emerge-wrap" id="machoEmergeWrap">
             <img src="macho-santa.png" alt="Bronze Macho Man Randy Savage statue wearing a Santa hat" class="macho-emerge-img" />
           </div>
 
-          <!-- Front Wall + Popped-Off Lid + Sparkles (in front of torso base) -->
-          <svg class="box-front-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-            <!-- Popped-Off Tilted Lid Top-Left -->
-            <rect x="1" y="4" width="11" height="3" fill="#d62828"/>
-            <rect x="1" y="4" width="11" height="1" fill="#ff5959"/>
-            <rect x="5" y="4" width="3" height="3" fill="#ffcc33"/>
-            <rect x="3" y="2" width="3" height="2" fill="#ffcc33"/>
-            <rect x="7" y="2" width="3" height="2" fill="#ffcc33"/>
-            <!-- Festive Sparkle Bursts -->
-            <rect x="27" y="3" width="2" height="2" fill="#ffcc33"/>
-            <rect x="29" y="8" width="2" height="2" fill="#ffffff"/>
-            <rect x="2" y="10" width="2" height="2" fill="#38e57d"/>
-            <rect x="28" y="13" width="2" height="2" fill="#ff4d4d"/>
-            <!-- Open Box Front Body -->
-            <rect x="6" y="16" width="20" height="13" fill="#b81d1d"/>
-            <rect x="6" y="16" width="20" height="1" fill="#ff5959"/>
-            <rect x="6" y="16" width="2" height="13" fill="#d62828"/>
-            <rect x="24" y="16" width="2" height="13" fill="#8f1414"/>
-            <rect x="6" y="28" width="20" height="1" fill="#6b0d0d"/>
+          <!-- Wider Front Box Wall (No Top Lid) -->
+          <svg class="box-front-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <!-- Wider Open Box Front Body -->
+            <rect x="4" y="26" width="40" height="19" fill="#c41e1e"/>
+            <rect x="4" y="26" width="40" height="2" fill="#ff6666"/>
+            <rect x="4" y="26" width="3" height="19" fill="#e03434"/>
+            <rect x="41" y="26" width="3" height="19" fill="#8c1212"/>
+            <rect x="4" y="43" width="40" height="2" fill="#5e0909"/>
+
             <!-- Front Gold Ribbon -->
-            <rect x="14" y="16" width="4" height="13" fill="#ffcc33"/>
-            <rect x="15" y="16" width="2" height="13" fill="#ffe680"/>
-            <rect x="6" y="21" width="20" height="4" fill="#ffcc33"/>
-            <rect x="6" y="22" width="20" height="2" fill="#ffe680"/>
+            <rect x="21" y="26" width="6" height="19" fill="#ffd447"/>
+            <rect x="23" y="26" width="2" height="19" fill="#fff3a8"/>
+            <rect x="4" y="33" width="40" height="6" fill="#ffd447"/>
+            <rect x="4" y="34" width="40" height="3" fill="#fff3a8"/>
+          </svg>
+
+          <!-- Extra 16-Bit Pixel Squares Around Macho Santa -->
+          <svg class="pixel-squares-svg" viewBox="0 0 64 60" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <!-- Left Side Pixel Squares -->
+            <rect x="5" y="10" width="3" height="3" fill="#ffd447"/>
+            <rect x="2" y="18" width="2" height="2" fill="#ffffff"/>
+            <rect x="7" y="23" width="3" height="3" fill="#33d17a"/>
+            <rect x="3" y="30" width="3" height="3" fill="#ff4d4d"/>
+            <rect x="8" y="35" width="2" height="2" fill="#ffd447"/>
+            <rect x="13" y="7" width="2" height="2" fill="#33d17a"/>
+
+            <!-- Top / Crown Pixel Squares -->
+            <rect x="23" y="2" width="2" height="2" fill="#ffd447"/>
+            <rect x="39" y="3" width="3" height="3" fill="#ffffff"/>
+
+            <!-- Right Side Pixel Squares -->
+            <rect x="49" y="8" width="2" height="2" fill="#ff4d4d"/>
+            <rect x="55" y="13" width="3" height="3" fill="#ffd447"/>
+            <rect x="58" y="20" width="3" height="3" fill="#ffffff"/>
+            <rect x="53" y="26" width="2" height="2" fill="#33d17a"/>
+            <rect x="57" y="31" width="3" height="3" fill="#ff4d4d"/>
+            <rect x="52" y="36" width="3" height="3" fill="#ffd447"/>
           </svg>
         </div>
 
       </div>
 
       <div>
-        <button type="button" class="btn-pixel" id="openBtn">
+        <button type="button" class="btn-16" id="openBtn">
           Tap to Open the Present
         </button>
       </div>
@@ -962,8 +1031,8 @@
     <!-- REVEALED CONTENT -->
     <div id="revealedContent" class="hidden">
 
-      <!-- PLEDGE FORM (8-BIT ADAPTATION OF REFERENCE DESIGN) -->
-      <section class="pixel-box gold-accent">
+      <!-- PLEDGE FORM (16-BIT ADAPTATION) -->
+      <section class="card-16 gold-accent">
         <div class="pledge-header">
           <div class="gold-pill">HELP MAKE THIS A REALITY</div>
           <h2 class="pledge-title">Pledge to Fund the Macho Monument</h2>
@@ -978,8 +1047,8 @@
             Help us reach our $30,000.00 fundraising pledge goal
           </div>
 
-          <div class="pixel-meter-track" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="605" id="meterBar">
-            <div class="pixel-meter-fill" id="meterFill"></div>
+          <div class="meter-track-16" role="progressbar" aria-valuemin="0" aria-valuemax="30000" aria-valuenow="605" id="meterBar">
+            <div class="meter-fill-16" id="meterFill"></div>
           </div>
 
           <div class="tracker-footer-row">
@@ -1013,7 +1082,7 @@
             <span>Yes! I will donate to fund the Macho Man Statue.</span>
           </label>
 
-          <button type="submit" class="btn-pixel btn-full" id="submitPledgeBtn">
+          <button type="submit" class="btn-16 btn-full" id="submitPledgeBtn">
             Lock In My Pledge (No Money Today)
           </button>
 
@@ -1023,7 +1092,7 @@
 
       <!-- LORE SHUFFLE BUTTON & SINGLE-PARAGRAPH CARD -->
       <section class="lore-shuffle-wrap">
-        <button type="button" class="btn-pixel btn-red btn-full" id="loreShuffleBtn">
+        <button type="button" class="btn-16 btn-red btn-full" id="loreShuffleBtn">
           Why Does Downers Grove Need The Macho Monument?
         </button>
 
@@ -1033,7 +1102,7 @@
       </section>
 
       <!-- SHARE IN THE GROUP CHAT WITH SHUFFLE MODE -->
-      <section class="pixel-box gold-accent">
+      <section class="card-16 gold-accent">
         <h2 class="section-title">📱 Drop It in the Group Chat</h2>
         <p class="meter-note">
           Send the mystery box to your Downers Grove group texts without spoiling what’s inside:
@@ -1044,13 +1113,13 @@
         </div>
 
         <div class="share-actions">
-          <a class="btn-pixel btn-green" id="smsShareBtn" href="sms:?&body=All%20Downers%20Grove%20Wants%20for%20Christmas%20Is%E2%80%A6%20tap%20to%20open%2060515%E2%80%99s%20holiday%20present%3A%20https%3A%2F%2Falldownerswantsforchristmas.com%2F">
+          <a class="btn-16 btn-green" id="smsShareBtn" href="sms:?&body=All%20Downers%20Grove%20Wants%20for%20Christmas%20Is%E2%80%A6%20tap%20to%20open%2060515%E2%80%99s%20holiday%20present%3A%20https%3A%2F%2Falldownerswantsforchristmas.com%2F">
             Text the Group Chat
           </a>
-          <button type="button" class="btn-pixel btn-red" id="shuffleSmsBtn">
+          <button type="button" class="btn-16 btn-red" id="shuffleSmsBtn">
             🔀 Shuffle Message
           </button>
-          <button type="button" class="btn-pixel" id="copyLinkBtn">
+          <button type="button" class="btn-16" id="copyLinkBtn">
             Copy Link
           </button>
         </div>
@@ -1072,6 +1141,19 @@
     const SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
     const GOAL_AMOUNT = 30000;
     const pageUrl = "https://alldownerswantsforchristmas.com/";
+
+    // Audio Rotation Playlist:
+    // Index 0 always plays on the first present reveal; subsequent clicks on Macho Santa rotate through clips 2–5
+    const audioPlaylist = [
+      "oh-yeah.mp3",
+      "clip-2.mp3",
+      "clip-3.mp3",
+      "clip-4.mp3",
+      "clip-5.mp3"
+    ];
+
+    let isOpened = false;
+    let audioIndex = 0;
 
     let currentTotal = 605;
     let currentBackers = 11;
@@ -1099,7 +1181,7 @@
 
     let smsIndex = 0;
 
-    // Generate pixel snowflakes
+    // Generate 16-bit snowflakes
     (function makeSnow() {
       const layer = document.getElementById("snowLayer");
       for (let i = 0; i < 28; i++) {
@@ -1113,16 +1195,15 @@
       }
     })();
 
-    // Spawn 8-bit pixel lightning bolts across the screen (Gold, Red, and Green)
+    // Spawn 16-bit lightning bolts (Gold, Holiday Green, and Crimson)
     function dropLightningBolts() {
       const layer = document.getElementById("boltLayer");
       if (!layer) return;
 
       const palettes = [
-        { fill: "#ffcc33", hi: "#fff394" }, // Macho Gold
-        { fill: "#38e57d", hi: "#b8ffd4" }, // Holiday Green
-        { fill: "#ff4d4d", hi: "#ffb3b3" }, // Holiday Red
-        { fill: "#2ea866", hi: "#8ff7be" }  // Pine Green
+        { fill: "#ffd447", hi: "#fff3a8", shade: "#d4980c" }, // 16-Bit Gold
+        { fill: "#33d17a", hi: "#a8ffd0", shade: "#198c4c" }, // 16-Bit Holiday Green
+        { fill: "#ff4d4d", hi: "#ffb3b3", shade: "#a31818" }  // 16-Bit Crimson
       ];
 
       const boltCount = 36;
@@ -1130,7 +1211,7 @@
       for (let i = 0; i < boltCount; i++) {
         const palette = palettes[i % palettes.length];
         const bolt = document.createElement("div");
-        bolt.className = "pixel-bolt";
+        bolt.className = "bolt-16";
 
         const scale = (0.75 + Math.random() * 0.65).toFixed(2);
         const duration = (1.7 + Math.random() * 1.4).toFixed(2);
@@ -1138,21 +1219,23 @@
 
         bolt.style.left = (Math.random() * 94) + "vw";
         bolt.style.width = Math.round(34 * scale) + "px";
-        bolt.style.height = Math.round(46 * scale) + "px";
+        bolt.style.height = Math.round(48 * scale) + "px";
         bolt.style.animationDuration = duration + "s";
         bolt.style.animationDelay = delay + "s";
 
         bolt.innerHTML =
-          '<svg viewBox="0 0 12 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" width="100%" height="100%">' +
-            '<rect x="6" y="1" width="4" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="5" y="3" width="4" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="4" y="5" width="4" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="3" y="7" width="7" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="5" y="9" width="4" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="4" y="11" width="4" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="3" y="13" width="3" height="2" fill="' + palette.fill + '"/>' +
-            '<rect x="6" y="1" width="1" height="6" fill="' + palette.hi + '"/>' +
-            '<rect x="5" y="9" width="1" height="4" fill="' + palette.hi + '"/>' +
+          '<svg viewBox="0 0 14 20" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" width="100%" height="100%">' +
+            '<rect x="7" y="1" width="5" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="6" y="3" width="5" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="5" y="5" width="5" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="4" y="7" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="3" y="9" width="8" height="3" fill="' + palette.fill + '"/>' +
+            '<rect x="6" y="12" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="5" y="14" width="4" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="4" y="16" width="3" height="2" fill="' + palette.fill + '"/>' +
+            '<rect x="7" y="1" width="2" height="8" fill="' + palette.hi + '"/>' +
+            '<rect x="6" y="12" width="1" height="4" fill="' + palette.hi + '"/>' +
+            '<rect x="9" y="9" width="2" height="3" fill="' + palette.shade + '"/>' +
           '</svg>';
 
         layer.appendChild(bolt);
@@ -1163,10 +1246,12 @@
       }
     }
 
-    // Play reveal audio clip safely
-    function playRevealSound() {
+    // Play a specific track from audioPlaylist safely
+    function playAudioClip(index) {
       const audio = document.getElementById("revealAudio");
       if (!audio) return;
+      audio.pause();
+      audio.src = audioPlaylist[index];
       audio.currentTime = 0;
       audio.play().catch(function () {});
     }
@@ -1211,19 +1296,33 @@
       }
     }
 
-    // Open Present Reveal Handler
-    function openPresent() {
-      playRevealSound();
-      dropLightningBolts();
+    // Handle clicking the gift stage (first click opens with oh-yeah.mp3; subsequent clicks rotate audio)
+    function handleGiftInteraction() {
+      if (!isOpened) {
+        isOpened = true;
+        audioIndex = 0;
+        playAudioClip(audioIndex);
+        dropLightningBolts();
 
-      document.getElementById("heroSection").classList.add("is-opened");
-      document.getElementById("heroSub").classList.add("hidden");
-      document.getElementById("giftStage").classList.remove("bounce-idle");
-      document.getElementById("closedBoxSvg").classList.add("hidden");
-      document.getElementById("openRevealStage").classList.remove("hidden");
-      document.getElementById("openBtn").classList.add("hidden");
-      document.getElementById("revealTitleBelow").classList.remove("hidden");
-      document.getElementById("revealedContent").classList.remove("hidden");
+        document.getElementById("heroSection").classList.add("is-opened");
+        document.getElementById("heroSub").classList.add("hidden");
+        document.getElementById("giftStage").classList.remove("bounce-idle");
+        document.getElementById("giftStage").setAttribute("aria-label", "Tap Macho Santa to play next sound");
+        document.getElementById("closedBoxSvg").classList.add("hidden");
+        document.getElementById("openRevealStage").classList.remove("hidden");
+        document.getElementById("openBtn").classList.add("hidden");
+        document.getElementById("revealTitleBelow").classList.remove("hidden");
+        document.getElementById("revealedContent").classList.remove("hidden");
+      } else {
+        audioIndex = (audioIndex + 1) % audioPlaylist.length;
+        playAudioClip(audioIndex);
+        dropLightningBolts();
+
+        const machoWrap = document.getElementById("machoEmergeWrap");
+        machoWrap.classList.remove("sound-tap-bounce");
+        void machoWrap.offsetWidth;
+        machoWrap.classList.add("sound-tap-bounce");
+      }
     }
 
     // Return to Homepage (Wrapped Present) Handler
@@ -1231,13 +1330,17 @@
       const audio = document.getElementById("revealAudio");
       if (audio) {
         audio.pause();
+        audio.src = audioPlaylist[0];
         audio.currentTime = 0;
       }
+      isOpened = false;
+      audioIndex = 0;
       document.getElementById("boltLayer").innerHTML = "";
 
       document.getElementById("heroSection").classList.remove("is-opened");
       document.getElementById("heroSub").classList.remove("hidden");
       document.getElementById("giftStage").classList.add("bounce-idle");
+      document.getElementById("giftStage").setAttribute("aria-label", "Tap to Open the Present");
       document.getElementById("closedBoxSvg").classList.remove("hidden");
       document.getElementById("openRevealStage").classList.add("hidden");
       document.getElementById("openBtn").classList.remove("hidden");
@@ -1254,12 +1357,12 @@
     }
 
     document.getElementById("homePillBtn").addEventListener("click", resetToHome);
-    document.getElementById("openBtn").addEventListener("click", openPresent);
-    document.getElementById("giftStage").addEventListener("click", openPresent);
+    document.getElementById("openBtn").addEventListener("click", handleGiftInteraction);
+    document.getElementById("giftStage").addEventListener("click", handleGiftInteraction);
     document.getElementById("giftStage").addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        openPresent();
+        handleGiftInteraction();
       }
     });
 
